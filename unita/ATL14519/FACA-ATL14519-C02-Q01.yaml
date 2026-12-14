@@ -1,0 +1,47 @@
+codice: FACA-ATL14519-C02-Q01
+versione: "0.1"
+stato: bozza
+autore: E. Viceconte
+data: 2026-12-14
+ancoraggio:
+  qualificazioni: [Operatore di fresatura, Operatore alla tornitura, Operatore macchine a controllo numerico]
+  sep: "10"
+  ada: ADA.10.02.05
+  uc_codice: ATL14519
+  uc_titolo: Esecuzione delle lavorazioni su macchine utensili a CN
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Caratteristiche e funzionamento di macchine utensili tradizionali e a cn
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: >
+    In un programma ISO per una macchina a controllo numerico devi eseguire una passata di fresatura
+    rettilinea in lavoro, con l'avanzamento programmato F. Quale funzione usi?
+  contesto: lavorazione di un particolare su centro di lavoro CNC
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: G01, interpolazione lineare alla velocità di avanzamento programmata
+  distrattori:
+    - G00, perché porta l'utensile in posizione nel modo più rapido
+    - G02, perché è la funzione di movimento in lavoro
+    - M03, perché avvia il movimento dell'utensile
+  spiegazione: >
+    G01 muove gli assi in linea retta alla velocità di avanzamento F, ed è quindi la funzione per asportare materiale.
+    G00 è il posizionamento rapido, da usare solo fuori dal pezzo; G02 è l'interpolazione circolare oraria;
+    M03 avvia la rotazione del mandrino, non il movimento degli assi.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null
