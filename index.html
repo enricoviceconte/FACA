@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FACA · Test per la valutazione delle competenze</title>
+<style>
+  :root { --ink:#14213d; --muted:#5c677d; --line:#d9dee7; --accent:#1d4ed8; --bg:#f7f8fb; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  header { background:var(--ink); color:#fff; padding:2rem 1.25rem; }
+  header h1 { margin:0 0 .25rem; font-size:1.6rem; }
+  header p { margin:0; color:#cbd5e1; max-width:46rem; }
+  main { max-width:60rem; margin:0 auto; padding:1.5rem 1.25rem 3rem; }
+  h2 { font-size:1.15rem; margin:2rem 0 .75rem; }
+  .grid { display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(16rem,1fr)); }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:1rem 1.1rem; }
+  .card h3 { margin:0 0 .35rem; font-size:1rem; }
+  .card p { margin:0 0 .5rem; color:var(--muted); font-size:.92rem; }
+  .uc { font-size:.9rem; margin:.25rem 0; }
+  .stato { display:inline-block; font-size:.75rem; padding:.1rem .5rem; border-radius:999px; background:#fef3c7; color:#92400e; }
+  .note { color:var(--muted); font-size:.9rem; }
+  footer { color:var(--muted); font-size:.8rem; text-align:center; padding:1.5rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>FACA · Test per la valutazione delle competenze</h1>
+  <p>Fondazione Aerospazio Campania Academy. Batterie di test ancorate al Repertorio regionale delle qualificazioni, per il Servizio di Individuazione e Validazione delle competenze (SIV) della Regione Campania.</p>
+</header>
+<main>
+  <p class="note">Ogni unità di test verifica una sola abilità o conoscenza di una sola unità di competenza regionale. I quiz servono all'autovalutazione e alla preparazione; la validazione spetta all'Organismo valutativo.</p>
+
+  <h2>Processi della sperimentazione</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>1 · Controllo numerico</h3>
+      <p>Lavorazioni su macchine utensili a CN · ADA.10.02.05</p>
+      <div class="uc">Esecuzione delle lavorazioni su macchine utensili a CN <span class="stato">in preparazione</span></div>
+    </div>
+    <div class="card">
+      <h3>2 · Elettronica per la difesa</h3>
+      <p>Montaggio e collaudo di schede e apparati, radar e RF · ADA.10.02.06, 10.05.11</p>
+      <div class="uc">UC 3736 · Collaudo delle unità a radiofrequenza di un sistema radar <span class="stato">in preparazione</span></div>
+      <div class="uc">UC 581 · Saldatura manuale PTH-SMD <span class="stato">in preparazione</span></div>
+    </div>
+    <div class="card">
+      <h3>3 · Saldatura</h3>
+      <p>Saldatura dei metalli · ADA.10.02.06</p>
+      <div class="uc">Esecuzione delle operazioni di saldatura con attrezzature tradizionali <span class="stato">in preparazione</span></div>
+    </div>
+    <div class="card">
+      <h3>4 · Assemblaggi aeronautici</h3>
+      <p>Strutture in metallo e composito · ADA.10.05.07</p>
+      <div class="uc">UC 3175 · Cura delle lavorazioni di assemblaggio e montaggio <span class="stato">in preparazione</span></div>
+    </div>
+    <div class="card">
+      <h3>Trasversale · Metrologia</h3>
+      <p>Controllo dimensionale e collaudo</p>
+      <div class="uc">UC 559 · Collaudo di pezzi e particolari meccanici aeronautici <span class="stato">in preparazione</span></div>
+    </div>
+  </div>
+</main>
+<footer>FACA · Fondazione Aerospazio Campania Academy · versione di impianto, dicembre 2026</footer>
+</body>
+</html>

@@ -1,0 +1,147 @@
+# Profili FACA oggetto della sperimentazione, per processo.
+# Fonti: ripartizione delle qualificazioni tra i CSSC (rev. FACA 22/07/2024),
+# RRTQ Campania (CAPIRE) e Atlante INAPP, consultati il 12/12/2026.
+# stato_scheda: pubblicata = scheda RRTQ disponibile; da_acquisire = standard non ancora reperito.
+
+processi:
+  - id: P1
+    nome: Lavorazioni su macchine utensili a controllo numerico
+    ada: ADA.10.02.05
+    profili:
+      - nome: Operatore macchine a controllo numerico
+        sep: "10"
+        eqf: 3
+        ruolo: principale
+        cssc_faca: true
+        stato_scheda: da_acquisire
+        fonte: standard costruito da FACA, non presente su CAPIRE né sull'Atlante
+      - nome: Operatore alla tornitura
+        sep: "10"
+        eqf: 3
+        ruolo: riferimento CN
+        stato_scheda: pubblicata
+        fonte: https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5232&codice_repertorio=SR
+      - nome: Operatore di fresatura
+        sep: "10"
+        eqf: 3
+        ruolo: riferimento CN
+        stato_scheda: pubblicata
+        fonte: https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5231&codice_repertorio=SR
+      - nome: Operatore meccanico
+        sep: "10"
+        eqf: 3
+        ruolo: collegato
+        stato_scheda: pubblicata
+        fonte: https://capire.regione.campania.it/rrtq/public/stampa/sf/581
+      - nome: Operatore meccanico-costruzioni su m.u.
+        sep: "10"
+        eqf: 3
+        ruolo: collegato
+        stato_scheda: pubblicata
+        fonte: https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5221&codice_repertorio=SR
+
+  - id: P2
+    nome: Montaggio e collaudo di schede e apparati elettronici
+    ada: [ADA.10.02.06, ADA.10.05.11]
+    profili:
+      - nome: Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+        sep: "10"
+        eqf: 3
+        ruolo: principale (montaggio)
+        stato_scheda: pubblicata
+        fonte: https://capire.regione.campania.it/rrtq/public/stampa/sf/480
+      - nome: Tecnico di collaudo elettrico (settore aeronautico)
+        sep: "10"
+        eqf: 4
+        ruolo: principale (collaudo)
+        stato_scheda: pubblicata
+        fonte: https://capire.regione.campania.it/rrtq/public/stampa/sf/519
+      - nome: Tecnico di collaudo radar
+        sep: "10"
+        eqf: 4
+        ruolo: principale (collaudo RF)
+        cssc_faca: true
+        stato_scheda: pubblicata
+        fonte: https://capire.regione.campania.it/rrtq/public/stampa/sp/137
+      - nome: Tecnico di supporto ai processi produttivi elettronici (settore aeronautico)
+        sep: "10"
+        eqf: 4
+        ruolo: collegato
+        stato_scheda: pubblicata
+        fonte: https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5189&codice_repertorio=SR
+      - nome: Operatore dell'assemblaggio di apparecchiature elettromeccaniche ed elettriche
+        sep: "10"
+        eqf: 3
+        ruolo: collegato
+        stato_scheda: pubblicata
+        fonte: Atlante INAPP, repertorio Campania, settore 10
+
+  - id: P3
+    nome: Saldatura
+    ada: ADA.10.02.06
+    profili:
+      - nome: Operatore di saldatura
+        sep: "10"
+        eqf: 3
+        ruolo: principale
+        stato_scheda: pubblicata
+        fonte: https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5227&codice_repertorio=SR
+      - nome: Operatore della carpenteria metallica
+        sep: "10"
+        eqf: 3
+        ruolo: collegato
+        stato_scheda: pubblicata
+        fonte: https://capire.regione.campania.it/rrtq/public/stampa/sf/187
+
+  - id: P4
+    nome: Assemblaggi aeronautici
+    ada: ADA.10.05.07
+    profili:
+      - nome: Montatore di strutture aeronautiche
+        sep: "10"
+        eqf: 3
+        ruolo: principale
+        stato_scheda: pubblicata
+        fonte: https://capire.regione.campania.it/rrtq/public/stampa/sf/175
+      - nome: Operatore strutturista aeronautico
+        sep: "10"
+        eqf: 3
+        ruolo: principale
+        cssc_faca: true
+        stato_scheda: da_acquisire
+        fonte: standard costruito da FACA, non presente su CAPIRE né sull'Atlante
+
+  - id: T1
+    nome: Metrologia e controllo dimensionale (trasversale)
+    profili:
+      - nome: Tecnico di collaudo meccanico (settore aeronautico)
+        sep: "10"
+        eqf: 4
+        ruolo: riferimento metrologico
+        stato_scheda: pubblicata
+        fonte: https://capire.regione.campania.it/rrtq/public/stampa/sf/520
+      - nome: Tecnico esperto del controllo qualità per il settore meccanico
+        sep: "24"
+        eqf: 5
+        ruolo: riferimento controllo qualità
+        stato_scheda: pubblicata
+        fonte: https://capire.regione.campania.it/rrtq/public/stampa/sf/436
+
+uc_pilota:
+  - titolo: Esecuzione delle lavorazioni su macchine utensili a CN
+    processo: P1
+    profili: [Operatore alla tornitura, Operatore di fresatura]
+  - codice: "3736"
+    titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+    processo: P2
+  - codice: "581"
+    titolo: Saldatura manuale PTH-SMD di componenti elettrici
+    processo: P2
+  - titolo: Esecuzione delle operazioni di saldatura con attrezzature tradizionali
+    processo: P3
+  - codice: "3175"
+    titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    processo: P4
+  - codice: "559"
+    titolo: Collaudo di pezzi e particolari meccanici aeronautici
+    processo: T1

@@ -1,0 +1,52 @@
+# Schema della scheda dell'unità di test FACA — bozza v0.1 (WP2 la renderà verificabile da strumenti/controlla.py)
+# Regola generale: un'unità verifica UN solo descrittore di UNA sola UC; il descrittore è copiato alla lettera dal RRTQ.
+
+codice:        { tipo: stringa, obbligatorio: true, formato: "FACA-<UC>-<A|C><nn>-<Q|C|P|D><nn>" }
+versione:      { tipo: stringa, obbligatorio: true }
+stato:         { tipo: scelta, valori: [bozza, validata, ritirata], obbligatorio: true }
+autore:        { tipo: stringa, obbligatorio: true }
+data:          { tipo: data, obbligatorio: true }
+
+ancoraggio:
+  qualificazioni:           { tipo: elenco, obbligatorio: true }
+  sep:                      { tipo: stringa, obbligatorio: true }
+  ada:                      { tipo: stringa, obbligatorio: true }
+  uc_codice:                { tipo: stringa, obbligatorio: true }
+  uc_titolo:                { tipo: stringa, obbligatorio: true }
+  eqf:                      { tipo: intero, valori: [2, 3, 4, 5, 6], obbligatorio: true }
+  descrittore_tipo:         { tipo: scelta, valori: [abilita, conoscenza], obbligatorio: true }
+  descrittore_testo:        { tipo: stringa, obbligatorio: true, regola: "identico al testo della scheda in modello/uc/" }
+  risultato_atteso_atlante: { tipo: stringa, obbligatorio: false }
+
+uso_siv:
+  fase:       { tipo: scelta, valori: [2, 3], obbligatorio: true }
+  tipologia:  { tipo: scelta, valori: [Q, C, P, D], obbligatorio: true,
+                regola: "conoscenza -> Q o C; abilita -> P o D" }
+  modalita:   { tipo: scelta, valori: [presenza, distanza], obbligatorio: true,
+                regola: "P sempre in presenza" }
+
+stimolo:
+  consegna:                     { tipo: testo, obbligatorio: true }
+  contesto:                     { tipo: testo, obbligatorio: true }
+  risorse:                      { tipo: elenco, obbligatorio: false }
+  setting:                      { tipo: scelta, valori: [laboratorio, simulatore, convenzione, null], obbligatorio: "solo P" }
+  tempo_min:                    { tipo: intero, obbligatorio: true }
+  variante_descrizione_tecnica: { tipo: testo, obbligatorio: "solo P" }
+
+esito:
+  risposta_corretta: { tipo: testo, obbligatorio: "solo Q" }
+  distrattori:       { tipo: elenco, lunghezza: 3, obbligatorio: "solo Q" }
+  spiegazione:       { tipo: testo, obbligatorio: "solo Q" }
+  indicatori:        { tipo: elenco, obbligatorio: "C, P, D" }
+  livelli:
+    minimo:  { tipo: testo, obbligatorio: "C, P, D", regola: "comportamenti o risultati osservabili, niente aggettivi" }
+    medio:   { tipo: testo, obbligatorio: "C, P, D" }
+    massimo: { tipo: testo, obbligatorio: "C, P, D" }
+  soglia:            { tipo: testo, obbligatorio: "C, P, D" }
+
+evidenza:
+  prodotta:             { tipo: testo, obbligatorio: true }
+  sicurezza:            { tipo: testo, obbligatorio: "solo P" }
+  validazione_esperto:  { tipo: testo, obbligatorio: "per stato validata" }
+  validazione_tav:      { tipo: testo, obbligatorio: "per stato validata" }
+  esito_pilota:         { tipo: testo, obbligatorio: "per stato validata" }

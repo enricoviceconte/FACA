@@ -1,0 +1,48 @@
+codice: FACA-3736-C04-Q01
+versione: "0.1"
+stato: bozza
+autore: E. Viceconte
+data: 2026-12-12
+ancoraggio:
+  qualificazioni: [Tecnico di collaudo radar, Tecnico di collaudo elettrico (settore aeronautico)]
+  sep: "10"
+  ada: ADA.10.05.11
+  uc_codice: "3736"
+  uc_titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Tecniche di misura di potenza e radiofrequenza e strumentazione di supporto  # DA VERIFICARE alla lettera su SP 137 (WP1)
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: >
+    Al banco di collaudo devi verificare la potenza media in uscita di un modulo trasmettitore
+    che eroga un segnale continuo di circa +40 dBm. Il sensore disponibile accetta al massimo +20 dBm.
+    Quale configurazione di misura scegli?
+  contesto: collaudo di unità RF di un radar
+  risorse: [power meter con sensore di potenza, attenuatori calibrati, analizzatore di spettro]
+  setting: null
+  tempo_min: 2
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Power meter con sensore, interponendo un attenuatore calibrato di almeno 20 dB e correggendo la lettura del suo valore
+  distrattori:
+    - Collegamento diretto del sensore al trasmettitore, poiché la misura dura pochi secondi
+    - Analizzatore di spettro collegato direttamente, perché misura anche la potenza
+    - Multimetro in RMS collegato all'uscita del modulo
+  spiegazione: >
+    Il power meter è lo strumento di riferimento per la potenza media assoluta. Il livello supera di 20 dB
+    il limite del sensore e lo danneggerebbe: serve un attenuatore calibrato, il cui valore va sommato alla lettura.
+    Anche l'analizzatore di spettro va protetto dal livello, e resta meno accurato in valore assoluto.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: rischio di danno allo strumento per sovraccarico RF
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null
