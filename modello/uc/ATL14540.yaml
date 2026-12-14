@@ -1,0 +1,24 @@
+# Trascrizione letterale dall'Atlante INAPP, repertorio Campania, "Operatore di fresatura" (id_profilo=5231),
+# competenza #cp14540, letta il 12/12/2026. Collegata alla metrologia trasversale (T1).
+codice: ATL14540
+codice_regionale: null
+titolo: Controllo conformità del pezzo lavorato
+obiettivo: Pezzo lavorato rispondente agli standard di qualità previsti
+eqf: 3
+sep: "10"
+ada: [ADA.10.02.04, ADA.10.02.05]
+qualificazioni: [Operatore di fresatura, Operatore alla tornitura]
+fonte: https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5231&codice_repertorio=SR
+conoscenze:
+  - { id: C01, testo: "Elementi di disegno meccanico", completo: true }
+  - { id: C02, testo: "Principali materiali e relative caratteristiche tecnologiche", completo: true }
+  - { id: C03, testo: "Principali processi di lavorazione meccanica", completo: true }
+  - { id: C04, testo: "Principali riferimenti legislativi e normativi in materia di iso-9001 per le lavorazioni e costruzio…", completo: false }
+  - { id: C05, testo: "Principali strumenti di misura (calibri, micrometri, comparatori, ecc.) e relativi campi di applicaz…", completo: false }
+  - { id: C06, testo: "Modulistica in ambito meccanico: schede istruzioni, programmi di produzione, schede controllo qualit…", completo: false }
+abilita:
+  - { id: A01, testo: "Leggere ed interpretare i disegni tecnici dei pezzi da lavorare, le indicazioni della scheda del cic…", completo: false }
+  - { id: A02, testo: "Utilizzare metodi e strumenti per il controllo estetico, dimensionale e funzionale del prodotto mont…", completo: false }
+  - { id: A03, testo: "Applicare le procedure per la registrazione dei risultati del controllo qualitativo dei pezzi meccan…", completo: false }
+  - { id: A04, testo: "Rilevare e segnalare eventuali anomalie e non conformità dei pezzi meccanici lavorati", completo: true }
+performance_da_osservare: null

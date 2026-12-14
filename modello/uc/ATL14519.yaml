@@ -1,0 +1,39 @@
+# Unità di competenza pilota del processo P1 (controllo numerico).
+# Trascrizione letterale dall'Atlante INAPP, repertorio Campania, qualificazione "Operatore di fresatura"
+# (id_profilo=5231), competenza #cp14519, letta il 12/12/2026.
+# Codice: l'Atlante non riporta il codice UC regionale; si usa provvisoriamente l'identificativo Atlante (ATL14519).
+# completo: false = voce troncata nella lettura (circa 100 caratteri); va completata sulla scheda originale.
+
+codice: ATL14519
+codice_regionale: null          # da acquisire su CAPIRE
+titolo: Esecuzione delle lavorazioni su macchine utensili a CN
+obiettivo: Pezzo lavorato secondo le specifiche progettuali
+eqf: 3
+sep: "10"
+ada: [ADA.10.02.04, ADA.10.02.05]
+qualificazioni: [Operatore di fresatura, Operatore alla tornitura]
+fonte: https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5231&codice_repertorio=SR
+
+conoscenze:
+  - { id: C01, testo: "Caratteristiche di attrezzi ed utensili meccanici", completo: true }
+  - { id: C02, testo: "Caratteristiche e funzionamento di macchine utensili tradizionali e a cn", completo: true }
+  - { id: C03, testo: "Elementi di disegno meccanico", completo: true }
+  - { id: C04, testo: "Elementi di elettromeccanica", completo: true }
+  - { id: C05, testo: "Elementi di tecnologia meccanica", completo: true }
+  - { id: C06, testo: "Principali materiali e relative caratteristiche tecnologiche", completo: true }
+  - { id: C07, testo: "Principali riferimenti legislativi e normativi in materia di iso-9001 per le lavorazioni e costruzio…", completo: false }
+  - { id: C08, testo: "Processi di lavorazione meccanica", completo: true }
+  - { id: C09, testo: "Nozioni di informatica applicata alle lavorazioni meccaniche", completo: true }
+
+abilita:
+  - { id: A01, testo: "Adottare le procedure per il monitoraggio del funzionamento della macchina utensile a cn", completo: true }
+  - { id: A02, testo: "Leggere ed interpretare i disegni tecnici dei pezzi da lavorare, le indicazioni della scheda del cic…", completo: false }
+  - { id: A03, testo: "Distinguere le tipologie di lavorazioni da effettuare in relazione al pezzo ed al materiale costrutt…", completo: false }
+  - { id: A04, testo: "Riconoscere e prevenire eventuali guasti e malfunzionamenti della macchina", completo: true }
+  - { id: A05, testo: "Regolare i parametri di funzionamento macchina o di cambio programma in funzione della lavorazione d…", completo: false }
+  - { id: A06, testo: "Applicare le principali tecniche di lavorazione meccanica su macchine utensili a cn", completo: true }
+  - { id: A07, testo: "Gestire e controllare la propria area di lavoro mantenendo l'ordine, la pulizia e la funzionalità de…", completo: false }
+  - { id: A08, testo: "Redigere i report di produzione indicando le forniture necessarie e specificando gli eventuali colla…", completo: false }
+  - { id: A09, testo: "Individuare eventuali soluzioni migliorative da apportare al ciclo di lavorazione", completo: true }
+
+performance_da_osservare: null   # da acquisire dalla scheda CAPIRE
