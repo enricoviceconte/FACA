@@ -1,4 +1,4 @@
-# Prossimi passi · aggiornato al 14 dicembre 2026
+# Prossimi passi · aggiornato al 16 dicembre 2026
 
 ## Fatto
 
@@ -11,11 +11,18 @@
 
 GitHub Pages è attivo: https://enricoviceconte.github.io/FACA/ (il nome del repository è «FACA», in maiuscolo, e l'indirizzo distingue maiuscole e minuscole).
 
-## Da fare con Chrome acceso sul computer (Claude, con Enrico presente)
+## WP1 · Stato della trascrizione delle UC pilota
 
-5. Completare alla lettera i descrittori troncati delle tre UC CN (Atlante INAPP).
-6. Trascrivere da CAPIRE le altre UC pilota: 3736 (radar, SP 137), 581 (saldatura PTH-SMD, SF 480), 3175 (assemblaggio aeronautico, SF 175), 559 (collaudo meccanico, SF 520) e la UC di saldatura dei metalli (Atlante, Operatore di saldatura).
-7. Recuperare i codici regionali delle UC CN su CAPIRE.
+| UC | Processo | Stato |
+| --- | --- | --- |
+| ATL14519 Esecuzione delle lavorazioni su macchine utensili a CN | P1 | Trascritta alla lettera (Atlante) |
+| 3736 Collaudo delle unità a radiofrequenza di un sistema radar | P2 | Trascritta alla lettera (Atlante) |
+| 581 Saldatura manuale PTH-SMD di componenti elettrici | P2 | Trascritta alla lettera (Atlante) |
+| ATL30777 Esecuzione delle operazioni di saldatura con attrezzature tradizionali | P3 | Trascritta alla lettera (Atlante) |
+| 3175 Cura delle lavorazioni di assemblaggio e montaggio | P4 | Da trascrivere: solo PDF CAPIRE SF 175 |
+| 559 Collaudo di pezzi e particolari meccanici aeronautici | T1 | Da trascrivere: solo PDF CAPIRE SF 520 |
+
+Restano da acquisire i codici regionali delle UC ATL* e la «performance da osservare» di ogni UC (presente solo nei PDF CAPIRE).
 
 ## Da inviare (Claude prepara le bozze, Enrico invia)
 
