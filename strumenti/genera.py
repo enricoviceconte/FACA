@@ -8,6 +8,7 @@ documenti, prove pratiche) e unita/<UC>/*.yaml (unità di test) e produce:
   sessione/<UC>.html       sessione di verifica di un'unità di competenza
   quiz/<UC>.html           quiz sulle conoscenze
   prove/<codice>.html      scheda descrittiva di ogni prova pratica
+  esito/<UC>.html          scheda di registrazione dell'esito (segnaposto)
   documenti.html           schede regionali delle qualificazioni da consultare e scaricare
 
 Uso: python3 strumenti/genera.py   (dalla cartella principale del repository)
@@ -191,6 +192,155 @@ nel rispetto della procedura SIV: prova in presenza, in un contesto assimilabile
                   p["titolo"], intestazione_uc(d) + " · Prova pratica", corpo, "../")
 
 
+ESITO_SCRIPT = """
+<div class="avviso" style="background:#eef2ff;border-color:#a5b4fc;color:#1e1b4b"><b>Segnaposto</b>Questa scheda è un prototipo di registrazione dell'esito. I dati restano solo su questo dispositivo e nel file che si scarica: non vengono inviati alla Regione né archiviati da FACA. La registrazione ufficiale sarà integrata dopo la validazione della procedura.</div>
+<div class="card">
+<h3>Dati della sessione</h3>
+<div class="campi">
+<label>Candidato (nome o codice)<input id="candidato"></label>
+<label>Data della verifica<input id="data" type="date"></label>
+<label>Esperto di settore<input id="esperto"></label>
+<label>TAV<input id="tav"></label>
+</div>
+</div>
+
+<div class="card">
+<h3>Verifica delle conoscenze</h3>
+<label class="riga"><input type="checkbox" id="quiz_svolto"> Quiz svolto</label>
+<div class="campi">
+<label>Risposte corrette<input id="quiz_ok" type="number" min="0" max="__NQ__"> <span class="meta">su __NQ__</span></label>
+<label>Giudizio di copertura<select id="quiz_giudizio"><option value="">—</option><option>minimo</option><option>medio</option><option>massimo</option></select></label>
+</div>
+</div>
+
+<div class="card">
+<h3>Prove pratiche</h3>
+<table id="prove"><tr><th>Prova</th><th>Stato</th><th>Esito</th><th>Note</th></tr>__RIGHE__</table>
+</div>
+
+<div class="card">
+<h3>Esito dell'unità di competenza</h3>
+<label>Esito<select id="esito_uc"><option value="">— da esprimere a verifica completa —</option><option>idonea</option><option>parzialmente idonea</option><option>non idonea</option></select></label>
+<label style="display:block;margin-top:.6rem">Osservazioni<textarea id="osservazioni" rows="3"></textarea></label>
+</div>
+
+<div class="pulsanti">
+<button class="btn" id="b_intermedia">Pubblica la scheda intermedia</button>
+<button class="btn primario" id="b_chiudi">Chiudi la scheda per la validazione finale</button>
+</div>
+<p class="meta" id="msg"></p>
+
+<div id="riepilogo"></div>
+
+<script>
+const UC = __UC_JSON__;
+const PROVE = __PROVE_JSON__;
+const CHIAVE = 'faca-esito-' + UC.codice;
+const $ = id => document.getElementById(id);
+const campi = ['candidato','data','esperto','tav','quiz_ok','quiz_giudizio','esito_uc','osservazioni'];
+function leggi(){
+  const d = {}; campi.forEach(c => d[c] = $(c).value); d.quiz_svolto = $('quiz_svolto').checked;
+  d.prove = PROVE.map(p => ({codice:p.codice, titolo:p.titolo, tipo:p.tipo,
+    stato: $('st_'+p.codice).value, esito: $('es_'+p.codice).value, note: $('no_'+p.codice).value}));
+  return d;
+}
+function scrivi(d){
+  campi.forEach(c => { if (d[c] !== undefined) $(c).value = d[c]; });
+  $('quiz_svolto').checked = !!d.quiz_svolto;
+  (d.prove||[]).forEach(p => { if ($('st_'+p.codice)) { $('st_'+p.codice).value=p.stato; $('es_'+p.codice).value=p.esito; $('no_'+p.codice).value=p.note; } });
+}
+try { const s = localStorage.getItem(CHIAVE); if (s) scrivi(JSON.parse(s)); } catch(e) {}
+document.addEventListener('input', () => { try { localStorage.setItem(CHIAVE, JSON.stringify(leggi())); } catch(e) {} });
+function esc(s){ const x=document.createElement('div'); x.textContent=s==null?'':s; return x.innerHTML; }
+function problemi(d){
+  const p = [];
+  if (!d.candidato) p.push('manca il candidato');
+  if (!d.esperto || !d.tav) p.push("mancano l'esperto o il TAV");
+  if (!d.quiz_svolto || !d.quiz_giudizio) p.push('verifica delle conoscenze non registrata');
+  d.prove.forEach(x => { if (x.stato === 'svolta' && !x.esito) p.push('esito mancante per ' + x.codice); });
+  return p;
+}
+function riepilogo(d, finale){
+  const svolte = d.prove.filter(x => x.stato === 'svolta');
+  const dafare = d.prove.filter(x => x.stato === 'da svolgere');
+  const na = d.prove.filter(x => x.stato === 'non prevista');
+  const lista = a => a.length ? '<ul class="lista">' + a.map(x => `<li><b>${esc(x.codice)}</b> · ${esc(x.titolo)}${x.esito?' · esito '+esc(x.esito):''}${x.note?' · '+esc(x.note):''}</li>`).join('') + '</ul>' : '<p class="meta">Nessuna.</p>';
+  return `<div class="card scheda-esito">
+  <p><span class="tag ${finale?'trad':'dasv'}">${finale?'SCHEDA COMPLETA · pronta per la validazione finale':'SCHEDA INTERMEDIA · verifica non ancora completa'}</span></p>
+  <h3>Scheda di esito · ${esc(UC.titolo)}</h3>
+  <p class="meta">${esc(UC.intestazione)}<br>Qualificazione: ${esc(UC.qualificazione)}</p>
+  <table>
+   <tr><th>Candidato</th><td>${esc(d.candidato)}</td></tr>
+   <tr><th>Data</th><td>${esc(d.data)}</td></tr>
+   <tr><th>Organismo valutativo</th><td>Esperto: ${esc(d.esperto)} · TAV: ${esc(d.tav)}</td></tr>
+   <tr><th>Conoscenze</th><td>${d.quiz_svolto?'Quiz svolto: '+esc(d.quiz_ok)+' risposte corrette su '+UC.nq+' · copertura '+esc(d.quiz_giudizio||'—'):'Quiz non ancora svolto'}</td></tr>
+   <tr><th>Esito dell'unità</th><td>${finale?esc(d.esito_uc):'da esprimere a verifica completa'}</td></tr>
+  </table>
+  <h3>Prove pratiche svolte</h3>${lista(svolte)}
+  <h3>Prove pratiche da svolgere</h3>${lista(dafare)}
+  ${na.length?'<h3>Prove non previste per questo candidato</h3>'+lista(na):''}
+  ${d.osservazioni?'<h3>Osservazioni</h3><p>'+esc(d.osservazioni)+'</p>':''}
+  <p class="meta">Generata il ${new Date().toLocaleString('it-IT')} · prototipo FACA, senza valore di attestazione.</p>
+  <div class="pulsanti"><button class="btn" onclick="window.print()">Stampa o salva in PDF</button><button class="btn" id="b_scarica">Scarica i dati (JSON)</button></div>
+  </div>`;
+}
+function mostra(finale){
+  const d = leggi();
+  const p = problemi(d);
+  if (finale) {
+    if (d.prove.some(x => x.stato === 'da svolgere')) p.push('ci sono prove pratiche ancora da svolgere: pubblica la scheda intermedia');
+    if (!d.esito_uc) p.push("manca l'esito dell'unità di competenza");
+  }
+  if (p.length && (finale || !d.candidato)) { $('msg').textContent = 'Non posso ' + (finale?'chiudere':'pubblicare') + ' la scheda: ' + p.join('; ') + '.'; return; }
+  $('msg').textContent = p.length ? 'Scheda intermedia pubblicata. Da completare: ' + p.join('; ') + '.' : '';
+  $('riepilogo').innerHTML = riepilogo(d, finale);
+  $('b_scarica').onclick = () => {
+    const blob = new Blob([JSON.stringify({uc:UC, finale, ...d}, null, 2)], {type:'application/json'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+    a.download = 'esito_' + UC.codice + '_' + (d.candidato||'candidato').replace(/[^A-Za-z0-9]+/g,'_') + (finale?'_finale':'_intermedia') + '.json'; a.click();
+  };
+  $('riepilogo').scrollIntoView({behavior:'smooth'});
+}
+$('b_intermedia').onclick = () => mostra(false);
+$('b_chiudi').onclick = () => mostra(true);
+</script>
+<style>
+.card { margin-bottom:1rem; }
+.campi { display:grid; gap:.75rem; grid-template-columns:repeat(auto-fit,minmax(13rem,1fr)); }
+label { font-size:.88rem; color:var(--muted); }
+input, select, textarea { display:block; width:100%; font:inherit; color:var(--ink); padding:.45rem .55rem; border:1px solid var(--line); border-radius:8px; margin-top:.2rem; background:#fff; }
+label.riga { display:flex; gap:.5rem; align-items:center; margin-bottom:.6rem; color:var(--ink); }
+label.riga input { width:auto; margin:0; }
+#prove select, #prove input { min-width:7rem; }
+.pulsanti { display:flex; flex-wrap:wrap; gap:.6rem; margin:1rem 0; }
+.btn { font:inherit; padding:.7rem 1.2rem; border-radius:10px; border:1px solid var(--accent); background:#fff; color:var(--accent); cursor:pointer; }
+.btn.primario { background:var(--accent); color:#fff; }
+.scheda-esito { border:2px solid var(--ink); }
+@media print { header, .avviso, .card:not(.scheda-esito), .pulsanti, #msg, footer { display:none !important; } .scheda-esito { border:0; } }
+</style>
+"""
+
+
+def genera_esito(s, d, nq):
+    righe = ""
+    for p in s["prove"]:
+        c = E(p["codice"])
+        tipo = "simulatore" if p["tipo"] == "simulatore" else "tradizionale"
+        righe += (f'<tr><td><a href="../prove/{c}.html">{E(p["titolo"])}</a><br><span class="meta">{c} · {tipo}</span></td>'
+                  f'<td><select id="st_{c}"><option>da svolgere</option><option>svolta</option><option>non prevista</option></select></td>'
+                  f'<td><select id="es_{c}"><option value="">—</option><option>minimo</option><option>medio</option><option>massimo</option><option>non superata</option></select></td>'
+                  f'<td><input id="no_{c}"></td></tr>')
+    ucj = {"codice": s["uc"], "titolo": d["titolo"], "qualificazione": s["qualificazione"],
+           "intestazione": html.unescape(intestazione_uc(d)), "nq": nq}
+    prj = [{"codice": p["codice"], "titolo": p["titolo"], "tipo": p["tipo"]} for p in s["prove"]]
+    corpo = (ESITO_SCRIPT.replace("__RIGHE__", righe).replace("__NQ__", str(nq))
+             .replace("__UC_JSON__", json.dumps(ucj, ensure_ascii=False))
+             .replace("__PROVE_JSON__", json.dumps(prj, ensure_ascii=False)))
+    return pagina(f"Esito · {d['titolo']}",
+                  [("FACA", "index.html"), (s["qualificazione"], f"sessione/{s['uc']}.html")],
+                  d["titolo"], intestazione_uc(d) + " · Registrazione dell'esito", corpo, "../")
+
+
 def genera_sessione(s, d, domande, uc_tutte, sess_per_uc):
     c = s["uc"]
     nota = f'<p class="meta">{E(s["nota_qualificazione"])}</p>' if s.get("nota_qualificazione") else ""
@@ -241,7 +391,8 @@ def genera_sessione(s, d, domande, uc_tutte, sess_per_uc):
 {nota_cop}
 
 <h2><span class="n">4</span>Esito della verifica</h2>
-<p>Secondo la procedura SIV, l'Organismo valutativo esprime per ciascuna abilità e conoscenza un giudizio di copertura (minimo, medio, massimo) e per l'unità di competenza un esito di idoneità (idonea, parzialmente idonea, non idonea). La scheda di registrazione dell'esito è in preparazione.</p>
+<p>Secondo la procedura SIV, l'Organismo valutativo esprime per ciascuna abilità e conoscenza un giudizio di copertura (minimo, medio, massimo) e per l'unità di competenza un esito di idoneità (idonea, parzialmente idonea, non idonea). </p>
+<p><a class="card" href="../esito/{E(c)}.html" style="border-color:var(--accent)"><b>Registra l'esito della verifica</b><br><span class='meta'>Il verificatore segna quiz e prove pratiche svolte e pubblica la scheda intermedia, con le prove ancora da svolgere, oppure chiude la scheda completa per la validazione finale. Segnaposto in prototipo.</span></a></p>
 
 <h2><span class="n">5</span>Altre competenze da verificare</h2>
 <h3>Altre unità di competenza della qualificazione</h3>
@@ -321,6 +472,7 @@ def main():
             n_prove += 1
         if quiz.get(c):
             scrivi(f"quiz/{c}.html", genera_quiz(c, d, quiz[c], s))
+        scrivi(f"esito/{c}.html", genera_esito(s, d, len(quiz.get(c, []))))
         scrivi(f"sessione/{c}.html", genera_sessione(s, d, quiz.get(c, []), uc, sess_per_uc))
         print(f"sessione/{c}.html · {len(quiz.get(c, []))} domande · {len(s['prove'])} prove")
     print(f"index.html, documenti.html, {n_prove} schede di prova")

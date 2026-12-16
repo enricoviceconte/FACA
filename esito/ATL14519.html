@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esito · Esecuzione delle lavorazioni su macchine utensili a CN · FACA</title>
+<link rel="stylesheet" href="../assets/stile.css">
+</head>
+<body>
+<header>
+  <div class="briciole"><a href="../index.html">FACA</a> · <a href="../sessione/ATL14519.html">Operatore macchine a controllo numerico</a></div>
+  <h1>Esecuzione delle lavorazioni su macchine utensili a CN</h1>
+  <p>Unità di competenza ATL14519 (codice regionale da acquisire) · EQF 3 · SEP 10 · ADA.10.02.04, ADA.10.02.05 · Registrazione dell'esito</p>
+</header>
+<main>
+<div class="avviso"><b>Avvertenza</b>Versione di prova. Le unità di test e le prove pratiche sono in bozza: prima di qualsiasi uso a fini di validazione o certificazione devono essere riviste e validate dall&#x27;esperto del settore economico-professionale e dal TAV (Tecnico della pianificazione e realizzazione di attività valutative).</div>
+
+<div class="avviso" style="background:#eef2ff;border-color:#a5b4fc;color:#1e1b4b"><b>Segnaposto</b>Questa scheda è un prototipo di registrazione dell'esito. I dati restano solo su questo dispositivo e nel file che si scarica: non vengono inviati alla Regione né archiviati da FACA. La registrazione ufficiale sarà integrata dopo la validazione della procedura.</div>
+<div class="card">
+<h3>Dati della sessione</h3>
+<div class="campi">
+<label>Candidato (nome o codice)<input id="candidato"></label>
+<label>Data della verifica<input id="data" type="date"></label>
+<label>Esperto di settore<input id="esperto"></label>
+<label>TAV<input id="tav"></label>
+</div>
+</div>
+
+<div class="card">
+<h3>Verifica delle conoscenze</h3>
+<label class="riga"><input type="checkbox" id="quiz_svolto"> Quiz svolto</label>
+<div class="campi">
+<label>Risposte corrette<input id="quiz_ok" type="number" min="0" max="11"> <span class="meta">su 11</span></label>
+<label>Giudizio di copertura<select id="quiz_giudizio"><option value="">—</option><option>minimo</option><option>medio</option><option>massimo</option></select></label>
+</div>
+</div>
+
+<div class="card">
+<h3>Prove pratiche</h3>
+<table id="prove"><tr><th>Prova</th><th>Stato</th><th>Esito</th><th>Note</th></tr><tr><td><a href="../prove/FACA-ATL14519-PR01.html">Simulazione di un ciclo di lavorazione al simulatore CN</a><br><span class="meta">FACA-ATL14519-PR01 · simulatore</span></td><td><select id="st_FACA-ATL14519-PR01"><option>da svolgere</option><option>svolta</option><option>non prevista</option></select></td><td><select id="es_FACA-ATL14519-PR01"><option value="">—</option><option>minimo</option><option>medio</option><option>massimo</option><option>non superata</option></select></td><td><input id="no_FACA-ATL14519-PR01"></td></tr><tr><td><a href="../prove/FACA-ATL14519-PR02.html">Lavorazione di un pezzo campione sulla macchina CN</a><br><span class="meta">FACA-ATL14519-PR02 · tradizionale</span></td><td><select id="st_FACA-ATL14519-PR02"><option>da svolgere</option><option>svolta</option><option>non prevista</option></select></td><td><select id="es_FACA-ATL14519-PR02"><option value="">—</option><option>minimo</option><option>medio</option><option>massimo</option><option>non superata</option></select></td><td><input id="no_FACA-ATL14519-PR02"></td></tr><tr><td><a href="../prove/FACA-ATL14519-PR03.html">Analisi del ciclo e proposta di miglioramento</a><br><span class="meta">FACA-ATL14519-PR03 · tradizionale</span></td><td><select id="st_FACA-ATL14519-PR03"><option>da svolgere</option><option>svolta</option><option>non prevista</option></select></td><td><select id="es_FACA-ATL14519-PR03"><option value="">—</option><option>minimo</option><option>medio</option><option>massimo</option><option>non superata</option></select></td><td><input id="no_FACA-ATL14519-PR03"></td></tr></table>
+</div>
+
+<div class="card">
+<h3>Esito dell'unità di competenza</h3>
+<label>Esito<select id="esito_uc"><option value="">— da esprimere a verifica completa —</option><option>idonea</option><option>parzialmente idonea</option><option>non idonea</option></select></label>
+<label style="display:block;margin-top:.6rem">Osservazioni<textarea id="osservazioni" rows="3"></textarea></label>
+</div>
+
+<div class="pulsanti">
+<button class="btn" id="b_intermedia">Pubblica la scheda intermedia</button>
+<button class="btn primario" id="b_chiudi">Chiudi la scheda per la validazione finale</button>
+</div>
+<p class="meta" id="msg"></p>
+
+<div id="riepilogo"></div>
+
+<script>
+const UC = {"codice": "ATL14519", "titolo": "Esecuzione delle lavorazioni su macchine utensili a CN", "qualificazione": "Operatore macchine a controllo numerico", "intestazione": "Unità di competenza ATL14519 (codice regionale da acquisire) · EQF 3 · SEP 10 · ADA.10.02.04, ADA.10.02.05", "nq": 11};
+const PROVE = [{"codice": "FACA-ATL14519-PR01", "titolo": "Simulazione di un ciclo di lavorazione al simulatore CN", "tipo": "simulatore"}, {"codice": "FACA-ATL14519-PR02", "titolo": "Lavorazione di un pezzo campione sulla macchina CN", "tipo": "tradizionale"}, {"codice": "FACA-ATL14519-PR03", "titolo": "Analisi del ciclo e proposta di miglioramento", "tipo": "tradizionale"}];
+const CHIAVE = 'faca-esito-' + UC.codice;
+const $ = id => document.getElementById(id);
+const campi = ['candidato','data','esperto','tav','quiz_ok','quiz_giudizio','esito_uc','osservazioni'];
+function leggi(){
+  const d = {}; campi.forEach(c => d[c] = $(c).value); d.quiz_svolto = $('quiz_svolto').checked;
+  d.prove = PROVE.map(p => ({codice:p.codice, titolo:p.titolo, tipo:p.tipo,
+    stato: $('st_'+p.codice).value, esito: $('es_'+p.codice).value, note: $('no_'+p.codice).value}));
+  return d;
+}
+function scrivi(d){
+  campi.forEach(c => { if (d[c] !== undefined) $(c).value = d[c]; });
+  $('quiz_svolto').checked = !!d.quiz_svolto;
+  (d.prove||[]).forEach(p => { if ($('st_'+p.codice)) { $('st_'+p.codice).value=p.stato; $('es_'+p.codice).value=p.esito; $('no_'+p.codice).value=p.note; } });
+}
+try { const s = localStorage.getItem(CHIAVE); if (s) scrivi(JSON.parse(s)); } catch(e) {}
+document.addEventListener('input', () => { try { localStorage.setItem(CHIAVE, JSON.stringify(leggi())); } catch(e) {} });
+function esc(s){ const x=document.createElement('div'); x.textContent=s==null?'':s; return x.innerHTML; }
+function problemi(d){
+  const p = [];
+  if (!d.candidato) p.push('manca il candidato');
+  if (!d.esperto || !d.tav) p.push("mancano l'esperto o il TAV");
+  if (!d.quiz_svolto || !d.quiz_giudizio) p.push('verifica delle conoscenze non registrata');
+  d.prove.forEach(x => { if (x.stato === 'svolta' && !x.esito) p.push('esito mancante per ' + x.codice); });
+  return p;
+}
+function riepilogo(d, finale){
+  const svolte = d.prove.filter(x => x.stato === 'svolta');
+  const dafare = d.prove.filter(x => x.stato === 'da svolgere');
+  const na = d.prove.filter(x => x.stato === 'non prevista');
+  const lista = a => a.length ? '<ul class="lista">' + a.map(x => `<li><b>${esc(x.codice)}</b> · ${esc(x.titolo)}${x.esito?' · esito '+esc(x.esito):''}${x.note?' · '+esc(x.note):''}</li>`).join('') + '</ul>' : '<p class="meta">Nessuna.</p>';
+  return `<div class="card scheda-esito">
+  <p><span class="tag ${finale?'trad':'dasv'}">${finale?'SCHEDA COMPLETA · pronta per la validazione finale':'SCHEDA INTERMEDIA · verifica non ancora completa'}</span></p>
+  <h3>Scheda di esito · ${esc(UC.titolo)}</h3>
+  <p class="meta">${esc(UC.intestazione)}<br>Qualificazione: ${esc(UC.qualificazione)}</p>
+  <table>
+   <tr><th>Candidato</th><td>${esc(d.candidato)}</td></tr>
+   <tr><th>Data</th><td>${esc(d.data)}</td></tr>
+   <tr><th>Organismo valutativo</th><td>Esperto: ${esc(d.esperto)} · TAV: ${esc(d.tav)}</td></tr>
+   <tr><th>Conoscenze</th><td>${d.quiz_svolto?'Quiz svolto: '+esc(d.quiz_ok)+' risposte corrette su '+UC.nq+' · copertura '+esc(d.quiz_giudizio||'—'):'Quiz non ancora svolto'}</td></tr>
+   <tr><th>Esito dell'unità</th><td>${finale?esc(d.esito_uc):'da esprimere a verifica completa'}</td></tr>
+  </table>
+  <h3>Prove pratiche svolte</h3>${lista(svolte)}
+  <h3>Prove pratiche da svolgere</h3>${lista(dafare)}
+  ${na.length?'<h3>Prove non previste per questo candidato</h3>'+lista(na):''}
+  ${d.osservazioni?'<h3>Osservazioni</h3><p>'+esc(d.osservazioni)+'</p>':''}
+  <p class="meta">Generata il ${new Date().toLocaleString('it-IT')} · prototipo FACA, senza valore di attestazione.</p>
+  <div class="pulsanti"><button class="btn" onclick="window.print()">Stampa o salva in PDF</button><button class="btn" id="b_scarica">Scarica i dati (JSON)</button></div>
+  </div>`;
+}
+function mostra(finale){
+  const d = leggi();
+  const p = problemi(d);
+  if (finale) {
+    if (d.prove.some(x => x.stato === 'da svolgere')) p.push('ci sono prove pratiche ancora da svolgere: pubblica la scheda intermedia');
+    if (!d.esito_uc) p.push("manca l'esito dell'unità di competenza");
+  }
+  if (p.length && (finale || !d.candidato)) { $('msg').textContent = 'Non posso ' + (finale?'chiudere':'pubblicare') + ' la scheda: ' + p.join('; ') + '.'; return; }
+  $('msg').textContent = p.length ? 'Scheda intermedia pubblicata. Da completare: ' + p.join('; ') + '.' : '';
+  $('riepilogo').innerHTML = riepilogo(d, finale);
+  $('b_scarica').onclick = () => {
+    const blob = new Blob([JSON.stringify({uc:UC, finale, ...d}, null, 2)], {type:'application/json'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+    a.download = 'esito_' + UC.codice + '_' + (d.candidato||'candidato').replace(/[^A-Za-z0-9]+/g,'_') + (finale?'_finale':'_intermedia') + '.json'; a.click();
+  };
+  $('riepilogo').scrollIntoView({behavior:'smooth'});
+}
+$('b_intermedia').onclick = () => mostra(false);
+$('b_chiudi').onclick = () => mostra(true);
+</script>
+<style>
+.card { margin-bottom:1rem; }
+.campi { display:grid; gap:.75rem; grid-template-columns:repeat(auto-fit,minmax(13rem,1fr)); }
+label { font-size:.88rem; color:var(--muted); }
+input, select, textarea { display:block; width:100%; font:inherit; color:var(--ink); padding:.45rem .55rem; border:1px solid var(--line); border-radius:8px; margin-top:.2rem; background:#fff; }
+label.riga { display:flex; gap:.5rem; align-items:center; margin-bottom:.6rem; color:var(--ink); }
+label.riga input { width:auto; margin:0; }
+#prove select, #prove input { min-width:7rem; }
+.pulsanti { display:flex; flex-wrap:wrap; gap:.6rem; margin:1rem 0; }
+.btn { font:inherit; padding:.7rem 1.2rem; border-radius:10px; border:1px solid var(--accent); background:#fff; color:var(--accent); cursor:pointer; }
+.btn.primario { background:var(--accent); color:#fff; }
+.scheda-esito { border:2px solid var(--ink); }
+@media print { header, .avviso, .card:not(.scheda-esito), .pulsanti, #msg, footer { display:none !important; } .scheda-esito { border:0; } }
+</style>
+
+</main>
+<footer>FACA · Fondazione Aerospazio Campania Academy · Sistema di test per il SIV della Regione Campania</footer>
+</body>
+</html>
