@@ -1,0 +1,45 @@
+codice: FACA-559-C05-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo meccanico (settore aeronautico)
+  sep: '10'
+  ada: ADA.10.05.10
+  uc_codice: '559'
+  uc_titolo: Collaudo di pezzi e particolari meccanici aeronautici
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Elementi di matematica e geometria
+  risultato_atteso_atlante: Rilevazione quote dei pezzi lavorati sulla macchina utensile
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quattro fori sono equidistanti su una circonferenza di diametro 100 mm. Qual è la distanza tra i centri di due
+    fori adiacenti?
+  contesto: controllo dimensionale e collaudo di particolari meccanici aeronautici
+  risorse: null
+  setting: null
+  tempo_min: 2
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Circa 70,7 mm
+  distrattori:
+  - 50 mm
+  - 100 mm
+  - Circa 78,5 mm
+  spiegazione: 'I centri adiacenti sottendono un angolo di 90°: la corda vale D × sin(45°) = 100 × 0,707 = 70,7 mm, pari al
+    lato del quadrato inscritto. 78,5 mm è un quarto della circonferenza, cioè la lunghezza dell''arco, non della corda.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

@@ -1,0 +1,45 @@
+codice: FACA-559-C02-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo meccanico (settore aeronautico)
+  sep: '10'
+  ada: ADA.10.05.10
+  uc_codice: '559'
+  uc_titolo: Collaudo di pezzi e particolari meccanici aeronautici
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Principali strumenti di misura e relativi campi di applicazione
+  risultato_atteso_atlante: Rilevazione quote dei pezzi lavorati sulla macchina utensile
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Come si usa correttamente un comparatore per controllare un'altezza in serie?
+  contesto: controllo dimensionale e collaudo di particolari meccanici aeronautici
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Lo si azzera su un campione di riferimento, per esempio blocchetti pianparalleli, e si legge lo scostamento
+    del pezzo
+  distrattori:
+  - Si legge direttamente la quota assoluta sul quadrante, senza azzeramento
+  - Lo si usa al posto del calibro per misurare diametri esterni senza supporto
+  - Lo si appoggia al pezzo con l'asta inclinata, per avere più corsa
+  spiegazione: 'Il comparatore è uno strumento differenziale: misura scostamenti rispetto a un riferimento. Va montato su
+    supporto rigido, con l''asta perpendicolare alla superficie, e azzerato su un campione di quota nota.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

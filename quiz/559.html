@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz · Collaudo di pezzi e particolari meccanici aeronautici · FACA</title>
+<style>
+  :root { --ink:#14213d; --muted:#5c677d; --line:#d9dee7; --ok:#15803d; --ko:#b91c1c; --bg:#f7f8fb; --accent:#1d4ed8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  header { background:var(--ink); color:#fff; padding:1.25rem; }
+  header a { color:#cbd5e1; font-size:.85rem; text-decoration:none; }
+  header h1 { margin:.4rem 0 .2rem; font-size:1.25rem; }
+  header p { margin:0; color:#cbd5e1; font-size:.9rem; }
+  main { max-width:44rem; margin:0 auto; padding:1.25rem; }
+  .barra { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin-bottom:1rem; }
+  .barra div { height:100%; background:var(--accent); width:0; transition:width .3s; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:1.25rem; }
+  .meta { color:var(--muted); font-size:.8rem; margin-bottom:.5rem; }
+  .domanda { font-size:1.08rem; font-weight:600; margin:0 0 1rem; }
+  button.opz { display:block; width:100%; text-align:left; font:inherit; padding:.85rem 1rem; margin:.5rem 0;
+    border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; }
+  button.opz:hover:not([disabled]) { border-color:var(--accent); }
+  button.opz.ok { border-color:var(--ok); background:#f0fdf4; }
+  button.opz.ko { border-color:var(--ko); background:#fef2f2; }
+  .spiega { margin-top:1rem; padding:1rem; border-radius:10px; background:#f1f5f9; font-size:.95rem; }
+  .spiega b { display:block; margin-bottom:.25rem; }
+  .descr { margin-top:.75rem; font-size:.8rem; color:var(--muted); }
+  .avanti { margin-top:1rem; font:inherit; padding:.7rem 1.4rem; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
+  .esito h2 { margin-top:0; }
+  .nota { color:var(--muted); font-size:.85rem; margin-top:1.5rem; }
+</style>
+</head>
+<body>
+<header>
+  <a href="../index.html">← FACA · Test per la valutazione delle competenze</a>
+  <h1>Collaudo di pezzi e particolari meccanici aeronautici</h1>
+  <p>Unità di competenza 559 · EQF 4 · Tecnico di collaudo meccanico (settore aeronautico)</p>
+</header>
+<main>
+  <div class="barra"><div id="avanz"></div></div>
+  <div class="card" id="scheda"></div>
+  <p class="nota">Quiz di autovalutazione. Ogni domanda verifica una conoscenza del Repertorio regionale delle qualificazioni della Campania. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo del SIV.</p>
+</main>
+<script>
+const DOMANDE = [{"codice": "FACA-559-C01-Q01", "testo": "A quale temperatura di riferimento si riferiscono, per norma, le quote dei disegni meccanici e le misure di collaudo?", "ok": "20 °C", "no": ["0 °C", "25 °C", "La temperatura dell'officina al momento della misura"], "spiega": "La norma UNI EN ISO 1 fissa a 20 °C la temperatura di riferimento per le specifiche geometriche dei prodotti. Misurare a temperature diverse senza compensazione introduce errori dovuti alla dilatazione termica.", "descr_id": "C01", "descr": "Norme uni, en, iso inerenti il settore meccanico"}, {"codice": "FACA-559-C02-Q01", "testo": "Come si usa correttamente un comparatore per controllare un'altezza in serie?", "ok": "Lo si azzera su un campione di riferimento, per esempio blocchetti pianparalleli, e si legge lo scostamento del pezzo", "no": ["Si legge direttamente la quota assoluta sul quadrante, senza azzeramento", "Lo si usa al posto del calibro per misurare diametri esterni senza supporto", "Lo si appoggia al pezzo con l'asta inclinata, per avere più corsa"], "spiega": "Il comparatore è uno strumento differenziale: misura scostamenti rispetto a un riferimento. Va montato su supporto rigido, con l'asta perpendicolare alla superficie, e azzerato su un campione di quota nota.", "descr_id": "C02", "descr": "Principali strumenti di misura e relativi campi di applicazione"}, {"codice": "FACA-559-C03-Q01", "testo": "Devi controllare una quota con tolleranza totale di 0,02 mm. Quale risoluzione deve avere, indicativamente, lo strumento?", "ok": "Circa 0,002 mm, cioè un decimo della tolleranza o meno", "no": ["0,02 mm, uguale alla tolleranza", "0,05 mm, come un calibro ventesimale", "0,1 mm, perché basta vedere se il pezzo è buono"], "spiega": "La regola pratica chiede che la risoluzione (e l'incertezza) dello strumento sia almeno dieci volte più fine della tolleranza da verificare; altrimenti l'errore di misura pesa troppo sulla decisione di conformità.", "descr_id": "C03", "descr": "Principi di metrologia nel controllo progressivo e nel collaudo finale"}, {"codice": "FACA-559-C03-Q02", "testo": "Perché nel controllo progressivo si verifica il primo pezzo prima di avviare la produzione del lotto?", "ok": "Per accertare che macchina, attrezzature e programma producano pezzi conformi prima di lavorare tutta la serie", "no": ["Perché il primo pezzo è sempre scarto e va buttato", "Perché il collaudo finale non è più necessario", "Per misurare la velocità della macchina"], "spiega": "Il controllo del primo pezzo intercetta errori di piazzamento, utensile o programma quando costano poco. Il controllo in itinere sorveglia poi le derive durante il lotto, e il collaudo finale accerta la conformità del prodotto.", "descr_id": "C03", "descr": "Principi di metrologia nel controllo progressivo e nel collaudo finale"}, {"codice": "FACA-559-C04-Q01", "testo": "A fine turno la produzione ti chiede di rilasciare un lotto urgente, ma una quota è leggermente fuori tolleranza. Come ti comporti?", "ok": "Registri il dato reale, dichiari la non conformità e lasci la decisione a chi ha l'autorità per una deroga", "no": ["Rilasci il lotto, tanto lo scostamento è minimo", "Ripeti la misura con uno strumento meno preciso finché rientra", "Modifichi il TDR scrivendo un valore in tolleranza"], "spiega": "Nel settore aeronautico l'integrità dei dati di collaudo è un obbligo etico e di sicurezza. Il collaudatore non può decidere da solo di accettare un pezzo fuori tolleranza: la deroga segue un processo formale con le funzioni qualità e progettazione.", "descr_id": "C04", "descr": "Codice etico aziendale"}, {"codice": "FACA-559-C05-Q01", "testo": "Quattro fori sono equidistanti su una circonferenza di diametro 100 mm. Qual è la distanza tra i centri di due fori adiacenti?", "ok": "Circa 70,7 mm", "no": ["50 mm", "100 mm", "Circa 78,5 mm"], "spiega": "I centri adiacenti sottendono un angolo di 90°: la corda vale D × sin(45°) = 100 × 0,707 = 70,7 mm, pari al lato del quadrato inscritto. 78,5 mm è un quarto della circonferenza, cioè la lunghezza dell'arco, non della corda.", "descr_id": "C05", "descr": "Elementi di matematica e geometria"}, {"codice": "FACA-559-C06-Q01", "testo": "Quale linguaggio standard è stato definito per scrivere e scambiare i programmi di misura delle macchine a coordinate?", "ok": "DMIS (Dimensional Measuring Interface Standard)", "no": ["G-code ISO dei torni a controllo numerico", "HTML", "SQL"], "spiega": "DMIS è lo standard per descrivere i programmi di ispezione e scambiarli tra software e CMM di costruttori diversi. Il G-code governa le macchine utensili, HTML e SQL non riguardano la misura.", "descr_id": "C06", "descr": "Linguaggi di programmazione collaudo meccanico"}, {"codice": "FACA-559-C07-Q01", "testo": "Prima di misurare con una CMM, perché si qualifica il tastatore sulla sfera di riferimento?", "ok": "Per determinare il diametro effettivo dello stilo e la sua posizione, così che la macchina compensi correttamente i punti", "no": ["Per pulire la punta del tastatore", "Per riscaldare la macchina alla temperatura di lavoro", "Per definire il sistema di coordinate del pezzo"], "spiega": "La qualifica su una sfera certificata ricava raggio effettivo e posizione di ogni stilo: senza di essa le misure risultano spostate. Il sistema di coordinate del pezzo si definisce dopo, con l'allineamento.", "descr_id": "C07", "descr": "Macchine di controllo cmm (macchine di misura a coordinate cartesiane)"}, {"codice": "FACA-559-C07-Q02", "testo": "Con una CMM, a che cosa serve l'allineamento del pezzo (per esempio con il metodo 3-2-1)?", "ok": "A costruire il sistema di coordinate del pezzo a partire dai suoi riferimenti, così che le quote siano misurate come sul disegno", "no": ["A bloccare meccanicamente il pezzo sul piano", "A tarare la macchina rispetto ai campioni nazionali", "A ridurre la temperatura del pezzo"], "spiega": "L'allineamento lega il sistema di coordinate ai riferimenti del disegno: un piano (3 punti), una retta (2 punti) e un punto. Senza allineamento le quote sarebbero riferite alla macchina e non al pezzo.", "descr_id": "C07", "descr": "Macchine di controllo cmm (macchine di misura a coordinate cartesiane)"}, {"codice": "FACA-559-C08-Q01", "testo": "Un pezzo di alluminio lungo 200 mm viene misurato a 30 °C. Con un coefficiente di dilatazione di circa 23 × 10⁻⁶ /°C, di quanto appare più lungo rispetto a 20 °C?", "ok": "Circa 0,046 mm", "no": ["Circa 0,46 mm", "Circa 0,0046 mm", "Non cambia: l'alluminio non si dilata"], "spiega": "ΔL = α × L × ΔT = 23 × 10⁻⁶ × 200 × 10 ≈ 0,046 mm, un valore che può superare tolleranze strette. Per questo si misura in ambiente climatizzato o si compensa la temperatura.", "descr_id": "C08", "descr": "Nozione di tecnologia meccanica e dei materiali"}, {"codice": "FACA-559-C09-Q01", "testo": "Nella designazione di un foro Ø 25 H7, che cosa indica la lettera H?", "ok": "Che lo scostamento inferiore è zero: il foro non può essere più piccolo di 25 mm", "no": ["Che il foro deve essere temprato", "Che la tolleranza è di 7 centesimi", "Che il foro è filettato"], "spiega": "Nel sistema ISO 286 la lettera indica la posizione della zona di tolleranza (H: scostamento inferiore nullo, sistema foro base), il numero il grado di tolleranza IT. Per Ø 25 H7 la quota ammessa va da 25,000 a 25,021 mm.", "descr_id": "C09", "descr": "Quote e tolleranze"}, {"codice": "FACA-559-C09-Q02", "testo": "Sul disegno trovi il simbolo di un cerchio attraversato da una croce in un riquadro di tolleranza. Che cosa prescrive?", "ok": "Una tolleranza di posizione dell'elemento rispetto ai riferimenti indicati", "no": ["Una tolleranza di circolarità", "Una tolleranza di rugosità", "Un foro filettato"], "spiega": "Nelle tolleranze geometriche il cerchio con la croce indica la posizione: l'asse dell'elemento deve trovarsi in una zona attorno alla posizione teorica esatta, definita da quote riquadrate e riferimenti. La circolarità si indica con un semplice cerchio.", "descr_id": "C09", "descr": "Quote e tolleranze"}, {"codice": "FACA-559-C10-Q01", "testo": "Quale norma definisce i requisiti del sistema di gestione per la qualità delle organizzazioni aeronautiche, spaziali e della difesa?", "ok": "UNI EN 9100", "no": ["UNI EN ISO 14001", "UNI EN ISO 3834", "UNI EN ISO 50001"], "spiega": "La EN 9100 (AS9100 negli Stati Uniti) integra la ISO 9001 con requisiti specifici del settore: gestione della configurazione, prevenzione dei FOD, controllo del primo articolo, prodotti contraffatti. La 14001 riguarda l'ambiente, la 3834 la qualità in saldatura, la 50001 l'energia.", "descr_id": "C10", "descr": "Standard di qualità aziendale"}, {"codice": "FACA-559-C11-Q01", "testo": "Quale documento riporta la verifica completa di tutte le caratteristiche del primo pezzo di una nuova produzione aeronautica?", "ok": "Il rapporto di ispezione del primo articolo (FAI, secondo la EN 9102)", "no": ["La bolla di accompagnamento", "Il programma CNC del pezzo", "Il manuale d'uso della CMM"], "spiega": "Il FAI registra, caratteristica per caratteristica, i risultati misurati rispetto ai requisiti del disegno e attesta che il processo produce pezzi conformi. I TDR registrano poi le misure dei controlli ricorrenti e alimentano l'analisi statistica della qualità.", "descr_id": "C11", "descr": "Tipologia di documentazione tecnica (tdr, ccc, ecc..)"}, {"codice": "FACA-559-C12-Q01", "testo": "Quale controllo non distruttivo è adatto a rilevare cricche superficiali su un particolare in lega di alluminio?", "ok": "I liquidi penetranti", "no": ["La magnetoscopia", "La prova di durezza Brinell", "La misura con il calibro"], "spiega": "I liquidi penetranti evidenziano le discontinuità aperte in superficie su qualsiasi materiale non poroso. La magnetoscopia funziona solo sui materiali ferromagnetici, quindi non sull'alluminio; la prova di durezza lascia un'impronta e non cerca cricche.", "descr_id": "C12", "descr": "Metodologie e tecniche di collaudo di pezzi e particolari meccanici aeronautici"}];
+function mescola(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+const ordine = mescola(DOMANDE.map((_,i)=>i));
+let pos = 0, giuste = 0;
+const scheda = document.getElementById('scheda'), barra = document.getElementById('avanz');
+function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+function mostra(){
+  barra.style.width = (pos/DOMANDE.length*100)+'%';
+  if (pos >= DOMANDE.length) { return fine(); }
+  const q = DOMANDE[ordine[pos]];
+  const opz = mescola([{t:q.ok,v:true}, ...q.no.map(t=>({t,v:false}))]);
+  scheda.innerHTML = `<div class="meta">Domanda ${pos+1} di ${DOMANDE.length} · ${esc(q.codice)}</div>
+    <p class="domanda">${esc(q.testo)}</p>` +
+    opz.map((o,i)=>`<button class="opz" data-v="${o.v}">${esc(o.t)}</button>`).join('');
+  scheda.querySelectorAll('button.opz').forEach(b=>b.onclick=()=>rispondi(b,q));
+}
+function rispondi(b,q){
+  const giusta = b.dataset.v === 'true';
+  if (giusta) giuste++;
+  scheda.querySelectorAll('button.opz').forEach(x=>{ x.disabled=true; if(x.dataset.v==='true') x.classList.add('ok'); });
+  if (!giusta) b.classList.add('ko');
+  scheda.insertAdjacentHTML('beforeend', `<div class="spiega"><b>${giusta?'Risposta corretta.':'Risposta non corretta.'}</b>${esc(q.spiega)}
+    <div class="descr">Conoscenza verificata (${esc(q.descr_id)}): «${esc(q.descr)}»</div></div>
+    <button class="avanti">${pos+1<DOMANDE.length?'Domanda successiva':'Vedi il risultato'}</button>`);
+  scheda.querySelector('.avanti').onclick=()=>{ pos++; mostra(); window.scrollTo(0,0); };
+}
+function fine(){
+  const perc = Math.round(giuste/DOMANDE.length*100);
+  scheda.innerHTML = `<div class="esito"><h2>${giuste} risposte corrette su ${DOMANDE.length} (${perc}%)</h2>
+    <p>${perc>=80?'Buona padronanza delle conoscenze di questa unità di competenza.':perc>=60?'Conoscenze in parte presenti: rivedi le spiegazioni delle domande sbagliate.':'Le conoscenze di questa unità vanno consolidate prima di una valutazione.'}</p>
+    <button class="avanti" onclick="location.reload()">Ricomincia</button></div>`;
+}
+mostra();
+</script>
+</body>
+</html>

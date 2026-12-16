@@ -1,0 +1,44 @@
+codice: FACA-559-C01-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo meccanico (settore aeronautico)
+  sep: '10'
+  ada: ADA.10.05.10
+  uc_codice: '559'
+  uc_titolo: Collaudo di pezzi e particolari meccanici aeronautici
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Norme uni, en, iso inerenti il settore meccanico
+  risultato_atteso_atlante: Rilevazione quote dei pezzi lavorati sulla macchina utensile
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: A quale temperatura di riferimento si riferiscono, per norma, le quote dei disegni meccanici e le misure di collaudo?
+  contesto: controllo dimensionale e collaudo di particolari meccanici aeronautici
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: 20 °C
+  distrattori:
+  - 0 °C
+  - 25 °C
+  - La temperatura dell'officina al momento della misura
+  spiegazione: La norma UNI EN ISO 1 fissa a 20 °C la temperatura di riferimento per le specifiche geometriche dei prodotti.
+    Misurare a temperature diverse senza compensazione introduce errori dovuti alla dilatazione termica.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

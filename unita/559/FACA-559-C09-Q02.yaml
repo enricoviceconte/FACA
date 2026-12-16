@@ -1,0 +1,45 @@
+codice: FACA-559-C09-Q02
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo meccanico (settore aeronautico)
+  sep: '10'
+  ada: ADA.10.05.10
+  uc_codice: '559'
+  uc_titolo: Collaudo di pezzi e particolari meccanici aeronautici
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Quote e tolleranze
+  risultato_atteso_atlante: Rilevazione quote dei pezzi lavorati sulla macchina utensile
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Sul disegno trovi il simbolo di un cerchio attraversato da una croce in un riquadro di tolleranza. Che cosa prescrive?
+  contesto: controllo dimensionale e collaudo di particolari meccanici aeronautici
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Una tolleranza di posizione dell'elemento rispetto ai riferimenti indicati
+  distrattori:
+  - Una tolleranza di circolarità
+  - Una tolleranza di rugosità
+  - Un foro filettato
+  spiegazione: 'Nelle tolleranze geometriche il cerchio con la croce indica la posizione: l''asse dell''elemento deve trovarsi
+    in una zona attorno alla posizione teorica esatta, definita da quote riquadrate e riferimenti. La circolarità si indica
+    con un semplice cerchio.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

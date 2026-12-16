@@ -1,0 +1,45 @@
+codice: FACA-559-C07-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo meccanico (settore aeronautico)
+  sep: '10'
+  ada: ADA.10.05.10
+  uc_codice: '559'
+  uc_titolo: Collaudo di pezzi e particolari meccanici aeronautici
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Macchine di controllo cmm (macchine di misura a coordinate cartesiane)
+  risultato_atteso_atlante: Rilevazione quote dei pezzi lavorati sulla macchina utensile
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Prima di misurare con una CMM, perché si qualifica il tastatore sulla sfera di riferimento?
+  contesto: controllo dimensionale e collaudo di particolari meccanici aeronautici
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Per determinare il diametro effettivo dello stilo e la sua posizione, così che la macchina compensi correttamente
+    i punti
+  distrattori:
+  - Per pulire la punta del tastatore
+  - Per riscaldare la macchina alla temperatura di lavoro
+  - Per definire il sistema di coordinate del pezzo
+  spiegazione: 'La qualifica su una sfera certificata ricava raggio effettivo e posizione di ogni stilo: senza di essa le
+    misure risultano spostate. Il sistema di coordinate del pezzo si definisce dopo, con l''allineamento.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

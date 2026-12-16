@@ -1,0 +1,46 @@
+codice: FACA-559-C10-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo meccanico (settore aeronautico)
+  sep: '10'
+  ada: ADA.10.05.10
+  uc_codice: '559'
+  uc_titolo: Collaudo di pezzi e particolari meccanici aeronautici
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Standard di qualità aziendale
+  risultato_atteso_atlante: Rilevazione quote dei pezzi lavorati sulla macchina utensile
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale norma definisce i requisiti del sistema di gestione per la qualità delle organizzazioni aeronautiche, spaziali
+    e della difesa?
+  contesto: controllo dimensionale e collaudo di particolari meccanici aeronautici
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: UNI EN 9100
+  distrattori:
+  - UNI EN ISO 14001
+  - UNI EN ISO 3834
+  - UNI EN ISO 50001
+  spiegazione: 'La EN 9100 (AS9100 negli Stati Uniti) integra la ISO 9001 con requisiti specifici del settore: gestione della
+    configurazione, prevenzione dei FOD, controllo del primo articolo, prodotti contraffatti. La 14001 riguarda l''ambiente,
+    la 3834 la qualità in saldatura, la 50001 l''energia.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null
