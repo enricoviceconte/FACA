@@ -1,0 +1,44 @@
+codice: FACA-581-C01-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: '581'
+  uc_titolo: Saldatura manuale PTH-SMD di componenti elettrici
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Caratteristiche dei reofori e piazzole
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: In un circuito stampato a fori metallizzati (PTH), che cosa sono il reoforo e la piazzola?
+  contesto: saldatura manuale di componenti elettronici PTH-SMD
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Il reoforo è il terminale del componente, la piazzola è l'area di rame su cui si forma il giunto
+  distrattori:
+  - Il reoforo è la pista di rame, la piazzola è il terminale del componente
+  - Il reoforo è il filo di stagno, la piazzola è la punta del saldatore
+  - Il reoforo è il foro del circuito, la piazzola è il corpo plastico del componente
+  spiegazione: Il reoforo è il terminale metallico che esce dal corpo del componente e attraversa il foro; la piazzola (pad)
+    è l'area di rame attorno al foro, collegata alle piste, sulla quale la lega deve bagnare sia il reoforo sia il rame.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

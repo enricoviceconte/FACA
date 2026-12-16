@@ -1,0 +1,46 @@
+codice: FACA-581-C04-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: '581'
+  uc_titolo: Saldatura manuale PTH-SMD di componenti elettrici
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Sollecitazioni meccaniche fondamentali e resistenza dei giunti di saldatura
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Un componente pesante, come un trasformatore o un grosso condensatore, va montato sulla scheda. Come va trattato
+    il giunto di saldatura?
+  contesto: saldatura manuale di componenti elettronici PTH-SMD
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: 'Il giunto non deve reggere il carico: il componente va fissato meccanicamente con staffe, fascette o
+    colla'
+  distrattori:
+  - Si abbonda con lo stagno, perché un giunto più grande regge qualsiasi carico
+  - Basta saldare un solo reoforo, così il componente può oscillare senza rompersi
+  - Si salda a temperatura più alta per rendere il giunto più resistente
+  spiegazione: La lega di stagno ha bassa resistenza meccanica e soffre la fatica da vibrazioni e cicli termici. Il giunto
+    deve garantire la connessione elettrica; il sostegno del peso spetta a un fissaggio meccanico separato.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

@@ -1,0 +1,45 @@
+codice: FACA-581-C06-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: '581'
+  uc_titolo: Saldatura manuale PTH-SMD di componenti elettrici
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Processi di saldatura manuale PTH-SMD
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Saldando a mano un resistore SMD su due piazzole, qual è la sequenza corretta?
+  contesto: saldatura manuale di componenti elettronici PTH-SMD
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Stagnare una piazzola, posizionare il componente e saldarne un lato, poi saldare l'altro lato
+  distrattori:
+  - Inserire i terminali nei fori e saldarli dal lato opposto
+  - Saldare entrambe le piazzole a vuoto e appoggiarvi il componente a freddo
+  - Appoggiare il componente e riscaldare il suo corpo finché lo stagno sotto fonde
+  spiegazione: 'Nei componenti SMD non ci sono fori: si prestagna una piazzola, vi si fissa il componente con la pinzetta
+    saldandone un terminale, se ne verifica l''allineamento e poi si salda l''altro. L''inserimento nei fori è proprio della
+    tecnologia PTH.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

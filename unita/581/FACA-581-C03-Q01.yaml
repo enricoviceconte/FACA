@@ -1,0 +1,45 @@
+codice: FACA-581-C03-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: '581'
+  uc_titolo: Saldatura manuale PTH-SMD di componenti elettrici
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Mezzi e prodotti per la pulizia del saldatore e della punta
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale mezzo è corretto per pulire la punta del saldatore durante il lavoro?
+  contesto: saldatura manuale di componenti elettronici PTH-SMD
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: La spugnetta inumidita con acqua o la lana di ottone
+  distrattori:
+  - Carta abrasiva o lima, per togliere l'ossido fino al metallo
+  - Un panno asciutto e un solvente infiammabile a punta calda
+  - Raschiare la punta contro il bordo del circuito stampato
+  spiegazione: Spugna umida e lana di ottone tolgono residui e ossidi senza intaccare il rivestimento della punta. Lime e
+    abrasivi asportano lo strato protettivo di ferro e la punta si consuma rapidamente; i solventi infiammabili su una punta
+    calda sono un rischio.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

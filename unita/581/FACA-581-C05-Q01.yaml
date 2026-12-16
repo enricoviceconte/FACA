@@ -1,0 +1,45 @@
+codice: FACA-581-C05-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: '581'
+  uc_titolo: Saldatura manuale PTH-SMD di componenti elettrici
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: 'Tipologie e caratteristiche dei saldatori: grandezze delle punte e danni, e cause, ricorrenti'
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: La punta del saldatore è diventata nera e lo stagno non vi aderisce più. Qual è la causa più frequente?
+  contesto: saldatura manuale di componenti elettronici PTH-SMD
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Ossidazione dovuta a temperatura eccessiva o alla punta lasciata calda senza stagno
+  distrattori:
+  - Il saldatore ha una potenza troppo bassa per quella punta
+  - Uso di lega senza piombo al posto della lega stagno-piombo
+  - La punta è stata pulita troppo spesso con la spugna umida
+  spiegazione: Una punta tenuta troppo calda o lasciata a riposo senza un velo di stagno si ossida e non si bagna più (de-wetting).
+    Si previene con temperatura adeguata, pulizia e stagnatura prima di riporre il saldatore; se l'ossido non si rimuove,
+    la punta va sostituita.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

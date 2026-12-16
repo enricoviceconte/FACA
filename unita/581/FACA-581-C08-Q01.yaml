@@ -1,0 +1,45 @@
+codice: FACA-581-C08-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: '581'
+  uc_titolo: Saldatura manuale PTH-SMD di componenti elettrici
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Principi e prerequisiti delle connessioni
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale aspetto indica un giunto PTH ben bagnato?
+  contesto: saldatura manuale di componenti elettronici PTH-SMD
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Superficie liscia e lucida, raccordo concavo che sale lungo il reoforo
+  distrattori:
+  - Una goccia sferica di stagno che non tocca la piazzola
+  - Superficie opaca e granulosa con grande quantità di lega
+  - Lega presente solo sul reoforo e rame della piazzola visibile tutto intorno
+  spiegazione: Una buona bagnatura dà un menisco concavo, con un piccolo angolo di contatto, tra reoforo e piazzola. La goccia
+    sferica o la lega che non copre la piazzola indicano scarsa bagnatura; l'aspetto opaco e granuloso è tipico del giunto
+    freddo o mosso durante il raffreddamento.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

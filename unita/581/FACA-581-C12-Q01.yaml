@@ -1,0 +1,44 @@
+codice: FACA-581-C12-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: '581'
+  uc_titolo: Saldatura manuale PTH-SMD di componenti elettrici
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Modalità di prestagnatura della punta
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Perché si prestagna la punta del saldatore subito dopo averla pulita?
+  contesto: saldatura manuale di componenti elettronici PTH-SMD
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Perché il velo di stagno la protegge dall'ossidazione e migliora il passaggio di calore verso il giunto
+  distrattori:
+  - Perché lo stagno sulla punta abbassa la temperatura del saldatore
+  - Perché così non serve più aggiungere lega durante la saldatura
+  - Perché lo stagno isola elettricamente la punta dal circuito
+  spiegazione: Una punta pulita e prestagnata è protetta dall'aria, si bagna bene e trasferisce il calore rapidamente al reoforo
+    e alla piazzola. La lega per il giunto va comunque apportata durante la saldatura.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

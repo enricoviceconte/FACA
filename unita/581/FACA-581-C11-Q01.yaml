@@ -1,0 +1,47 @@
+codice: FACA-581-C11-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: '581'
+  uc_titolo: Saldatura manuale PTH-SMD di componenti elettrici
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Nomenclatura, composizione chimica e caratteristiche dell'impiego di elettrodi in riferimento ai diversi
+    tipi di materiale da saldare
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Nella saldatura ad arco con elettrodi rivestiti, quando si sceglie un elettrodo a rivestimento basico?
+  contesto: saldatura manuale di componenti elettronici PTH-SMD
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Per acciai strutturali e giunti che richiedono alta tenacità, perché deposita metallo a basso tenore
+    di idrogeno
+  distrattori:
+  - Per saldare componenti elettronici su circuito stampato
+  - Quando si vuole l'arco più facile da innescare e il cordone più estetico
+  - Solo per saldare alluminio e sue leghe
+  spiegazione: Gli elettrodi basici (per esempio E7018) depositano metallo a basso idrogeno e con buona tenacità, adatto ai
+    giunti strutturali; vanno conservati asciutti. I rutili innescano più facilmente e danno cordoni più regolari. Gli elettrodi
+    non si usano nella saldatura dei componenti elettronici.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

@@ -1,0 +1,45 @@
+codice: FACA-581-C02-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: '581'
+  uc_titolo: Saldatura manuale PTH-SMD di componenti elettrici
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Metallurgia della saldatura (in particolare lega binaria Stagno/Piombo)
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Perché la lega stagno-piombo 63/37 è stata a lungo preferita per la saldatura elettronica?
+  contesto: saldatura manuale di componenti elettronici PTH-SMD
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: 'Perché è eutettica: passa da liquida a solida a una sola temperatura, circa 183 °C, senza fase pastosa'
+  distrattori:
+  - Perché fonde a circa 450 °C e quindi resiste meglio al calore
+  - Perché non contiene stagno e non si ossida
+  - Perché resta pastosa a lungo e permette di muovere il componente durante il raffreddamento
+  spiegazione: 'La lega 63Sn/37Pb è eutettica e solidifica di colpo a 183 °C: il giunto non attraversa una fase pastosa in
+    cui un piccolo movimento lo renderebbe granuloso. Le leghe senza piombo imposte dalla RoHS (es. SAC) fondono più in alto,
+    intorno a 217-220 °C.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

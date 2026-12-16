@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz · Saldatura manuale PTH-SMD di componenti elettrici · FACA</title>
+<style>
+  :root { --ink:#14213d; --muted:#5c677d; --line:#d9dee7; --ok:#15803d; --ko:#b91c1c; --bg:#f7f8fb; --accent:#1d4ed8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  header { background:var(--ink); color:#fff; padding:1.25rem; }
+  header a { color:#cbd5e1; font-size:.85rem; text-decoration:none; }
+  header h1 { margin:.4rem 0 .2rem; font-size:1.25rem; }
+  header p { margin:0; color:#cbd5e1; font-size:.9rem; }
+  main { max-width:44rem; margin:0 auto; padding:1.25rem; }
+  .barra { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin-bottom:1rem; }
+  .barra div { height:100%; background:var(--accent); width:0; transition:width .3s; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:1.25rem; }
+  .meta { color:var(--muted); font-size:.8rem; margin-bottom:.5rem; }
+  .domanda { font-size:1.08rem; font-weight:600; margin:0 0 1rem; }
+  button.opz { display:block; width:100%; text-align:left; font:inherit; padding:.85rem 1rem; margin:.5rem 0;
+    border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; }
+  button.opz:hover:not([disabled]) { border-color:var(--accent); }
+  button.opz.ok { border-color:var(--ok); background:#f0fdf4; }
+  button.opz.ko { border-color:var(--ko); background:#fef2f2; }
+  .spiega { margin-top:1rem; padding:1rem; border-radius:10px; background:#f1f5f9; font-size:.95rem; }
+  .spiega b { display:block; margin-bottom:.25rem; }
+  .descr { margin-top:.75rem; font-size:.8rem; color:var(--muted); }
+  .avanti { margin-top:1rem; font:inherit; padding:.7rem 1.4rem; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
+  .esito h2 { margin-top:0; }
+  .nota { color:var(--muted); font-size:.85rem; margin-top:1.5rem; }
+</style>
+</head>
+<body>
+<header>
+  <a href="../index.html">← FACA · Test per la valutazione delle competenze</a>
+  <h1>Saldatura manuale PTH-SMD di componenti elettrici</h1>
+  <p>Unità di competenza 581 · EQF 3 · Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)</p>
+</header>
+<main>
+  <div class="barra"><div id="avanz"></div></div>
+  <div class="card" id="scheda"></div>
+  <p class="nota">Quiz di autovalutazione. Ogni domanda verifica una conoscenza del Repertorio regionale delle qualificazioni della Campania. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo del SIV.</p>
+</main>
+<script>
+const DOMANDE = [{"codice": "FACA-581-C01-Q01", "testo": "In un circuito stampato a fori metallizzati (PTH), che cosa sono il reoforo e la piazzola?", "ok": "Il reoforo è il terminale del componente, la piazzola è l'area di rame su cui si forma il giunto", "no": ["Il reoforo è la pista di rame, la piazzola è il terminale del componente", "Il reoforo è il filo di stagno, la piazzola è la punta del saldatore", "Il reoforo è il foro del circuito, la piazzola è il corpo plastico del componente"], "spiega": "Il reoforo è il terminale metallico che esce dal corpo del componente e attraversa il foro; la piazzola (pad) è l'area di rame attorno al foro, collegata alle piste, sulla quale la lega deve bagnare sia il reoforo sia il rame.", "descr_id": "C01", "descr": "Caratteristiche dei reofori e piazzole"}, {"codice": "FACA-581-C02-Q01", "testo": "Perché la lega stagno-piombo 63/37 è stata a lungo preferita per la saldatura elettronica?", "ok": "Perché è eutettica: passa da liquida a solida a una sola temperatura, circa 183 °C, senza fase pastosa", "no": ["Perché fonde a circa 450 °C e quindi resiste meglio al calore", "Perché non contiene stagno e non si ossida", "Perché resta pastosa a lungo e permette di muovere il componente durante il raffreddamento"], "spiega": "La lega 63Sn/37Pb è eutettica e solidifica di colpo a 183 °C: il giunto non attraversa una fase pastosa in cui un piccolo movimento lo renderebbe granuloso. Le leghe senza piombo imposte dalla RoHS (es. SAC) fondono più in alto, intorno a 217-220 °C.", "descr_id": "C02", "descr": "Metallurgia della saldatura (in particolare lega binaria Stagno/Piombo)"}, {"codice": "FACA-581-C03-Q01", "testo": "Quale mezzo è corretto per pulire la punta del saldatore durante il lavoro?", "ok": "La spugnetta inumidita con acqua o la lana di ottone", "no": ["Carta abrasiva o lima, per togliere l'ossido fino al metallo", "Un panno asciutto e un solvente infiammabile a punta calda", "Raschiare la punta contro il bordo del circuito stampato"], "spiega": "Spugna umida e lana di ottone tolgono residui e ossidi senza intaccare il rivestimento della punta. Lime e abrasivi asportano lo strato protettivo di ferro e la punta si consuma rapidamente; i solventi infiammabili su una punta calda sono un rischio.", "descr_id": "C03", "descr": "Mezzi e prodotti per la pulizia del saldatore e della punta"}, {"codice": "FACA-581-C04-Q01", "testo": "Un componente pesante, come un trasformatore o un grosso condensatore, va montato sulla scheda. Come va trattato il giunto di saldatura?", "ok": "Il giunto non deve reggere il carico: il componente va fissato meccanicamente con staffe, fascette o colla", "no": ["Si abbonda con lo stagno, perché un giunto più grande regge qualsiasi carico", "Basta saldare un solo reoforo, così il componente può oscillare senza rompersi", "Si salda a temperatura più alta per rendere il giunto più resistente"], "spiega": "La lega di stagno ha bassa resistenza meccanica e soffre la fatica da vibrazioni e cicli termici. Il giunto deve garantire la connessione elettrica; il sostegno del peso spetta a un fissaggio meccanico separato.", "descr_id": "C04", "descr": "Sollecitazioni meccaniche fondamentali e resistenza dei giunti di saldatura"}, {"codice": "FACA-581-C05-Q01", "testo": "La punta del saldatore è diventata nera e lo stagno non vi aderisce più. Qual è la causa più frequente?", "ok": "Ossidazione dovuta a temperatura eccessiva o alla punta lasciata calda senza stagno", "no": ["Il saldatore ha una potenza troppo bassa per quella punta", "Uso di lega senza piombo al posto della lega stagno-piombo", "La punta è stata pulita troppo spesso con la spugna umida"], "spiega": "Una punta tenuta troppo calda o lasciata a riposo senza un velo di stagno si ossida e non si bagna più (de-wetting). Si previene con temperatura adeguata, pulizia e stagnatura prima di riporre il saldatore; se l'ossido non si rimuove, la punta va sostituita.", "descr_id": "C05", "descr": "Tipologie e caratteristiche dei saldatori: grandezze delle punte e danni, e cause, ricorrenti"}, {"codice": "FACA-581-C06-Q01", "testo": "Saldando a mano un resistore SMD su due piazzole, qual è la sequenza corretta?", "ok": "Stagnare una piazzola, posizionare il componente e saldarne un lato, poi saldare l'altro lato", "no": ["Inserire i terminali nei fori e saldarli dal lato opposto", "Saldare entrambe le piazzole a vuoto e appoggiarvi il componente a freddo", "Appoggiare il componente e riscaldare il suo corpo finché lo stagno sotto fonde"], "spiega": "Nei componenti SMD non ci sono fori: si prestagna una piazzola, vi si fissa il componente con la pinzetta saldandone un terminale, se ne verifica l'allineamento e poi si salda l'altro. L'inserimento nei fori è proprio della tecnologia PTH.", "descr_id": "C06", "descr": "Processi di saldatura manuale PTH-SMD"}, {"codice": "FACA-581-C07-Q01", "testo": "Devi saldare un filo flessibile su una piazzola o un terminale. Quale preparazione è corretta?", "ok": "Spellare il tratto necessario, attorcigliare i trefoli e prestagnarli prima di saldare", "no": ["Saldare il filo senza spellarlo, il calore scioglie l'isolante", "Spellare abbondantemente e lasciare i trefoli aperti per aumentare il contatto", "Fissare il filo con nastro adesivo e saldare sopra il nastro"], "spiega": "Il filo va spellato della lunghezza giusta, i trefoli vanno attorcigliati e prestagnati: così il filo resta compatto, si ancora bene alla piazzola o al terminale e non lascia trefoli sporgenti che potrebbero causare cortocircuiti.", "descr_id": "C07", "descr": "Procedure di ancoraggio filo-piazzola"}, {"codice": "FACA-581-C08-Q01", "testo": "Quale aspetto indica un giunto PTH ben bagnato?", "ok": "Superficie liscia e lucida, raccordo concavo che sale lungo il reoforo", "no": ["Una goccia sferica di stagno che non tocca la piazzola", "Superficie opaca e granulosa con grande quantità di lega", "Lega presente solo sul reoforo e rame della piazzola visibile tutto intorno"], "spiega": "Una buona bagnatura dà un menisco concavo, con un piccolo angolo di contatto, tra reoforo e piazzola. La goccia sferica o la lega che non copre la piazzola indicano scarsa bagnatura; l'aspetto opaco e granuloso è tipico del giunto freddo o mosso durante il raffreddamento.", "descr_id": "C08", "descr": "Principi e prerequisiti delle connessioni"}, {"codice": "FACA-581-C09-Q01", "testo": "Un saldatore ha potenza nominale di 50 W ed è alimentato dalla rete a 230 V. Quanta corrente assorbe, all'incirca?", "ok": "Circa 0,22 A", "no": ["Circa 4,6 A", "Circa 11 500 A", "Circa 2,2 A"], "spiega": "Dalla relazione P = V × I si ricava I = P / V = 50 / 230 ≈ 0,22 A. Le altre risposte derivano da un rapporto invertito, da una moltiplicazione o da un errore di virgola.", "descr_id": "C09", "descr": "Nozioni di elettrotecnica, corrente convenzionale, potenza nominale del saldatore, linee di alimentazione"}, {"codice": "FACA-581-C10-Q01", "testo": "Di che cosa è fatto, di solito, un circuito stampato rigido di uso comune?", "ok": "Un supporto isolante in vetroresina epossidica (FR4) con piste di rame, protette da un solder mask", "no": ["Una lastra di alluminio con piste di stagno", "Un supporto di rame pieno con piste isolanti di plastica", "Un foglio di carta con piste di inchiostro conduttivo"], "spiega": "Il supporto più diffuso è l'FR4, laminato di fibra di vetro e resina epossidica, su cui sono incise le piste di rame. Il solder mask, spesso verde, copre il rame dove non si deve saldare e lascia scoperte le piazzole.", "descr_id": "C10", "descr": "Nozioni di base dei supporti stampati"}, {"codice": "FACA-581-C11-Q01", "testo": "Nella saldatura ad arco con elettrodi rivestiti, quando si sceglie un elettrodo a rivestimento basico?", "ok": "Per acciai strutturali e giunti che richiedono alta tenacità, perché deposita metallo a basso tenore di idrogeno", "no": ["Per saldare componenti elettronici su circuito stampato", "Quando si vuole l'arco più facile da innescare e il cordone più estetico", "Solo per saldare alluminio e sue leghe"], "spiega": "Gli elettrodi basici (per esempio E7018) depositano metallo a basso idrogeno e con buona tenacità, adatto ai giunti strutturali; vanno conservati asciutti. I rutili innescano più facilmente e danno cordoni più regolari. Gli elettrodi non si usano nella saldatura dei componenti elettronici.", "descr_id": "C11", "descr": "Nomenclatura, composizione chimica e caratteristiche dell'impiego di elettrodi in riferimento ai diversi tipi di materiale da saldare"}, {"codice": "FACA-581-C12-Q01", "testo": "Perché si prestagna la punta del saldatore subito dopo averla pulita?", "ok": "Perché il velo di stagno la protegge dall'ossidazione e migliora il passaggio di calore verso il giunto", "no": ["Perché lo stagno sulla punta abbassa la temperatura del saldatore", "Perché così non serve più aggiungere lega durante la saldatura", "Perché lo stagno isola elettricamente la punta dal circuito"], "spiega": "Una punta pulita e prestagnata è protetta dall'aria, si bagna bene e trasferisce il calore rapidamente al reoforo e alla piazzola. La lega per il giunto va comunque apportata durante la saldatura.", "descr_id": "C12", "descr": "Modalità di prestagnatura della punta"}];
+function mescola(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+const ordine = mescola(DOMANDE.map((_,i)=>i));
+let pos = 0, giuste = 0;
+const scheda = document.getElementById('scheda'), barra = document.getElementById('avanz');
+function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+function mostra(){
+  barra.style.width = (pos/DOMANDE.length*100)+'%';
+  if (pos >= DOMANDE.length) { return fine(); }
+  const q = DOMANDE[ordine[pos]];
+  const opz = mescola([{t:q.ok,v:true}, ...q.no.map(t=>({t,v:false}))]);
+  scheda.innerHTML = `<div class="meta">Domanda ${pos+1} di ${DOMANDE.length} · ${esc(q.codice)}</div>
+    <p class="domanda">${esc(q.testo)}</p>` +
+    opz.map((o,i)=>`<button class="opz" data-v="${o.v}">${esc(o.t)}</button>`).join('');
+  scheda.querySelectorAll('button.opz').forEach(b=>b.onclick=()=>rispondi(b,q));
+}
+function rispondi(b,q){
+  const giusta = b.dataset.v === 'true';
+  if (giusta) giuste++;
+  scheda.querySelectorAll('button.opz').forEach(x=>{ x.disabled=true; if(x.dataset.v==='true') x.classList.add('ok'); });
+  if (!giusta) b.classList.add('ko');
+  scheda.insertAdjacentHTML('beforeend', `<div class="spiega"><b>${giusta?'Risposta corretta.':'Risposta non corretta.'}</b>${esc(q.spiega)}
+    <div class="descr">Conoscenza verificata (${esc(q.descr_id)}): «${esc(q.descr)}»</div></div>
+    <button class="avanti">${pos+1<DOMANDE.length?'Domanda successiva':'Vedi il risultato'}</button>`);
+  scheda.querySelector('.avanti').onclick=()=>{ pos++; mostra(); window.scrollTo(0,0); };
+}
+function fine(){
+  const perc = Math.round(giuste/DOMANDE.length*100);
+  scheda.innerHTML = `<div class="esito"><h2>${giuste} risposte corrette su ${DOMANDE.length} (${perc}%)</h2>
+    <p>${perc>=80?'Buona padronanza delle conoscenze di questa unità di competenza.':perc>=60?'Conoscenze in parte presenti: rivedi le spiegazioni delle domande sbagliate.':'Le conoscenze di questa unità vanno consolidate prima di una valutazione.'}</p>
+    <button class="avanti" onclick="location.reload()">Ricomincia</button></div>`;
+}
+mostra();
+</script>
+</body>
+</html>
