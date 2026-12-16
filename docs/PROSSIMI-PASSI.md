@@ -7,12 +7,9 @@
 - WP2 — Schema della scheda (`schema/unita.schema.yaml`) e programma di controllo (`strumenti/controlla.py`): oggi segnala 0 errori e 23 avvisi, tutti per descrittori troncati o codici regionali mancanti.
 - Due unità di test d'esempio, in bozza: `unita/ATL14519/FACA-ATL14519-C02-Q01.yaml` (CNC, funzione G01) e `unita/3736/FACA-3736-C04-Q01.yaml` (radar).
 
-## Da fare su GitHub (Enrico, 5 minuti)
+## Sito pubblicato
 
-1. Aprire https://github.com/enricoviceconte/faca/settings/pages
-2. Alla voce **Source** scegliere **Deploy from a branch**.
-3. In **Branch** scegliere **main** e la cartella **/ (root)**, poi **Save**.
-4. Dopo 2-3 minuti verificare che si apra https://enricoviceconte.github.io/faca/
+GitHub Pages è attivo: https://enricoviceconte.github.io/FACA/ (il nome del repository è «FACA», in maiuscolo, e l'indirizzo distingue maiuscole e minuscole).
 
 ## Da fare con Chrome acceso sul computer (Claude, con Enrico presente)
 
