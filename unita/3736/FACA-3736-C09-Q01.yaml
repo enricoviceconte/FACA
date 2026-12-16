@@ -1,0 +1,45 @@
+codice: FACA-3736-C09-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo radar
+  sep: '10'
+  ada: ADA.10.05.11
+  uc_codice: '3736'
+  uc_titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Protocolli di rete e Sistemi operativi Linux-based
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Sul banco di collaudo devi verificare se l'unità, con indirizzo 192.168.1.20, risponde in rete. Quale comando
+    Linux usi?
+  contesto: collaudo di unità RF di un radar
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: ping 192.168.1.20
+  distrattori:
+  - ls 192.168.1.20
+  - chmod 192.168.1.20
+  - cd 192.168.1.20
+  spiegazione: 'Il comando ping invia pacchetti ICMP e mostra se l''host risponde e con quale ritardo. ls elenca file, chmod
+    modifica permessi, cd cambia directory: nessuno di questi verifica una connessione di rete.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

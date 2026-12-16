@@ -1,0 +1,45 @@
+codice: FACA-3736-C03-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo radar
+  sep: '10'
+  ada: ADA.10.05.11
+  uc_codice: '3736'
+  uc_titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Principi di funzionamento di un radar
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: L'eco di un bersaglio torna al radar 100 microsecondi dopo l'emissione dell'impulso. A che distanza si trova il
+    bersaglio, all'incirca?
+  contesto: collaudo di unità RF di un radar
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Circa 15 km
+  distrattori:
+  - Circa 30 km
+  - Circa 1,5 km
+  - Circa 150 km
+  spiegazione: La distanza è R = c × t / 2 = (3 × 10⁸ m/s × 100 × 10⁻⁶ s) / 2 = 15 000 m. Si divide per due perché l'impulso
+    percorre il tragitto andata e ritorno; dimenticarlo porta a 30 km.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

@@ -1,0 +1,45 @@
+codice: FACA-3736-C10-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo radar
+  sep: '10'
+  ada: ADA.10.05.11
+  uc_codice: '3736'
+  uc_titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Procedure aziendali di Test di Safety
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Prima di alimentare un'unità ad alta potenza per un test, quale verifica di safety è prioritaria?
+  contesto: collaudo di unità RF di un radar
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Che l'uscita RF sia chiusa su un carico fittizio o un'antenna adeguata e che la messa a terra sia efficiente
+  distrattori:
+  - Che il TDR sia già compilato con i valori attesi
+  - Che l'analizzatore di spettro sia collegato direttamente all'uscita senza attenuatore
+  - Che i pannelli di protezione siano rimossi per vedere meglio l'interno
+  spiegazione: Un trasmettitore acceso senza carico può danneggiarsi per la potenza riflessa ed esporre gli operatori a radiofrequenza;
+    una terra inefficiente espone a rischi elettrici. Le procedure di safety prevedono carico fittizio, terre verificate,
+    protezioni montate e aree interdette.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

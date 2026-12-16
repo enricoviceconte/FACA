@@ -1,0 +1,46 @@
+codice: FACA-3736-C01-Q02
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo radar
+  sep: '10'
+  ada: ADA.10.05.11
+  uc_codice: '3736'
+  uc_titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Tipologie e caratteristiche dei principali componenti di un sistema radar (assiemi/unità a radiofrequenza,
+    trasmettitore, ricevitore, ecc..)
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: A che cosa serve il duplexer in un radar monostatico, che usa una sola antenna?
+  contesto: collaudo di unità RF di un radar
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: A collegare l'antenna alternativamente al trasmettitore e al ricevitore, proteggendo il ricevitore durante
+    la trasmissione
+  distrattori:
+  - Ad aumentare la potenza del trasmettitore raddoppiando il segnale
+  - A convertire il segnale RF in segnale digitale
+  - A far ruotare meccanicamente l'antenna
+  spiegazione: Con un'unica antenna, il duplexer instrada l'impulso di potenza verso l'antenna e isola il ricevitore, che
+    altrimenti sarebbe danneggiato; durante l'ascolto instrada gli echi verso il ricevitore.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

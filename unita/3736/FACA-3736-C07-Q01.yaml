@@ -1,0 +1,45 @@
+codice: FACA-3736-C07-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo radar
+  sep: '10'
+  ada: ADA.10.05.11
+  uc_codice: '3736'
+  uc_titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Norme e procedure aziendali di collaudo di unità radar
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Durante il collaudo una misura risulta fuori dai limiti indicati dalla procedura. Qual è il comportamento corretto?
+  contesto: collaudo di unità RF di un radar
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Registrare il valore reale, dichiarare la non conformità e seguire la procedura aziendale per la gestione
+    dell'anomalia
+  distrattori:
+  - Ripetere la misura finché rientra nei limiti e registrare solo quella
+  - Ritoccare le regolazioni dell'unità fuori procedura per farla passare
+  - Annotare un valore medio tra misura e limite
+  spiegazione: 'Il collaudo vale solo se i dati sono veritieri e tracciabili: il valore fuori tolleranza va registrato così
+    com''è e l''unità va gestita come non conforme, secondo le norme aziendali e le eventuali regolazioni previste dall''ISD.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

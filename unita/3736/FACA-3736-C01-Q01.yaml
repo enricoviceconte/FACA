@@ -1,0 +1,46 @@
+codice: FACA-3736-C01-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo radar
+  sep: '10'
+  ada: ADA.10.05.11
+  uc_codice: '3736'
+  uc_titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Tipologie e caratteristiche dei principali componenti di un sistema radar (assiemi/unità a radiofrequenza,
+    trasmettitore, ricevitore, ecc..)
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: In un radar, quale unità ha il compito di generare gli impulsi a radiofrequenza ad alta potenza da irradiare?
+  contesto: collaudo di unità RF di un radar
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Il trasmettitore
+  distrattori:
+  - Il ricevitore
+  - Il processore di segnale
+  - Il duplexer
+  spiegazione: Il trasmettitore genera e amplifica gli impulsi RF. Il ricevitore amplifica e converte gli echi deboli, il
+    processore di segnale li elabora per estrarre i bersagli, il duplexer commuta l'antenna tra trasmissione e ricezione proteggendo
+    il ricevitore.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

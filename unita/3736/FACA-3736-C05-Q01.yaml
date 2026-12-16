@@ -1,0 +1,47 @@
+codice: FACA-3736-C05-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo radar
+  sep: '10'
+  ada: ADA.10.05.11
+  uc_codice: '3736'
+  uc_titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Tipologie di rischi ESD (rischi delle scariche elettrostatiche) e FOD (danno provocato da un oggetto
+    estraneo)
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Che cosa sono i rischi ESD e FOD in un'area di collaudo di apparati elettronici?
+  contesto: collaudo di unità RF di un radar
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: 'ESD: danni da scariche elettrostatiche ai componenti; FOD: danni da oggetti estranei dimenticati o caduti
+    nell''apparato'
+  distrattori:
+  - 'ESD: rischio di scossa dalla rete; FOD: rischio di incendio da cortocircuito'
+  - 'ESD: errori nei dati di collaudo; FOD: guasti del firmware'
+  - 'ESD: esposizione a radiofrequenza; FOD: rumore acustico degli apparati'
+  spiegazione: 'Le scariche elettrostatiche possono danneggiare i semiconduttori anche senza effetti visibili: si previene
+    con braccialetto e postazione EPA collegati a terra e imballi antistatici. Il FOD è il danno causato da corpi estranei
+    (viti, minuterie, utensili) lasciati nell''apparato: si previene con ordine, conteggio degli attrezzi e ispezioni.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

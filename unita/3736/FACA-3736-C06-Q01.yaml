@@ -1,0 +1,47 @@
+codice: FACA-3736-C06-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Tecnico di collaudo radar
+  sep: '10'
+  ada: ADA.10.05.11
+  uc_codice: '3736'
+  uc_titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+  eqf: 4
+  descrittore_tipo: conoscenza
+  descrittore_testo: Nozioni di disegno tecnico elettrico/elettronico (schemi elettrici, disegni di assiemi, schede di configurazione
+    del prodotto, liste parti, ecc..)
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale documento consente di identificare codice, quantità e riferimento di ogni componente montato in un assieme
+    elettronico?
+  contesto: collaudo di unità RF di un radar
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: La lista parti (distinta base)
+  distrattori:
+  - Lo schema elettrico funzionale
+  - Il Test Data Record
+  - Il manuale d'uso dell'operatore
+  spiegazione: La lista parti elenca per ciascuna voce il codice, la descrizione, la quantità e la sigla di riferimento (per
+    esempio R12, C5) che la collega allo schema e al disegno d'assieme. Lo schema mostra i collegamenti, non le quantità e
+    i codici d'acquisto.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null
