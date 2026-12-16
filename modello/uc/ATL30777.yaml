@@ -1,0 +1,40 @@
+# Unità di competenza pilota del processo P3 (saldatura dei metalli).
+# Trascrizione letterale dall'Atlante INAPP, repertorio Campania, qualificazione "Operatore di saldatura"
+# (id_profilo=5227), competenza #cp30777, verificata in Chrome il 16/12/2026.
+# Codice regionale da acquisire su CAPIRE. I testi riproducono alla lettera la fonte, refusi compresi (es. "metal magma active").
+
+codice: ATL30777
+codice_regionale: null
+titolo: Esecuzione delle operazioni di saldatura con attrezzature tradizionali
+obiettivo: Pezzo lavorato secondo le specifiche progettuali
+eqf: 3
+sep: "10"
+ada: [ADA.10.02.06]
+qualificazioni: [Operatore di saldatura]
+fonte: https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5227&codice_repertorio=SR
+
+conoscenze:
+  - { id: C01, testo: "Modulistica in ambito meccanico: schede istruzioni, programmi di produzione, schede controllo qualità, ecc.", completo: true }
+  - { id: C02, testo: "Normativa uni, en, iso relativa al sistema qualità e alla certificazione dei saldatori", completo: true }
+  - { id: C03, testo: "Tecnologia meccanica dei materiali saldabili", completo: true }
+  - { id: C04, testo: "Tecniche esecutive della saldatura mma, tig, mig/mag in funzione dei materiali, della disposizione e degli spessori dei lembi da unire", completo: true }
+  - { id: C05, testo: "Caratteristiche e modalità d'uso delle macchine saldatrici tig, mig/mag, mma", completo: true }
+  - { id: C06, testo: "Principali strumenti di misura (calibri, micrometri, comparatori, ecc.) e relativi campi di applicazione", completo: true }
+  - { id: C07, testo: "Sollecitazioni meccaniche fondamentali e resistenza dei materiali", completo: true }
+  - { id: C08, testo: "Principali processi di lavorazione meccanica", completo: true }
+  - { id: C09, testo: "Elementi di metallurgia applicata alla saldatura", completo: true }
+  - { id: C10, testo: "Basi del disegno tecnico: segni e simboli, convenzioni, scale e metodi di rappresentazione", completo: true }
+
+abilita:
+  - { id: A01, testo: "Recuperare i difetti dipendenti dall'esecuzione", completo: true }
+  - { id: A02, testo: "Scegliere il tipo di tecnologia, il filo elettrodo idoneo e il gas attivo o inerte per la saldatura", completo: true }
+  - { id: A03, testo: "Preparare la macchina e determinare i parametri tecnologici di saldatura", completo: true }
+  - { id: A04, testo: "Eseguire le lavorazioni preparatorie sui pezzi meccanici da unire (es. cianfrinatura)", completo: true }
+  - { id: A05, testo: "Utilizzare l'apposita attrezzatura per rimuovere le scorie protettive del cordone di saldatura", completo: true }
+  - { id: A06, testo: "Individuare la tipologia di saldatura e la tecnica esecutiva adeguata al tipo di giunto ed alla sua posizione: saldature mma (metal magma active), mig/mag (metal inert gas e metal active gas) e tig (tungsten inert gas)", completo: true }
+  - { id: A07, testo: "Individuare criticità e definire interventi di miglioramento", completo: true }
+  - { id: A08, testo: "Applicare le tecniche di saldatura in sicurezza e nel rispetto delle specifiche di progetto", completo: true }
+  - { id: A09, testo: "Individuare il materiale ausiliario da utilizzare", completo: true }
+  - { id: A10, testo: "Applicare la procedura per il corretto posizionamento del pezzo sulla macchina utilizzando gli appositi fermi od accessori di protezione", completo: true }
+
+performance_da_osservare: null

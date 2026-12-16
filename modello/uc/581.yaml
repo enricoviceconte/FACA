@@ -1,0 +1,44 @@
+# Unità di competenza pilota del processo P2 (montaggio di schede elettroniche).
+# Trascrizione letterale dall'Atlante INAPP, repertorio Campania, qualificazione
+# "Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)" (id_profilo=5201), competenza #cp14444,
+# verificata in Chrome il 16/12/2026. Codice regionale 581 dalla scheda CAPIRE SF 480.
+# Nota: A01 riproduce alla lettera il testo regionale, benché il suo contenuto sembri estraneo alla UC; da segnalare a FACA.
+
+codice: "581"
+codice_regionale: "581"
+titolo: Saldatura manuale PTH-SMD di componenti elettrici
+titolo_atlante: Realizzare la saldatura manuale PTH-SMD di componenti elettrici rispettando le specifiche di disegno e prestando attenzione alla diffusione uniforme della lega di stagno
+eqf: 3
+sep: "10"
+ada: [ADA.10.02.06]
+qualificazioni: [Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)]
+fonte:
+  - https://capire.regione.campania.it/rrtq/public/stampa/sf/480
+  - https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5201&codice_repertorio=SR
+
+conoscenze:
+  - { id: C01, testo: "Caratteristiche dei reofori e piazzole", completo: true }
+  - { id: C02, testo: "Metallurgia della saldatura (in particolare lega binaria Stagno/Piombo)", completo: true }
+  - { id: C03, testo: "Mezzi e prodotti per la pulizia del saldatore e della punta", completo: true }
+  - { id: C04, testo: "Sollecitazioni meccaniche fondamentali e resistenza dei giunti di saldatura", completo: true }
+  - { id: C05, testo: "Tipologie e caratteristiche dei saldatori: grandezze delle punte e danni, e cause, ricorrenti", completo: true }
+  - { id: C06, testo: "Processi di saldatura manuale PTH-SMD", completo: true }
+  - { id: C07, testo: "Procedure di ancoraggio filo-piazzola", completo: true }
+  - { id: C08, testo: "Principi e prerequisiti delle connessioni", completo: true }
+  - { id: C09, testo: "Nozioni di elettrotecnica, corrente convenzionale, potenza nominale del saldatore, linee di alimentazione", completo: true }
+  - { id: C10, testo: "Nozioni di base dei supporti stampati", completo: true }
+  - { id: C11, testo: "Nomenclatura, composizione chimica e caratteristiche dell'impiego di elettrodi in riferimento ai diversi tipi di materiale da saldare", completo: true }
+  - { id: C12, testo: "Modalità di prestagnatura della punta", completo: true }
+
+abilita:
+  - { id: A01, testo: "Misurare periodicamente gli indicatori attraverso la rilevazione e l'analisi dei costi, dei risultati e dei principali indici", completo: true }
+  - { id: A02, testo: "Riscaldare la punta del saldatore alla giusta temperatura", completo: true }
+  - { id: A03, testo: "Realizzare la prestagnatura della punta", completo: true }
+  - { id: A04, testo: "Inserire i reofori nei fori della piazzola, piegandoli verso l'esterno per ottenere una minima stabilità meccanica (onde evitare che il componente possa muoversi durante il processo di saldatura)", completo: true }
+  - { id: A05, testo: "Riscaldare le parti da saldare toccandole fermamente e contemporaneamente con la punta del saldatore", completo: true }
+  - { id: A06, testo: "Tagliare la parte eccedente dei reofori, lasciandoli sporgere per circa 2-3 mm di lunghezza dalla superficie del circuito stampato", completo: true }
+  - { id: A07, testo: "Scegliere la punta del saldatore in base alla saldatura da effettuare", completo: true }
+  - { id: A08, testo: "Valutare la sostituzione della punta, se danneggiata", completo: true }
+  - { id: A09, testo: "Utilizzare le procedure e i prodotti per pulire e lucidare la punta del saldatore", completo: true }
+
+performance_da_osservare: null
