@@ -13,12 +13,12 @@ conoscenze:
   - { id: C01, testo: "Elementi di disegno meccanico", completo: true }
   - { id: C02, testo: "Principali materiali e relative caratteristiche tecnologiche", completo: true }
   - { id: C03, testo: "Principali processi di lavorazione meccanica", completo: true }
-  - { id: C04, testo: "Principali riferimenti legislativi e normativi in materia di iso-9001 per le lavorazioni e costruzio…", completo: false }
-  - { id: C05, testo: "Principali strumenti di misura (calibri, micrometri, comparatori, ecc.) e relativi campi di applicaz…", completo: false }
-  - { id: C06, testo: "Modulistica in ambito meccanico: schede istruzioni, programmi di produzione, schede controllo qualit…", completo: false }
+  - { id: C04, testo: "Principali riferimenti legislativi e normativi in materia di iso-9001 per le lavorazioni e costruzioni meccaniche", completo: true }
+  - { id: C05, testo: "Principali strumenti di misura (calibri, micrometri, comparatori, ecc.) e relativi campi di applicazione", completo: true }
+  - { id: C06, testo: "Modulistica in ambito meccanico: schede istruzioni, programmi di produzione, schede controllo qualità, ecc.", completo: true }
 abilita:
-  - { id: A01, testo: "Leggere ed interpretare i disegni tecnici dei pezzi da lavorare, le indicazioni della scheda del cic…", completo: false }
-  - { id: A02, testo: "Utilizzare metodi e strumenti per il controllo estetico, dimensionale e funzionale del prodotto mont…", completo: false }
-  - { id: A03, testo: "Applicare le procedure per la registrazione dei risultati del controllo qualitativo dei pezzi meccan…", completo: false }
+  - { id: A01, testo: "Leggere ed interpretare i disegni tecnici dei pezzi da lavorare, le indicazioni della scheda del ciclo di lavorazione e della scheda per il controllo qualità", completo: true }
+  - { id: A02, testo: "Utilizzare metodi e strumenti per il controllo estetico, dimensionale e funzionale del prodotto montato ed assemblato rispetto alle specifiche di progettazione e di qualità", completo: true }
+  - { id: A03, testo: "Applicare le procedure per la registrazione dei risultati del controllo qualitativo dei pezzi meccanici su supporto cartaceo e/o informatico", completo: true }
   - { id: A04, testo: "Rilevare e segnalare eventuali anomalie e non conformità dei pezzi meccanici lavorati", completo: true }
 performance_da_osservare: null

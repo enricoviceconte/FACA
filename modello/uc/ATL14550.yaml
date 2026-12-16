@@ -1,5 +1,5 @@
 # Trascrizione letterale dall'Atlante INAPP, repertorio Campania, "Operatore di fresatura" (id_profilo=5231),
-# competenza #cp14550, letta il 12/12/2026. completo: false = voce troncata, da completare sulla scheda originale.
+# competenza #cp14550, letta il 12/12/2026, testo completo verificato il 16/12/2026.
 codice: ATL14550
 codice_regionale: null
 titolo: Approntamento macchine utensili
@@ -10,8 +10,8 @@ ada: [ADA.10.02.04, ADA.10.02.05]
 qualificazioni: [Operatore di fresatura]
 fonte: https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5231&codice_repertorio=SR
 conoscenze:
-  - { id: C01, testo: "Principali riferimenti legislativi e normativi in materia di iso-9001 per le lavorazioni e costruzio…", completo: false }
-  - { id: C02, testo: "Modulistica in ambito meccanico: schede istruzioni, programmi di produzione, schede controllo qualit…", completo: false }
+  - { id: C01, testo: "Principali riferimenti legislativi e normativi in materia di iso-9001 per le lavorazioni e costruzioni meccaniche", completo: true }
+  - { id: C02, testo: "Modulistica in ambito meccanico: schede istruzioni, programmi di produzione, schede controllo qualità, ecc.", completo: true }
   - { id: C03, testo: "Principali processi di lavorazione meccanica", completo: true }
   - { id: C04, testo: "Principali materiali (ghise, acciai, ecc.) e relative caratteristiche tecnologiche", completo: true }
   - { id: C05, testo: "Elementi di elettromeccanica", completo: true }
@@ -20,12 +20,12 @@ conoscenze:
   - { id: C08, testo: "Basi del disegno tecnico: segni e simboli, convenzioni, scale e metodi di rappresentazione", completo: true }
   - { id: C09, testo: "Caratteristiche di attrezzi ed utensili meccanici", completo: true }
 abilita:
-  - { id: A01, testo: "Gestire e controllare la propria area di lavoro mantenendo l'ordine, la pulizia e la funzionalità de…", completo: false }
-  - { id: A02, testo: "Verificare la funzionalità della macchina utensile e l'integrità ed efficienza degli attrezzi selezi…", completo: false }
-  - { id: A03, testo: "Riconoscere le macchine utensili (tradizionali, a controllo numerico computerizzato, centri di lavor…", completo: false }
+  - { id: A01, testo: "Gestire e controllare la propria area di lavoro mantenendo l'ordine, la pulizia e la funzionalità delle attrezzature", completo: true }
+  - { id: A02, testo: "Verificare la funzionalità della macchina utensile e l'integrità ed efficienza degli attrezzi selezionati", completo: true }
+  - { id: A03, testo: "Riconoscere le macchine utensili (tradizionali, a controllo numerico computerizzato, centri di lavoro, sistemi fms) da utilizzare per le diverse fasi di lavorazione", completo: true }
   - { id: A04, testo: "Applicare la procedura per montare/smontare gli attrezzi individuati", completo: true }
   - { id: A05, testo: "Applicare modalità di controllo degli utensili presettati con i dati di presetting", completo: true }
   - { id: A06, testo: "Applicare procedure e tecniche di approntamento strumenti, attrezzature, macchinari", completo: true }
-  - { id: A07, testo: "Leggere ed interpretare i disegni tecnici dei pezzi da lavorare, le indicazioni della scheda del cic…", completo: false }
-  - { id: A08, testo: "Individuare la strumentazione da applicare alle macchine utensili (utensili, attrezzi presa pezzo, p…", completo: false }
+  - { id: A07, testo: "Leggere ed interpretare i disegni tecnici dei pezzi da lavorare, le indicazioni della scheda del ciclo di lavorazione e della scheda per il controllo qualità", completo: true }
+  - { id: A08, testo: "Individuare la strumentazione da applicare alle macchine utensili (utensili, attrezzi presa pezzo, programmi, ecc.)", completo: true }
 performance_da_osservare: null
