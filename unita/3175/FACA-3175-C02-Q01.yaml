@@ -1,0 +1,45 @@
+codice: FACA-3175-C02-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Elementi di geometria (figure geometriche solide e piane)
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale solido geometrico descrive meglio la testa di un rivetto a testa svasata?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Un tronco di cono
+  distrattori:
+  - Un cilindro
+  - Una semisfera
+  - Un prisma a base esagonale
+  spiegazione: La testa svasata è conica e si alloggia nella svasatura del foro, anch'essa a tronco di cono; nei rivetti aeronautici
+    l'angolo di svasatura tipico è 100°. La testa tonda è invece assimilabile a una calotta sferica.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

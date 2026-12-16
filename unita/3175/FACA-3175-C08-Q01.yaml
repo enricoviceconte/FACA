@@ -1,0 +1,45 @@
+codice: FACA-3175-C08-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Strumenti di misura e controllo (righetta metrica, calibrini, micrometri, comparatori, ecc..)
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale strumento permette di verificare rapidamente se un foro è entro tolleranza?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Il calibro a tampone passa/non passa
+  distrattori:
+  - La righetta metrica
+  - Il goniometro
+  - Il martello pneumatico
+  spiegazione: 'Il tampone ha un''estremità «passa», che deve entrare, e una «non passa», che non deve entrare: se il foro
+    le rispetta entrambe è entro tolleranza. La righetta serve per posizioni e passi, non per il diametro dei fori.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

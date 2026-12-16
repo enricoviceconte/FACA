@@ -1,0 +1,46 @@
+codice: FACA-3175-C11-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Tipologie di mastice
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale famiglia di mastici è più usata nella sigillatura strutturale aeronautica, per esempio nei serbatoi integrali?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: I sigillanti polisolfurici bicomponenti
+  distrattori:
+  - Il silicone acetico da edilizia
+  - La colla vinilica
+  - Il grasso al litio
+  spiegazione: 'I polisolfuri resistono ai carburanti e ai fluidi idraulici e si scelgono per classe: a pennello, a estrusione
+    o con tempo di lavorabilità lungo per le superfici di contatto. Essendo bicomponenti, vanno usati entro il loro tempo
+    di lavorabilità.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

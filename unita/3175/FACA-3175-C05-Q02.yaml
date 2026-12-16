@@ -1,0 +1,46 @@
+codice: FACA-3175-C05-Q02
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: 'Il processo di lavorazione della rivettatura: fasi, attività e strumenti'
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Nella rivettatura con martello pneumatico, a che cosa serve il controstampo (tas) tenuto dal lato opposto?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: A fare da incudine contro il gambo del rivetto, per formare la controtesta
+  distrattori:
+  - A trattenere il rivetto perché non ruoti nel foro
+  - A misurare la lunghezza del gambo
+  - A proteggere la testa del rivetto dai colpi
+  spiegazione: Il martello colpisce la testa del rivetto mentre il controstampo, una massa d'acciaio appoggiata all'estremità
+    del gambo, ne provoca lo schiacciamento e forma la controtesta. Martello e controstampo devono lavorare in asse con il
+    rivetto.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

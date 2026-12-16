@@ -1,0 +1,47 @@
+codice: FACA-3175-C05-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: 'Il processo di lavorazione della rivettatura: fasi, attività e strumenti'
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Ribattendo un rivetto pieno, quali proporzioni indicative deve avere la controtesta rispetto al diametro D del
+    gambo?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Diametro circa 1,5 D e altezza circa 0,5 D
+  distrattori:
+  - Diametro circa D e altezza circa 2 D
+  - Diametro circa 3 D e altezza circa 0,1 D
+  - Le dimensioni non contano, basta che il rivetto non si muova
+  spiegazione: Come regola pratica la controtesta ben formata ha diametro di circa una volta e mezza il gambo e altezza di
+    circa metà diametro; per questo, prima della ribattitura, il gambo deve sporgere di circa 1,5 D. Fanno fede le specifiche
+    del costruttore.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

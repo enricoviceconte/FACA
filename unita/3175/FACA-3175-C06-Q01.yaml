@@ -1,0 +1,45 @@
+codice: FACA-3175-C06-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: 'Il processo di lavorazione della foratura: fasi, attività, attrezzi e strumenti'
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Qual è la sequenza corretta per ottenere un foro di precisione per un rivetto in due lamiere sovrapposte?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Foro pilota, allargatura al diametro finale, smontaggio e sbavatura delle lamiere, pulizia dai trucioli
+  distrattori:
+  - Foratura diretta al diametro finale e rivettatura immediata senza smontare
+  - Sbavatura, foratura e poi tracciatura del punto
+  - Rivettatura e successiva foratura del rivetto
+  spiegazione: Il foro pilota guida la punta finale e migliora posizione e circolarità. Dopo la foratura le lamiere si separano
+    per togliere le bave e i trucioli rimasti tra le superfici, che impedirebbero un accoppiamento corretto.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

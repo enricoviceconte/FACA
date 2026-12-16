@@ -1,0 +1,45 @@
+codice: FACA-3175-C03-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Elementi di matematica (unità di misura nazionali ed internazionali)
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Un rivetto ha diametro di 5/32 di pollice. Quanto misura, all'incirca, in millimetri?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Circa 4 mm
+  distrattori:
+  - Circa 5 mm
+  - Circa 3,2 mm
+  - Circa 0,8 mm
+  spiegazione: 'Un pollice vale 25,4 mm: 5/32 × 25,4 = 3,97 mm. Nell''aeronautica convivono misure in pollici, usate per molti
+    elementi di collegamento, e misure metriche: la conversione deve essere sicura.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

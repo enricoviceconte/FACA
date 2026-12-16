@@ -1,0 +1,45 @@
+codice: FACA-3175-C12-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Nozioni di tecnologia dei materiali
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale lega di alluminio è tipica dei rivestimenti di fusoliera per la sua resistenza a fatica?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: La 2024 (lega alluminio-rame), spesso placcata con alluminio puro
+  distrattori:
+  - La 1050 (alluminio quasi puro), per la sua elevata resistenza
+  - L'acciaio inox austenitico
+  - La ghisa grigia
+  spiegazione: La 2024-T3 unisce buona resistenza a fatica e lavorabilità; essendo sensibile alla corrosione si usa placcata
+    (Alclad) o protetta con trattamenti superficiali. L'alluminio puro è troppo poco resistente per gli elementi strutturali.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

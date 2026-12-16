@@ -1,0 +1,45 @@
+codice: FACA-3175-C09-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Tecniche di attrezzeria meccanica
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: A che cosa servono i fissaggi temporanei tipo Cleco nel montaggio di strutture aeronautiche?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: A tenere allineate e serrate le lamiere attraverso i fori già eseguiti, durante foratura e rivettatura
+  distrattori:
+  - A sostituire i rivetti nell'assieme finito
+  - A misurare il diametro dei fori
+  - A distribuire il mastice sulle superfici
+  spiegazione: I Cleco si inseriscono nei fori con l'apposita pinza e, grazie a una molla, stringono le lamiere mantenendone
+    la posizione. Si montano a intervalli regolari e si tolgono uno alla volta man mano che si rivetta.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

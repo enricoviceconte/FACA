@@ -1,0 +1,46 @@
+codice: FACA-3175-C10-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Tecniche di tracciatura
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Tracciando la posizione dei rivetti, quale distanza minima dal bordo della lamiera si adotta di solito, in assenza
+    di indicazioni diverse sul disegno?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Circa 2 volte il diametro del rivetto
+  distrattori:
+  - Circa mezzo diametro
+  - Esattamente 1 mm per qualsiasi rivetto
+  - Circa 10 volte il diametro
+  spiegazione: Una distanza dal bordo di circa 2 D evita che la lamiera si strappi sotto carico; il passo tra rivetti è in
+    genere di 3-4 D. Le quote del disegno e le specifiche del costruttore prevalgono sempre su queste regole pratiche.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

@@ -1,0 +1,46 @@
+codice: FACA-3175-C07-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Norme del disegno tecnico aeronautico (segni, simbologia, convenzioni, scale, metodi di rappresentazione)
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Nella designazione di un rivetto MS20470AD4-5, che cosa indica il numero 4?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Il diametro del gambo, in trentaduesimi di pollice (4/32 = 1/8 di pollice)
+  distrattori:
+  - La lunghezza del gambo in millimetri
+  - Il numero di rivetti per confezione
+  - La classe di resistenza della lamiera
+  spiegazione: Nella designazione MS/NAS il primo numero dopo il materiale indica il diametro in 32esimi di pollice, il secondo
+    la lunghezza in 16esimi di pollice; le lettere AD indicano la lega di alluminio 2117. Leggere bene la designazione evita
+    di montare elementi sbagliati.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

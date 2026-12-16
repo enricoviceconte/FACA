@@ -1,0 +1,46 @@
+codice: FACA-3175-C04-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Montatore di strutture aeronautiche
+  sep: '10'
+  ada: ADA.10.05.07
+  uc_codice: '3175'
+  uc_titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: 'Il processo di lavorazione della masticiatura: fasi, attività e strumenti'
+  risultato_atteso_atlante: Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+    correttamente eseguite.
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Perché si interpone il mastice tra le superfici a contatto di due elementi strutturali prima della rivettatura?
+  contesto: assemblaggio di strutture aeronautiche (foratura, rivettatura, masticiatura)
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Per sigillare il giunto e proteggerlo dalla corrosione, impedendo l'ingresso di umidità
+  distrattori:
+  - Per incollare le parti e poter fare a meno dei rivetti
+  - Per lubrificare la punta durante la foratura
+  - Per segnare la posizione dei fori
+  spiegazione: La masticiatura delle superfici di contatto crea una barriera contro acqua ed elettroliti, causa di corrosione
+    interstiziale e galvanica, e garantisce la tenuta. Va applicata entro il tempo di lavorabilità del prodotto e l'eccesso
+    che fuoriesce va rimosso.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null
