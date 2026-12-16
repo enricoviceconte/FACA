@@ -1,0 +1,47 @@
+codice: FACA-ATL14519-C03-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di fresatura
+  - Operatore alla tornitura
+  - Operatore macchine a controllo numerico
+  sep: '10'
+  ada: ADA.10.02.05
+  uc_codice: ATL14519
+  uc_titolo: Esecuzione delle lavorazioni su macchine utensili a CN
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Elementi di disegno meccanico
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Sul disegno di un albero leggi la quota Ø20 h7. Che cosa indica la sigla h7?
+  contesto: lavorazioni su macchine utensili a controllo numerico
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: 'La tolleranza dell''albero: scostamento superiore zero, campo tutto sotto la quota nominale, grado di
+    precisione IT7'
+  distrattori:
+  - La tolleranza di un foro, con il campo tutto sopra la quota nominale
+  - Il grado di rugosità superficiale richiesto sul diametro
+  - Il tipo di filettatura da eseguire sul diametro
+  spiegazione: Nel sistema ISO di tolleranze le lettere minuscole indicano gli alberi, le maiuscole i fori. Per gli alberi
+    h lo scostamento superiore è zero, e il numero 7 indica il grado di tolleranza IT7, che fissa l'ampiezza del campo.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

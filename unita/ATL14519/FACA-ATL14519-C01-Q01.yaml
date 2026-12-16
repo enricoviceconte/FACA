@@ -1,0 +1,49 @@
+codice: FACA-ATL14519-C01-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di fresatura
+  - Operatore alla tornitura
+  - Operatore macchine a controllo numerico
+  sep: '10'
+  ada: ADA.10.02.05
+  uc_codice: ATL14519
+  uc_titolo: Esecuzione delle lavorazioni su macchine utensili a CN
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Caratteristiche di attrezzi ed utensili meccanici
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Nella tornitura di un acciaio si usa un inserto in metallo duro rivestito (ad esempio TiAlN). A che cosa serve
+    principalmente il rivestimento?
+  contesto: lavorazioni su macchine utensili a controllo numerico
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Aumenta la resistenza all'usura e al calore, permettendo velocità di taglio più alte e una durata maggiore
+    del tagliente
+  distrattori:
+  - Permette di riaffilare l'inserto a mano senza perdere la geometria
+  - Riduce la durezza del tagliente per evitare rotture negli urti
+  - Serve soprattutto a distinguere il grado dell'inserto con il colore
+  spiegazione: 'Il rivestimento ceramico è più duro e più resistente al calore del substrato: riduce l''usura per abrasione
+    e per diffusione e consente velocità di taglio superiori. Gli inserti rivestiti non si riaffilano, e il colore è un effetto
+    del materiale, non la sua funzione.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

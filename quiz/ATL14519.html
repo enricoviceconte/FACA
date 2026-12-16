@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz · Esecuzione delle lavorazioni su macchine utensili a CN · FACA</title>
+<style>
+  :root { --ink:#14213d; --muted:#5c677d; --line:#d9dee7; --ok:#15803d; --ko:#b91c1c; --bg:#f7f8fb; --accent:#1d4ed8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  header { background:var(--ink); color:#fff; padding:1.25rem; }
+  header a { color:#cbd5e1; font-size:.85rem; text-decoration:none; }
+  header h1 { margin:.4rem 0 .2rem; font-size:1.25rem; }
+  header p { margin:0; color:#cbd5e1; font-size:.9rem; }
+  main { max-width:44rem; margin:0 auto; padding:1.25rem; }
+  .barra { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin-bottom:1rem; }
+  .barra div { height:100%; background:var(--accent); width:0; transition:width .3s; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:1.25rem; }
+  .meta { color:var(--muted); font-size:.8rem; margin-bottom:.5rem; }
+  .domanda { font-size:1.08rem; font-weight:600; margin:0 0 1rem; }
+  button.opz { display:block; width:100%; text-align:left; font:inherit; padding:.85rem 1rem; margin:.5rem 0;
+    border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; }
+  button.opz:hover:not([disabled]) { border-color:var(--accent); }
+  button.opz.ok { border-color:var(--ok); background:#f0fdf4; }
+  button.opz.ko { border-color:var(--ko); background:#fef2f2; }
+  .spiega { margin-top:1rem; padding:1rem; border-radius:10px; background:#f1f5f9; font-size:.95rem; }
+  .spiega b { display:block; margin-bottom:.25rem; }
+  .descr { margin-top:.75rem; font-size:.8rem; color:var(--muted); }
+  .avanti { margin-top:1rem; font:inherit; padding:.7rem 1.4rem; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
+  .esito h2 { margin-top:0; }
+  .nota { color:var(--muted); font-size:.85rem; margin-top:1.5rem; }
+</style>
+</head>
+<body>
+<header>
+  <a href="../index.html">← FACA · Test per la valutazione delle competenze</a>
+  <h1>Esecuzione delle lavorazioni su macchine utensili a CN</h1>
+  <p>Unità di competenza ATL14519 · EQF 3 · Operatore di fresatura, Operatore alla tornitura</p>
+</header>
+<main>
+  <div class="barra"><div id="avanz"></div></div>
+  <div class="card" id="scheda"></div>
+  <p class="nota">Quiz di autovalutazione. Ogni domanda verifica una conoscenza del Repertorio regionale delle qualificazioni della Campania. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo del SIV.</p>
+</main>
+<script>
+const DOMANDE = [{"codice": "FACA-ATL14519-C01-Q01", "testo": "Nella tornitura di un acciaio si usa un inserto in metallo duro rivestito (ad esempio TiAlN). A che cosa serve principalmente il rivestimento?", "ok": "Aumenta la resistenza all'usura e al calore, permettendo velocità di taglio più alte e una durata maggiore del tagliente", "no": ["Permette di riaffilare l'inserto a mano senza perdere la geometria", "Riduce la durezza del tagliente per evitare rotture negli urti", "Serve soprattutto a distinguere il grado dell'inserto con il colore"], "spiega": "Il rivestimento ceramico è più duro e più resistente al calore del substrato: riduce l'usura per abrasione e per diffusione e consente velocità di taglio superiori. Gli inserti rivestiti non si riaffilano, e il colore è un effetto del materiale, non la sua funzione.", "descr_id": "C01", "descr": "Caratteristiche di attrezzi ed utensili meccanici"}, {"codice": "FACA-ATL14519-C02-Q01", "testo": "In un programma ISO per una macchina a controllo numerico devi eseguire una passata di fresatura rettilinea in lavoro, con l'avanzamento programmato F. Quale funzione usi?", "ok": "G01, interpolazione lineare alla velocità di avanzamento programmata", "no": ["G00, perché porta l'utensile in posizione nel modo più rapido", "G02, perché è la funzione di movimento in lavoro", "M03, perché avvia il movimento dell'utensile"], "spiega": "G01 muove gli assi in linea retta alla velocità di avanzamento F, ed è quindi la funzione per asportare materiale. G00 è il posizionamento rapido, da usare solo fuori dal pezzo; G02 è l'interpolazione circolare oraria; M03 avvia la rotazione del mandrino, non il movimento degli assi.", "descr_id": "C02", "descr": "Caratteristiche e funzionamento di macchine utensili tradizionali e a cn"}, {"codice": "FACA-ATL14519-C02-Q02", "testo": "Hai appena caricato un programma nuovo e hai già controllato la simulazione grafica. Come esegui il primo pezzo?", "ok": "In modalità blocco singolo, con l'override dei rapidi e dell'avanzamento ridotti, controllando ogni movimento prima di proseguire", "no": ["In automatico con override al 100%, perché la simulazione ha già escluso ogni errore", "In automatico, tenendo aperta la porta della cabina per osservare meglio", "Saltando l'azzeramento del pezzo, che è già memorizzato dal programma precedente"], "spiega": "La simulazione non verifica gli zeri pezzo, le lunghezze utensile e il bloccaggio reali. Il blocco singolo con override ridotto permette di fermare la macchina prima di una collisione. La porta va tenuta chiusa e lo zero pezzo va sempre verificato.", "descr_id": "C02", "descr": "Caratteristiche e funzionamento di macchine utensili tradizionali e a cn"}, {"codice": "FACA-ATL14519-C02-Q03", "testo": "In un programma ISO per centro di lavoro, quale funzione M attiva il refrigerante?", "ok": "M08", "no": ["M03", "M05", "M30"], "spiega": "Nella codifica più diffusa M08 attiva il refrigerante e M09 lo disattiva. M03 avvia il mandrino in senso orario, M05 lo arresta, M30 chiude il programma e torna all'inizio. Il manuale della macchina resta il riferimento per le funzioni M specifiche.", "descr_id": "C02", "descr": "Caratteristiche e funzionamento di macchine utensili tradizionali e a cn"}, {"codice": "FACA-ATL14519-C03-Q01", "testo": "Sul disegno di un albero leggi la quota Ø20 h7. Che cosa indica la sigla h7?", "ok": "La tolleranza dell'albero: scostamento superiore zero, campo tutto sotto la quota nominale, grado di precisione IT7", "no": ["La tolleranza di un foro, con il campo tutto sopra la quota nominale", "Il grado di rugosità superficiale richiesto sul diametro", "Il tipo di filettatura da eseguire sul diametro"], "spiega": "Nel sistema ISO di tolleranze le lettere minuscole indicano gli alberi, le maiuscole i fori. Per gli alberi h lo scostamento superiore è zero, e il numero 7 indica il grado di tolleranza IT7, che fissa l'ampiezza del campo.", "descr_id": "C03", "descr": "Elementi di disegno meccanico"}, {"codice": "FACA-ATL14519-C04-Q01", "testo": "Che cosa succede quando premi il pulsante a fungo di arresto d'emergenza su una macchina a controllo numerico?", "ok": "Si arrestano i movimenti pericolosi; per ripartire bisogna riarmare il pulsante e ripristinare la macchina prima di un nuovo avvio", "no": ["Il programma si sospende e riprende dal punto esatto premendo Start ciclo", "Si spegne solo il refrigerante, mentre assi e mandrino completano il blocco", "Si ferma il mandrino, ma gli assi completano il movimento in corso"], "spiega": "L'arresto d'emergenza interrompe i movimenti pericolosi e non si ripristina da solo: il pulsante resta bloccato fino al riarmo manuale e la macchina va ripristinata. Non è una pausa di programma.", "descr_id": "C04", "descr": "Elementi di elettromeccanica"}, {"codice": "FACA-ATL14519-C05-Q01", "testo": "Devi tornire un diametro di 50 mm con una velocità di taglio di 200 m/min. Quale numero di giri imposti, all'incirca?", "ok": "Circa 1270 giri/min", "no": ["Circa 4000 giri/min", "Circa 127 giri/min", "Circa 12700 giri/min"], "spiega": "Il numero di giri si ricava da n = (Vc × 1000) / (π × D) = (200 × 1000) / (3,14 × 50) ≈ 1273 giri/min. Le altre risposte nascono da errori di unità di misura o dall'omissione di π.", "descr_id": "C05", "descr": "Elementi di tecnologia meccanica"}, {"codice": "FACA-ATL14519-C06-Q01", "testo": "Passi dalla lavorazione di un acciaio da bonifica a quella di una lega di alluminio. Che cosa cambia di solito nei parametri e negli utensili?", "ok": "Velocità di taglio più alte e utensili con angolo di spoglia positivo e taglienti affilati", "no": ["Velocità di taglio più basse, perché l'alluminio è più tenero e si surriscalda", "Gli stessi parametri e utensili, perché la durezza non influisce sul taglio", "Utensili con spoglia negativa, per resistere all'abrasione dell'alluminio"], "spiega": "L'alluminio si lavora a velocità molto superiori all'acciaio. Tende però a impastarsi sul tagliente, e per questo richiede geometrie positive e taglienti affilati, spesso non rivestiti o con rivestimenti specifici.", "descr_id": "C06", "descr": "Principali materiali e relative caratteristiche tecnologiche"}, {"codice": "FACA-ATL14519-C07-Q01", "testo": "Al controllo un pezzo risulta fuori tolleranza. Che cosa prevede un sistema qualità conforme alla ISO 9001?", "ok": "Identificarlo e separarlo come non conforme, registrare la non conformità e segnalarla per la decisione sul suo trattamento", "no": ["Ritoccarlo subito e reinserirlo nel lotto senza registrare nulla", "Consegnarlo comunque se lo scostamento è piccolo", "Scartarlo senza registrazione, per non appesantire la documentazione"], "spiega": "La norma richiede di tenere sotto controllo gli output non conformi: vanno identificati e separati per evitarne l'uso, e la non conformità va documentata con la decisione presa (rilavorazione, deroga, scarto).", "descr_id": "C07", "descr": "Principali riferimenti legislativi e normativi in materia di iso-9001 per le lavorazioni e costruzioni meccaniche"}, {"codice": "FACA-ATL14519-C08-Q01", "testo": "Nella tornitura, quale moto genera il taglio?", "ok": "La rotazione del pezzo, mentre l'utensile avanza", "no": ["La rotazione dell'utensile, mentre il pezzo resta fermo", "La traslazione del pezzo contro l'utensile fermo", "La rotazione contemporanea di pezzo e utensile"], "spiega": "Nella tornitura il moto di taglio è la rotazione del pezzo, e l'utensile esegue il moto di avanzamento. Nella fresatura è invece l'utensile a ruotare.", "descr_id": "C08", "descr": "Processi di lavorazione meccanica"}, {"codice": "FACA-ATL14519-C09-Q01", "testo": "In un reparto che usa CAD e CAM, a che cosa serve il software CAM?", "ok": "A generare i percorsi utensile dal modello del pezzo e, con il post-processor, il programma per la macchina specifica", "no": ["A disegnare il modello tridimensionale del pezzo", "A gestire il magazzino utensili e gli ordini di acquisto", "A controllare in tempo reale la temperatura del mandrino"], "spiega": "Il CAD crea il modello del pezzo; il CAM vi definisce lavorazioni e percorsi utensile; il post-processor traduce il risultato nel dialetto ISO della macchina che lo eseguirà.", "descr_id": "C09", "descr": "Nozioni di informatica applicata alle lavorazioni meccaniche"}];
+function mescola(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+const ordine = mescola(DOMANDE.map((_,i)=>i));
+let pos = 0, giuste = 0;
+const scheda = document.getElementById('scheda'), barra = document.getElementById('avanz');
+function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+function mostra(){
+  barra.style.width = (pos/DOMANDE.length*100)+'%';
+  if (pos >= DOMANDE.length) { return fine(); }
+  const q = DOMANDE[ordine[pos]];
+  const opz = mescola([{t:q.ok,v:true}, ...q.no.map(t=>({t,v:false}))]);
+  scheda.innerHTML = `<div class="meta">Domanda ${pos+1} di ${DOMANDE.length} · ${esc(q.codice)}</div>
+    <p class="domanda">${esc(q.testo)}</p>` +
+    opz.map((o,i)=>`<button class="opz" data-v="${o.v}">${esc(o.t)}</button>`).join('');
+  scheda.querySelectorAll('button.opz').forEach(b=>b.onclick=()=>rispondi(b,q));
+}
+function rispondi(b,q){
+  const giusta = b.dataset.v === 'true';
+  if (giusta) giuste++;
+  scheda.querySelectorAll('button.opz').forEach(x=>{ x.disabled=true; if(x.dataset.v==='true') x.classList.add('ok'); });
+  if (!giusta) b.classList.add('ko');
+  scheda.insertAdjacentHTML('beforeend', `<div class="spiega"><b>${giusta?'Risposta corretta.':'Risposta non corretta.'}</b>${esc(q.spiega)}
+    <div class="descr">Conoscenza verificata (${esc(q.descr_id)}): «${esc(q.descr)}»</div></div>
+    <button class="avanti">${pos+1<DOMANDE.length?'Domanda successiva':'Vedi il risultato'}</button>`);
+  scheda.querySelector('.avanti').onclick=()=>{ pos++; mostra(); window.scrollTo(0,0); };
+}
+function fine(){
+  const perc = Math.round(giuste/DOMANDE.length*100);
+  scheda.innerHTML = `<div class="esito"><h2>${giuste} risposte corrette su ${DOMANDE.length} (${perc}%)</h2>
+    <p>${perc>=80?'Buona padronanza delle conoscenze di questa unità di competenza.':perc>=60?'Conoscenze in parte presenti: rivedi le spiegazioni delle domande sbagliate.':'Le conoscenze di questa unità vanno consolidate prima di una valutazione.'}</p>
+    <button class="avanti" onclick="location.reload()">Ricomincia</button></div>`;
+}
+mostra();
+</script>
+</body>
+</html>

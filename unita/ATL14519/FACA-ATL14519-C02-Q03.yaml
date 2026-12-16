@@ -1,0 +1,47 @@
+codice: FACA-ATL14519-C02-Q03
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di fresatura
+  - Operatore alla tornitura
+  - Operatore macchine a controllo numerico
+  sep: '10'
+  ada: ADA.10.02.05
+  uc_codice: ATL14519
+  uc_titolo: Esecuzione delle lavorazioni su macchine utensili a CN
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Caratteristiche e funzionamento di macchine utensili tradizionali e a cn
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: In un programma ISO per centro di lavoro, quale funzione M attiva il refrigerante?
+  contesto: lavorazioni su macchine utensili a controllo numerico
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: M08
+  distrattori:
+  - M03
+  - M05
+  - M30
+  spiegazione: Nella codifica più diffusa M08 attiva il refrigerante e M09 lo disattiva. M03 avvia il mandrino in senso orario,
+    M05 lo arresta, M30 chiude il programma e torna all'inizio. Il manuale della macchina resta il riferimento per le funzioni
+    M specifiche.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

@@ -1,0 +1,47 @@
+codice: FACA-ATL14519-C04-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di fresatura
+  - Operatore alla tornitura
+  - Operatore macchine a controllo numerico
+  sep: '10'
+  ada: ADA.10.02.05
+  uc_codice: ATL14519
+  uc_titolo: Esecuzione delle lavorazioni su macchine utensili a CN
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Elementi di elettromeccanica
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Che cosa succede quando premi il pulsante a fungo di arresto d'emergenza su una macchina a controllo numerico?
+  contesto: lavorazioni su macchine utensili a controllo numerico
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Si arrestano i movimenti pericolosi; per ripartire bisogna riarmare il pulsante e ripristinare la macchina
+    prima di un nuovo avvio
+  distrattori:
+  - Il programma si sospende e riprende dal punto esatto premendo Start ciclo
+  - Si spegne solo il refrigerante, mentre assi e mandrino completano il blocco
+  - Si ferma il mandrino, ma gli assi completano il movimento in corso
+  spiegazione: 'L''arresto d''emergenza interrompe i movimenti pericolosi e non si ripristina da solo: il pulsante resta bloccato
+    fino al riarmo manuale e la macchina va ripristinata. Non è una pausa di programma.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

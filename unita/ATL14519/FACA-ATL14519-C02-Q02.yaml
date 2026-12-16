@@ -1,0 +1,48 @@
+codice: FACA-ATL14519-C02-Q02
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di fresatura
+  - Operatore alla tornitura
+  - Operatore macchine a controllo numerico
+  sep: '10'
+  ada: ADA.10.02.05
+  uc_codice: ATL14519
+  uc_titolo: Esecuzione delle lavorazioni su macchine utensili a CN
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Caratteristiche e funzionamento di macchine utensili tradizionali e a cn
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Hai appena caricato un programma nuovo e hai già controllato la simulazione grafica. Come esegui il primo pezzo?
+  contesto: lavorazioni su macchine utensili a controllo numerico
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: In modalità blocco singolo, con l'override dei rapidi e dell'avanzamento ridotti, controllando ogni movimento
+    prima di proseguire
+  distrattori:
+  - In automatico con override al 100%, perché la simulazione ha già escluso ogni errore
+  - In automatico, tenendo aperta la porta della cabina per osservare meglio
+  - Saltando l'azzeramento del pezzo, che è già memorizzato dal programma precedente
+  spiegazione: La simulazione non verifica gli zeri pezzo, le lunghezze utensile e il bloccaggio reali. Il blocco singolo
+    con override ridotto permette di fermare la macchina prima di una collisione. La porta va tenuta chiusa e lo zero pezzo
+    va sempre verificato.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

@@ -1,0 +1,46 @@
+codice: FACA-ATL14519-C08-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di fresatura
+  - Operatore alla tornitura
+  - Operatore macchine a controllo numerico
+  sep: '10'
+  ada: ADA.10.02.05
+  uc_codice: ATL14519
+  uc_titolo: Esecuzione delle lavorazioni su macchine utensili a CN
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Processi di lavorazione meccanica
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Nella tornitura, quale moto genera il taglio?
+  contesto: lavorazioni su macchine utensili a controllo numerico
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: La rotazione del pezzo, mentre l'utensile avanza
+  distrattori:
+  - La rotazione dell'utensile, mentre il pezzo resta fermo
+  - La traslazione del pezzo contro l'utensile fermo
+  - La rotazione contemporanea di pezzo e utensile
+  spiegazione: Nella tornitura il moto di taglio è la rotazione del pezzo, e l'utensile esegue il moto di avanzamento. Nella
+    fresatura è invece l'utensile a ruotare.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

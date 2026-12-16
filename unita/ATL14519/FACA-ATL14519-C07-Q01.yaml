@@ -1,0 +1,48 @@
+codice: FACA-ATL14519-C07-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di fresatura
+  - Operatore alla tornitura
+  - Operatore macchine a controllo numerico
+  sep: '10'
+  ada: ADA.10.02.05
+  uc_codice: ATL14519
+  uc_titolo: Esecuzione delle lavorazioni su macchine utensili a CN
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Principali riferimenti legislativi e normativi in materia di iso-9001 per le lavorazioni e costruzioni
+    meccaniche
+  risultato_atteso_atlante: null
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Al controllo un pezzo risulta fuori tolleranza. Che cosa prevede un sistema qualità conforme alla ISO 9001?
+  contesto: lavorazioni su macchine utensili a controllo numerico
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Identificarlo e separarlo come non conforme, registrare la non conformità e segnalarla per la decisione
+    sul suo trattamento
+  distrattori:
+  - Ritoccarlo subito e reinserirlo nel lotto senza registrare nulla
+  - Consegnarlo comunque se lo scostamento è piccolo
+  - Scartarlo senza registrazione, per non appesantire la documentazione
+  spiegazione: 'La norma richiede di tenere sotto controllo gli output non conformi: vanno identificati e separati per evitarne
+    l''uso, e la non conformità va documentata con la decisione presa (rilavorazione, deroga, scarto).'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null
