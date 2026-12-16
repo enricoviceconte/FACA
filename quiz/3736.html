@@ -4,59 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quiz · Collaudo delle unità a radiofrequenza di un sistema radar · FACA</title>
-<style>
-  :root { --ink:#14213d; --muted:#5c677d; --line:#d9dee7; --ok:#15803d; --ko:#b91c1c; --bg:#f7f8fb; --accent:#1d4ed8; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
-  header { background:var(--ink); color:#fff; padding:1.25rem; }
-  header a { color:#cbd5e1; font-size:.85rem; text-decoration:none; }
-  header h1 { margin:.4rem 0 .2rem; font-size:1.25rem; }
-  header p { margin:0; color:#cbd5e1; font-size:.9rem; }
-  main { max-width:44rem; margin:0 auto; padding:1.25rem; }
-  .barra { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin-bottom:1rem; }
-  .barra div { height:100%; background:var(--accent); width:0; transition:width .3s; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:1.25rem; }
-  .meta { color:var(--muted); font-size:.8rem; margin-bottom:.5rem; }
-  .domanda { font-size:1.08rem; font-weight:600; margin:0 0 1rem; }
-  button.opz { display:block; width:100%; text-align:left; font:inherit; padding:.85rem 1rem; margin:.5rem 0;
-    border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; }
-  button.opz:hover:not([disabled]) { border-color:var(--accent); }
-  button.opz.ok { border-color:var(--ok); background:#f0fdf4; }
-  button.opz.ko { border-color:var(--ko); background:#fef2f2; }
-  .spiega { margin-top:1rem; padding:1rem; border-radius:10px; background:#f1f5f9; font-size:.95rem; }
-  .spiega b { display:block; margin-bottom:.25rem; }
-  .descr { margin-top:.75rem; font-size:.8rem; color:var(--muted); }
-  .avanti { margin-top:1rem; font:inherit; padding:.7rem 1.4rem; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
-  .esito h2 { margin-top:0; }
-  .nota { color:var(--muted); font-size:.85rem; margin-top:1.5rem; }
-</style>
+<link rel="stylesheet" href="../assets/stile.css">
 </head>
 <body>
 <header>
-  <a href="../index.html">← FACA · Test per la valutazione delle competenze</a>
+  <div class="briciole"><a href="../index.html">FACA</a> · <a href="../sessione/3736.html">Tecnico di collaudo radar</a></div>
   <h1>Collaudo delle unità a radiofrequenza di un sistema radar</h1>
-  <p>Unità di competenza 3736 · EQF 4 · Tecnico di collaudo radar</p>
+  <p>Unità di competenza 3736 · EQF 4 · SEP 10 · ADA.10.05.11 · Verifica delle conoscenze</p>
 </header>
 <main>
-  <div class="barra"><div id="avanz"></div></div>
-  <div class="card" id="scheda"></div>
-  <p class="nota">Quiz di autovalutazione. Ogni domanda verifica una conoscenza del Repertorio regionale delle qualificazioni della Campania. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo del SIV.</p>
-</main>
+<div class="avviso"><b>Avvertenza</b>Versione di prova. Le unità di test e le prove pratiche sono in bozza: prima di qualsiasi uso a fini di validazione o certificazione devono essere riviste e validate dall&#x27;esperto del settore economico-professionale e dal TAV (Tecnico della pianificazione e realizzazione di attività valutative).</div>
+
+<div class="card" id="scheda"></div>
 <script>
 const DOMANDE = [{"codice": "FACA-3736-C01-Q01", "testo": "In un radar, quale unità ha il compito di generare gli impulsi a radiofrequenza ad alta potenza da irradiare?", "ok": "Il trasmettitore", "no": ["Il ricevitore", "Il processore di segnale", "Il duplexer"], "spiega": "Il trasmettitore genera e amplifica gli impulsi RF. Il ricevitore amplifica e converte gli echi deboli, il processore di segnale li elabora per estrarre i bersagli, il duplexer commuta l'antenna tra trasmissione e ricezione proteggendo il ricevitore.", "descr_id": "C01", "descr": "Tipologie e caratteristiche dei principali componenti di un sistema radar (assiemi/unità a radiofrequenza, trasmettitore, ricevitore, ecc..)"}, {"codice": "FACA-3736-C01-Q02", "testo": "A che cosa serve il duplexer in un radar monostatico, che usa una sola antenna?", "ok": "A collegare l'antenna alternativamente al trasmettitore e al ricevitore, proteggendo il ricevitore durante la trasmissione", "no": ["Ad aumentare la potenza del trasmettitore raddoppiando il segnale", "A convertire il segnale RF in segnale digitale", "A far ruotare meccanicamente l'antenna"], "spiega": "Con un'unica antenna, il duplexer instrada l'impulso di potenza verso l'antenna e isola il ricevitore, che altrimenti sarebbe danneggiato; durante l'ascolto instrada gli echi verso il ricevitore.", "descr_id": "C01", "descr": "Tipologie e caratteristiche dei principali componenti di un sistema radar (assiemi/unità a radiofrequenza, trasmettitore, ricevitore, ecc..)"}, {"codice": "FACA-3736-C02-Q01", "testo": "Durante il collaudo di un'unità RF, in quale documento si registrano i valori misurati e l'esito delle prove?", "ok": "Nel Test Data Record (TDR)", "no": ["Nell'Item Setting Document (ISD)", "Nella lista parti", "Nello schema elettrico dell'unità"], "spiega": "Il TDR raccoglie le misure effettuate, i limiti di accettazione e l'esito di ogni prova, con riferimenti allo strumento usato e al collaudatore. L'ISD descrive invece le regolazioni e i settaggi da applicare all'unità.", "descr_id": "C02", "descr": "Tipologie di documentazione tecnica di collaudo (es. ISD: Item Setting Documents, TDR: Test Data Record, ecc..) e procedure di redazione"}, {"codice": "FACA-3736-C03-Q01", "testo": "L'eco di un bersaglio torna al radar 100 microsecondi dopo l'emissione dell'impulso. A che distanza si trova il bersaglio, all'incirca?", "ok": "Circa 15 km", "no": ["Circa 30 km", "Circa 1,5 km", "Circa 150 km"], "spiega": "La distanza è R = c × t / 2 = (3 × 10⁸ m/s × 100 × 10⁻⁶ s) / 2 = 15 000 m. Si divide per due perché l'impulso percorre il tragitto andata e ritorno; dimenticarlo porta a 30 km.", "descr_id": "C03", "descr": "Principi di funzionamento di un radar"}, {"codice": "FACA-3736-C03-Q02", "testo": "Su quale principio si basa un radar per misurare la velocità radiale di un bersaglio in movimento?", "ok": "Sullo spostamento di frequenza Doppler dell'eco rispetto al segnale trasmesso", "no": ["Sulla variazione di ampiezza dell'eco al passare del tempo", "Sulla larghezza del fascio d'antenna", "Sul tempo di ritardo tra due impulsi trasmessi consecutivi"], "spiega": "Un bersaglio che si avvicina o si allontana modifica la frequenza dell'eco (effetto Doppler), in proporzione alla velocità radiale. Il ritardo dell'eco misura invece la distanza.", "descr_id": "C03", "descr": "Principi di funzionamento di un radar"}, {"codice": "FACA-3736-C04-Q01", "testo": "Un segnale passa attraverso un amplificatore con guadagno di 20 dB. Di quanto aumenta la sua potenza?", "ok": "Di 100 volte", "no": ["Di 20 volte", "Di 10 volte", "Di 1000 volte"], "spiega": "Il guadagno in decibel di potenza è G = 10 × log₁₀(P₂/P₁): 20 dB corrispondono a un rapporto di 10² = 100. 10 dB valgono 10 volte, 30 dB 1000 volte.", "descr_id": "C04", "descr": "Fondamenti di elettrotecnica ed elettronica analogica e digitale e principali standard di riferimento"}, {"codice": "FACA-3736-C05-Q01", "testo": "Che cosa sono i rischi ESD e FOD in un'area di collaudo di apparati elettronici?", "ok": "ESD: danni da scariche elettrostatiche ai componenti; FOD: danni da oggetti estranei dimenticati o caduti nell'apparato", "no": ["ESD: rischio di scossa dalla rete; FOD: rischio di incendio da cortocircuito", "ESD: errori nei dati di collaudo; FOD: guasti del firmware", "ESD: esposizione a radiofrequenza; FOD: rumore acustico degli apparati"], "spiega": "Le scariche elettrostatiche possono danneggiare i semiconduttori anche senza effetti visibili: si previene con braccialetto e postazione EPA collegati a terra e imballi antistatici. Il FOD è il danno causato da corpi estranei (viti, minuterie, utensili) lasciati nell'apparato: si previene con ordine, conteggio degli attrezzi e ispezioni.", "descr_id": "C05", "descr": "Tipologie di rischi ESD (rischi delle scariche elettrostatiche) e FOD (danno provocato da un oggetto estraneo)"}, {"codice": "FACA-3736-C06-Q01", "testo": "Quale documento consente di identificare codice, quantità e riferimento di ogni componente montato in un assieme elettronico?", "ok": "La lista parti (distinta base)", "no": ["Lo schema elettrico funzionale", "Il Test Data Record", "Il manuale d'uso dell'operatore"], "spiega": "La lista parti elenca per ciascuna voce il codice, la descrizione, la quantità e la sigla di riferimento (per esempio R12, C5) che la collega allo schema e al disegno d'assieme. Lo schema mostra i collegamenti, non le quantità e i codici d'acquisto.", "descr_id": "C06", "descr": "Nozioni di disegno tecnico elettrico/elettronico (schemi elettrici, disegni di assiemi, schede di configurazione del prodotto, liste parti, ecc..)"}, {"codice": "FACA-3736-C07-Q01", "testo": "Durante il collaudo una misura risulta fuori dai limiti indicati dalla procedura. Qual è il comportamento corretto?", "ok": "Registrare il valore reale, dichiarare la non conformità e seguire la procedura aziendale per la gestione dell'anomalia", "no": ["Ripetere la misura finché rientra nei limiti e registrare solo quella", "Ritoccare le regolazioni dell'unità fuori procedura per farla passare", "Annotare un valore medio tra misura e limite"], "spiega": "Il collaudo vale solo se i dati sono veritieri e tracciabili: il valore fuori tolleranza va registrato così com'è e l'unità va gestita come non conforme, secondo le norme aziendali e le eventuali regolazioni previste dall'ISD.", "descr_id": "C07", "descr": "Norme e procedure aziendali di collaudo di unità radar"}, {"codice": "FACA-3736-C08-Q01", "testo": "Al banco di collaudo devi verificare la potenza media in uscita di un modulo trasmettitore che eroga un segnale continuo di circa +40 dBm. Il sensore disponibile accetta al massimo +20 dBm. Quale configurazione di misura scegli?", "ok": "Power meter con sensore, interponendo un attenuatore calibrato di almeno 20 dB e correggendo la lettura del suo valore", "no": ["Collegamento diretto del sensore al trasmettitore, poiché la misura dura pochi secondi", "Analizzatore di spettro collegato direttamente, perché misura anche la potenza", "Multimetro in RMS collegato all'uscita del modulo"], "spiega": "Il power meter è lo strumento di riferimento per la potenza media assoluta. Il livello supera di 20 dB il limite del sensore e lo danneggerebbe: serve un attenuatore calibrato, il cui valore va sommato alla lettura. Anche l'analizzatore di spettro va protetto dal livello, e resta meno accurato in valore assoluto.", "descr_id": "C08", "descr": "Tecniche di misurazione di potenza e radiofrequenza, e strumentazione di supporto (oscilloscopi, multimetri, analizzatori di spettro, ecc.)"}, {"codice": "FACA-3736-C08-Q02", "testo": "Quale strumento si usa per osservare le armoniche e le emissioni spurie di un trasmettitore?", "ok": "L'analizzatore di spettro", "no": ["Il multimetro", "Il misuratore di potenza", "Il ponte di misura delle resistenze"], "spiega": "L'analizzatore di spettro visualizza la potenza del segnale in funzione della frequenza e permette di misurare armoniche, spurie e larghezza di banda. Il power meter dà solo la potenza complessiva, senza separarla per frequenza.", "descr_id": "C08", "descr": "Tecniche di misurazione di potenza e radiofrequenza, e strumentazione di supporto (oscilloscopi, multimetri, analizzatori di spettro, ecc.)"}, {"codice": "FACA-3736-C09-Q01", "testo": "Sul banco di collaudo devi verificare se l'unità, con indirizzo 192.168.1.20, risponde in rete. Quale comando Linux usi?", "ok": "ping 192.168.1.20", "no": ["ls 192.168.1.20", "chmod 192.168.1.20", "cd 192.168.1.20"], "spiega": "Il comando ping invia pacchetti ICMP e mostra se l'host risponde e con quale ritardo. ls elenca file, chmod modifica permessi, cd cambia directory: nessuno di questi verifica una connessione di rete.", "descr_id": "C09", "descr": "Protocolli di rete e Sistemi operativi Linux-based"}, {"codice": "FACA-3736-C10-Q01", "testo": "Prima di alimentare un'unità ad alta potenza per un test, quale verifica di safety è prioritaria?", "ok": "Che l'uscita RF sia chiusa su un carico fittizio o un'antenna adeguata e che la messa a terra sia efficiente", "no": ["Che il TDR sia già compilato con i valori attesi", "Che l'analizzatore di spettro sia collegato direttamente all'uscita senza attenuatore", "Che i pannelli di protezione siano rimossi per vedere meglio l'interno"], "spiega": "Un trasmettitore acceso senza carico può danneggiarsi per la potenza riflessa ed esporre gli operatori a radiofrequenza; una terra inefficiente espone a rischi elettrici. Le procedure di safety prevedono carico fittizio, terre verificate, protezioni montate e aree interdette.", "descr_id": "C10", "descr": "Procedure aziendali di Test di Safety"}, {"codice": "FACA-3736-C11-Q01", "testo": "Che cosa fa un accoppiatore direzionale inserito su una linea RF?", "ok": "Preleva una piccola frazione nota del segnale che viaggia in una direzione, per misurarla senza interrompere la linea", "no": ["Divide il segnale in due parti uguali verso due uscite", "Amplifica il segnale nella direzione di trasmissione", "Blocca completamente il segnale riflesso"], "spiega": "L'accoppiatore direzionale preleva una porzione attenuata (per esempio −20 o −30 dB) della potenza diretta o riflessa, così da misurarla con power meter o analizzatore. Dividere in parti uguali è il compito del divisore di potenza.", "descr_id": "C11", "descr": "Tipologie e caratteristiche di componenti elettronici a radiofrequenza (divisori, combinatori di potenza, accoppiatori direzionali, generatori di segnale, ecc..)"}];
 function mescola(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
 const ordine = mescola(DOMANDE.map((_,i)=>i));
 let pos = 0, giuste = 0;
-const scheda = document.getElementById('scheda'), barra = document.getElementById('avanz');
+const scheda = document.getElementById('scheda');
 function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
 function mostra(){
-  barra.style.width = (pos/DOMANDE.length*100)+'%';
   if (pos >= DOMANDE.length) { return fine(); }
   const q = DOMANDE[ordine[pos]];
   const opz = mescola([{t:q.ok,v:true}, ...q.no.map(t=>({t,v:false}))]);
   scheda.innerHTML = `<div class="meta">Domanda ${pos+1} di ${DOMANDE.length} · ${esc(q.codice)}</div>
-    <p class="domanda">${esc(q.testo)}</p>` +
-    opz.map((o,i)=>`<button class="opz" data-v="${o.v}">${esc(o.t)}</button>`).join('');
+    <p style="font-size:1.08rem;font-weight:600">${esc(q.testo)}</p>` +
+    opz.map(o=>`<button class="opz" data-v="${o.v}">${esc(o.t)}</button>`).join('');
   scheda.querySelectorAll('button.opz').forEach(b=>b.onclick=()=>rispondi(b,q));
 }
 function rispondi(b,q){
@@ -65,17 +38,31 @@ function rispondi(b,q){
   scheda.querySelectorAll('button.opz').forEach(x=>{ x.disabled=true; if(x.dataset.v==='true') x.classList.add('ok'); });
   if (!giusta) b.classList.add('ko');
   scheda.insertAdjacentHTML('beforeend', `<div class="spiega"><b>${giusta?'Risposta corretta.':'Risposta non corretta.'}</b>${esc(q.spiega)}
-    <div class="descr">Conoscenza verificata (${esc(q.descr_id)}): «${esc(q.descr)}»</div></div>
+    <div class="meta" style="margin-top:.6rem">Conoscenza verificata (${esc(q.descr_id)}): «${esc(q.descr)}»</div></div>
     <button class="avanti">${pos+1<DOMANDE.length?'Domanda successiva':'Vedi il risultato'}</button>`);
   scheda.querySelector('.avanti').onclick=()=>{ pos++; mostra(); window.scrollTo(0,0); };
 }
 function fine(){
   const perc = Math.round(giuste/DOMANDE.length*100);
-  scheda.innerHTML = `<div class="esito"><h2>${giuste} risposte corrette su ${DOMANDE.length} (${perc}%)</h2>
+  scheda.innerHTML = `<h2 style="margin-top:0">${giuste} risposte corrette su ${DOMANDE.length} (${perc}%)</h2>
     <p>${perc>=80?'Buona padronanza delle conoscenze di questa unità di competenza.':perc>=60?'Conoscenze in parte presenti: rivedi le spiegazioni delle domande sbagliate.':'Le conoscenze di questa unità vanno consolidate prima di una valutazione.'}</p>
-    <button class="avanti" onclick="location.reload()">Ricomincia</button></div>`;
+    <button class="avanti" onclick="location.reload()">Ricomincia</button>
+    <p><a href="../sessione/3736.html">Torna alla sessione di verifica</a></p>`;
 }
 mostra();
 </script>
+<style>
+button.opz { display:block; width:100%; text-align:left; font:inherit; padding:.85rem 1rem; margin:.5rem 0; border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; color:var(--ink); }
+button.opz:hover:not([disabled]) { border-color:var(--accent); }
+button.opz.ok { border-color:var(--ok); background:#f0fdf4; }
+button.opz.ko { border-color:var(--ko); background:#fef2f2; }
+.spiega { margin-top:1rem; padding:1rem; border-radius:10px; background:#f1f5f9; font-size:.95rem; }
+.spiega b { display:block; margin-bottom:.25rem; }
+.avanti { margin-top:1rem; font:inherit; padding:.7rem 1.4rem; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
+</style>
+<p class="meta">Quiz di autovalutazione sulle conoscenze del Repertorio regionale. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo del SIV.</p>
+
+</main>
+<footer>FACA · Fondazione Aerospazio Campania Academy · Sistema di test per il SIV della Regione Campania</footer>
 </body>
 </html>

@@ -4,59 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quiz · Esecuzione delle operazioni di saldatura con attrezzature tradizionali · FACA</title>
-<style>
-  :root { --ink:#14213d; --muted:#5c677d; --line:#d9dee7; --ok:#15803d; --ko:#b91c1c; --bg:#f7f8fb; --accent:#1d4ed8; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
-  header { background:var(--ink); color:#fff; padding:1.25rem; }
-  header a { color:#cbd5e1; font-size:.85rem; text-decoration:none; }
-  header h1 { margin:.4rem 0 .2rem; font-size:1.25rem; }
-  header p { margin:0; color:#cbd5e1; font-size:.9rem; }
-  main { max-width:44rem; margin:0 auto; padding:1.25rem; }
-  .barra { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin-bottom:1rem; }
-  .barra div { height:100%; background:var(--accent); width:0; transition:width .3s; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:1.25rem; }
-  .meta { color:var(--muted); font-size:.8rem; margin-bottom:.5rem; }
-  .domanda { font-size:1.08rem; font-weight:600; margin:0 0 1rem; }
-  button.opz { display:block; width:100%; text-align:left; font:inherit; padding:.85rem 1rem; margin:.5rem 0;
-    border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; }
-  button.opz:hover:not([disabled]) { border-color:var(--accent); }
-  button.opz.ok { border-color:var(--ok); background:#f0fdf4; }
-  button.opz.ko { border-color:var(--ko); background:#fef2f2; }
-  .spiega { margin-top:1rem; padding:1rem; border-radius:10px; background:#f1f5f9; font-size:.95rem; }
-  .spiega b { display:block; margin-bottom:.25rem; }
-  .descr { margin-top:.75rem; font-size:.8rem; color:var(--muted); }
-  .avanti { margin-top:1rem; font:inherit; padding:.7rem 1.4rem; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
-  .esito h2 { margin-top:0; }
-  .nota { color:var(--muted); font-size:.85rem; margin-top:1.5rem; }
-</style>
+<link rel="stylesheet" href="../assets/stile.css">
 </head>
 <body>
 <header>
-  <a href="../index.html">← FACA · Test per la valutazione delle competenze</a>
+  <div class="briciole"><a href="../index.html">FACA</a> · <a href="../sessione/ATL30777.html">Operatore di saldatura</a></div>
   <h1>Esecuzione delle operazioni di saldatura con attrezzature tradizionali</h1>
-  <p>Unità di competenza ATL30777 · EQF 3 · Operatore di saldatura</p>
+  <p>Unità di competenza ATL30777 (codice regionale da acquisire) · EQF 3 · SEP 10 · ADA.10.02.06 · Verifica delle conoscenze</p>
 </header>
 <main>
-  <div class="barra"><div id="avanz"></div></div>
-  <div class="card" id="scheda"></div>
-  <p class="nota">Quiz di autovalutazione. Ogni domanda verifica una conoscenza del Repertorio regionale delle qualificazioni della Campania. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo del SIV.</p>
-</main>
+<div class="avviso"><b>Avvertenza</b>Versione di prova. Le unità di test e le prove pratiche sono in bozza: prima di qualsiasi uso a fini di validazione o certificazione devono essere riviste e validate dall&#x27;esperto del settore economico-professionale e dal TAV (Tecnico della pianificazione e realizzazione di attività valutative).</div>
+
+<div class="card" id="scheda"></div>
 <script>
 const DOMANDE = [{"codice": "FACA-ATL30777-C01-Q01", "testo": "Quale documento indica al saldatore processo, materiale d'apporto, gas e parametri da usare per un determinato giunto?", "ok": "La specifica di procedura di saldatura (WPS)", "no": ["Il certificato di qualificazione del saldatore", "La bolla di consegna del materiale", "Il programma di manutenzione della saldatrice"], "spiega": "La WPS (Welding Procedure Specification) è la scheda istruzioni del saldatore: riporta processo, posizione, preparazione dei lembi, materiale d'apporto, gas, parametri elettrici ed eventuale preriscaldo. Il certificato attesta invece l'abilitazione della persona.", "descr_id": "C01", "descr": "Modulistica in ambito meccanico: schede istruzioni, programmi di produzione, schede controllo qualità, ecc."}, {"codice": "FACA-ATL30777-C02-Q01", "testo": "Quale norma regola la qualificazione dei saldatori per la saldatura per fusione degli acciai?", "ok": "UNI EN ISO 9606-1", "no": ["UNI EN ISO 9001", "UNI EN ISO 14001", "UNI EN ISO 45001"], "spiega": "La UNI EN ISO 9606-1 stabilisce le prove per qualificare i saldatori di acciai. La ISO 9001 riguarda il sistema di gestione della qualità, la 14001 l'ambiente, la 45001 la salute e sicurezza; i requisiti di qualità specifici della saldatura sono nella serie UNI EN ISO 3834.", "descr_id": "C02", "descr": "Normativa uni, en, iso relativa al sistema qualità e alla certificazione dei saldatori"}, {"codice": "FACA-ATL30777-C03-Q01", "testo": "Da quale fattore dipende soprattutto la saldabilità di un acciaio al carbonio?", "ok": "Dal tenore di carbonio, o dal carbonio equivalente: più è alto, maggiore è il rischio di cricche", "no": ["Dal colore della superficie della lamiera", "Dal peso del pezzo da saldare", "Dalla lunghezza del cordone da eseguire"], "spiega": "Il carbonio e gli altri elementi di lega, riassunti nel carbonio equivalente, aumentano la tempra nella zona termicamente alterata e quindi il rischio di cricche a freddo. Gli acciai a basso carbonio sono i più facilmente saldabili.", "descr_id": "C03", "descr": "Tecnologia meccanica dei materiali saldabili"}, {"codice": "FACA-ATL30777-C04-Q01", "testo": "Devi saldare di testa due lamiere d'acciaio spesse 15 mm con piena penetrazione. Come prepari il giunto?", "ok": "Cianfrinando i lembi, per esempio a V, ed eseguendo il giunto in più passate", "no": ["Accostando i lembi dritti ed eseguendo una sola passata ad alta corrente", "Sovrapponendo le lamiere e saldando solo i bordi esterni", "Distanziando i lembi di 15 mm e riempiendo con il filo"], "spiega": "Oltre pochi millimetri di spessore i lembi dritti non consentono la penetrazione completa: si esegue una cianfrinatura (a V, X o U) che dà accesso alla radice e poi si riempie con più passate, rispettando la luce e lo spallamento previsti dalla WPS.", "descr_id": "C04", "descr": "Tecniche esecutive della saldatura mma, tig, mig/mag in funzione dei materiali, della disposizione e degli spessori dei lembi da unire"}, {"codice": "FACA-ATL30777-C04-Q02", "testo": "Con quale processo e corrente si salda tipicamente l'alluminio in TIG?", "ok": "TIG in corrente alternata, con gas argon", "no": ["TIG in corrente continua con elettrodo positivo e gas CO₂", "MMA con elettrodo basico in corrente continua", "TIG in corrente continua con gas attivo"], "spiega": "Sull'alluminio la corrente alternata alterna una fase che rompe lo strato di ossido superficiale e una che fonde il materiale; il gas di protezione è inerte, di solito argon. La CO₂ è un gas attivo, usato nel MAG sugli acciai.", "descr_id": "C04", "descr": "Tecniche esecutive della saldatura mma, tig, mig/mag in funzione dei materiali, della disposizione e degli spessori dei lembi da unire"}, {"codice": "FACA-ATL30777-C04-Q03", "testo": "In una saldatura MAG all'aperto il cordone presenta molte porosità. Qual è la causa più probabile?", "ok": "Protezione gassosa insufficiente, per correnti d'aria o portata di gas troppo bassa", "no": ["Velocità del filo troppo bassa", "Cianfrino troppo profondo", "Pezzo troppo spesso"], "spiega": "Le porosità nascono quando aria e umidità raggiungono il bagno fuso. Correnti d'aria, portata insufficiente, ugello sporco o eccessiva distanza della torcia compromettono la protezione; servono ripari, portata corretta e pezzi puliti.", "descr_id": "C04", "descr": "Tecniche esecutive della saldatura mma, tig, mig/mag in funzione dei materiali, della disposizione e degli spessori dei lembi da unire"}, {"codice": "FACA-ATL30777-C05-Q01", "testo": "In quale processo l'elettrodo è di tungsteno e non si consuma durante la saldatura?", "ok": "TIG", "no": ["MAG", "MIG", "MMA"], "spiega": "Nel TIG (Tungsten Inert Gas) l'arco scocca da un elettrodo di tungsteno infusibile; il materiale d'apporto, se serve, si aggiunge a parte con una bacchetta. In MIG/MAG il filo continuo è l'elettrodo e si fonde; in MMA si fonde l'elettrodo rivestito.", "descr_id": "C05", "descr": "Caratteristiche e modalità d'uso delle macchine saldatrici tig, mig/mag, mma"}, {"codice": "FACA-ATL30777-C05-Q02", "testo": "Che cosa distingue il MIG dal MAG?", "ok": "Il gas di protezione: inerte nel MIG (argon, elio), attivo nel MAG (CO₂ o miscele argon-CO₂)", "no": ["Il MIG usa elettrodo di tungsteno, il MAG filo continuo", "Il MIG lavora in corrente alternata, il MAG non usa corrente", "Il MIG è manuale, il MAG si usa solo con robot"], "spiega": "Entrambi usano filo continuo alimentato dalla torcia. Il gas inerte del MIG è adatto ad alluminio e metalli non ferrosi; il gas attivo del MAG, che partecipa all'arco, si usa sugli acciai al carbonio e basso legati.", "descr_id": "C05", "descr": "Caratteristiche e modalità d'uso delle macchine saldatrici tig, mig/mag, mma"}, {"codice": "FACA-ATL30777-C06-Q01", "testo": "Devi misurare lo spessore di una lamiera con risoluzione di un centesimo di millimetro. Quale strumento usi?", "ok": "Il micrometro centesimale", "no": ["Il metro a nastro", "Il calibro a corsoio ventesimale", "La riga graduata"], "spiega": "Il micrometro ha risoluzione di 0,01 mm; il calibro ventesimale arriva a 0,05 mm, metro e riga al millimetro. Per i cordoni si usano anche i calibri per saldature, che misurano gola, lato e sovrametallo.", "descr_id": "C06", "descr": "Principali strumenti di misura (calibri, micrometri, comparatori, ecc.) e relativi campi di applicazione"}, {"codice": "FACA-ATL30777-C07-Q01", "testo": "In un giunto a sovrapposizione con cordoni d'angolo paralleli al carico, come lavorano principalmente i cordoni?", "ok": "A taglio", "no": ["A compressione", "A torsione pura", "Non sono sollecitati"], "spiega": "Quando il carico agisce lungo l'asse del cordone, la sezione resistente (la gola) viene sollecitata soprattutto a taglio. Per questo la resistenza dei cordoni d'angolo si calcola sulla sezione di gola.", "descr_id": "C07", "descr": "Sollecitazioni meccaniche fondamentali e resistenza dei materiali"}, {"codice": "FACA-ATL30777-C08-Q01", "testo": "Quale di queste lavorazioni avviene per asportazione di truciolo?", "ok": "La fresatura", "no": ["La piegatura", "Lo stampaggio", "La fusione in sabbia"], "spiega": "Fresatura, tornitura, foratura e rettifica asportano materiale sotto forma di truciolo. Piegatura e stampaggio deformano plasticamente il materiale, la fusione lo forma allo stato liquido. La fresatura si usa anche per preparare i cianfrini.", "descr_id": "C08", "descr": "Principali processi di lavorazione meccanica"}, {"codice": "FACA-ATL30777-C09-Q01", "testo": "Che cos'è la zona termicamente alterata (ZTA) di un giunto saldato?", "ok": "La parte del metallo base che non fonde ma cambia struttura per effetto del calore della saldatura", "no": ["La parte del cordone formata dal solo materiale d'apporto", "Lo strato di scoria che copre il cordone", "La zona della lamiera lontana dal giunto, che resta fredda"], "spiega": "Nella ZTA il metallo base raggiunge temperature tali da modificarne la microstruttura e quindi durezza e tenacità, senza fondere. È spesso la zona più delicata del giunto.", "descr_id": "C09", "descr": "Elementi di metallurgia applicata alla saldatura"}, {"codice": "FACA-ATL30777-C09-Q02", "testo": "Perché si preriscaldano alcuni acciai prima della saldatura?", "ok": "Per rallentare il raffreddamento e ridurre il rischio di cricche a freddo", "no": ["Per eliminare la necessità del gas di protezione", "Per aumentare la velocità di avanzamento", "Per rendere visibile il cordone"], "spiega": "Il preriscaldo, previsto dalla WPS in base a carbonio equivalente, spessore e idrogeno, riduce la velocità di raffreddamento, quindi le strutture dure in ZTA, e favorisce l'uscita dell'idrogeno: insieme, questi effetti prevengono le cricche a freddo.", "descr_id": "C09", "descr": "Elementi di metallurgia applicata alla saldatura"}, {"codice": "FACA-ATL30777-C10-Q01", "testo": "Nella simbologia di saldatura sui disegni (ISO 2553), che cosa indica un triangolo sulla linea di riferimento?", "ok": "Una saldatura d'angolo", "no": ["Una saldatura di testa a V", "Una saldatura a punti", "Una saldatura da eseguire in cantiere"], "spiega": "Il triangolo rappresenta il cordone d'angolo; la V indica la saldatura di testa con cianfrino a V, il cerchio la saldatura a punti. La saldatura in cantiere si segnala con una bandierina.", "descr_id": "C10", "descr": "Basi del disegno tecnico: segni e simboli, convenzioni, scale e metodi di rappresentazione"}];
 function mescola(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
 const ordine = mescola(DOMANDE.map((_,i)=>i));
 let pos = 0, giuste = 0;
-const scheda = document.getElementById('scheda'), barra = document.getElementById('avanz');
+const scheda = document.getElementById('scheda');
 function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
 function mostra(){
-  barra.style.width = (pos/DOMANDE.length*100)+'%';
   if (pos >= DOMANDE.length) { return fine(); }
   const q = DOMANDE[ordine[pos]];
   const opz = mescola([{t:q.ok,v:true}, ...q.no.map(t=>({t,v:false}))]);
   scheda.innerHTML = `<div class="meta">Domanda ${pos+1} di ${DOMANDE.length} · ${esc(q.codice)}</div>
-    <p class="domanda">${esc(q.testo)}</p>` +
-    opz.map((o,i)=>`<button class="opz" data-v="${o.v}">${esc(o.t)}</button>`).join('');
+    <p style="font-size:1.08rem;font-weight:600">${esc(q.testo)}</p>` +
+    opz.map(o=>`<button class="opz" data-v="${o.v}">${esc(o.t)}</button>`).join('');
   scheda.querySelectorAll('button.opz').forEach(b=>b.onclick=()=>rispondi(b,q));
 }
 function rispondi(b,q){
@@ -65,17 +38,31 @@ function rispondi(b,q){
   scheda.querySelectorAll('button.opz').forEach(x=>{ x.disabled=true; if(x.dataset.v==='true') x.classList.add('ok'); });
   if (!giusta) b.classList.add('ko');
   scheda.insertAdjacentHTML('beforeend', `<div class="spiega"><b>${giusta?'Risposta corretta.':'Risposta non corretta.'}</b>${esc(q.spiega)}
-    <div class="descr">Conoscenza verificata (${esc(q.descr_id)}): «${esc(q.descr)}»</div></div>
+    <div class="meta" style="margin-top:.6rem">Conoscenza verificata (${esc(q.descr_id)}): «${esc(q.descr)}»</div></div>
     <button class="avanti">${pos+1<DOMANDE.length?'Domanda successiva':'Vedi il risultato'}</button>`);
   scheda.querySelector('.avanti').onclick=()=>{ pos++; mostra(); window.scrollTo(0,0); };
 }
 function fine(){
   const perc = Math.round(giuste/DOMANDE.length*100);
-  scheda.innerHTML = `<div class="esito"><h2>${giuste} risposte corrette su ${DOMANDE.length} (${perc}%)</h2>
+  scheda.innerHTML = `<h2 style="margin-top:0">${giuste} risposte corrette su ${DOMANDE.length} (${perc}%)</h2>
     <p>${perc>=80?'Buona padronanza delle conoscenze di questa unità di competenza.':perc>=60?'Conoscenze in parte presenti: rivedi le spiegazioni delle domande sbagliate.':'Le conoscenze di questa unità vanno consolidate prima di una valutazione.'}</p>
-    <button class="avanti" onclick="location.reload()">Ricomincia</button></div>`;
+    <button class="avanti" onclick="location.reload()">Ricomincia</button>
+    <p><a href="../sessione/ATL30777.html">Torna alla sessione di verifica</a></p>`;
 }
 mostra();
 </script>
+<style>
+button.opz { display:block; width:100%; text-align:left; font:inherit; padding:.85rem 1rem; margin:.5rem 0; border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; color:var(--ink); }
+button.opz:hover:not([disabled]) { border-color:var(--accent); }
+button.opz.ok { border-color:var(--ok); background:#f0fdf4; }
+button.opz.ko { border-color:var(--ko); background:#fef2f2; }
+.spiega { margin-top:1rem; padding:1rem; border-radius:10px; background:#f1f5f9; font-size:.95rem; }
+.spiega b { display:block; margin-bottom:.25rem; }
+.avanti { margin-top:1rem; font:inherit; padding:.7rem 1.4rem; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
+</style>
+<p class="meta">Quiz di autovalutazione sulle conoscenze del Repertorio regionale. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo del SIV.</p>
+
+</main>
+<footer>FACA · Fondazione Aerospazio Campania Academy · Sistema di test per il SIV della Regione Campania</footer>
 </body>
 </html>

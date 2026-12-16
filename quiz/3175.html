@@ -4,59 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quiz · Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei · FACA</title>
-<style>
-  :root { --ink:#14213d; --muted:#5c677d; --line:#d9dee7; --ok:#15803d; --ko:#b91c1c; --bg:#f7f8fb; --accent:#1d4ed8; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
-  header { background:var(--ink); color:#fff; padding:1.25rem; }
-  header a { color:#cbd5e1; font-size:.85rem; text-decoration:none; }
-  header h1 { margin:.4rem 0 .2rem; font-size:1.25rem; }
-  header p { margin:0; color:#cbd5e1; font-size:.9rem; }
-  main { max-width:44rem; margin:0 auto; padding:1.25rem; }
-  .barra { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin-bottom:1rem; }
-  .barra div { height:100%; background:var(--accent); width:0; transition:width .3s; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:1.25rem; }
-  .meta { color:var(--muted); font-size:.8rem; margin-bottom:.5rem; }
-  .domanda { font-size:1.08rem; font-weight:600; margin:0 0 1rem; }
-  button.opz { display:block; width:100%; text-align:left; font:inherit; padding:.85rem 1rem; margin:.5rem 0;
-    border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; }
-  button.opz:hover:not([disabled]) { border-color:var(--accent); }
-  button.opz.ok { border-color:var(--ok); background:#f0fdf4; }
-  button.opz.ko { border-color:var(--ko); background:#fef2f2; }
-  .spiega { margin-top:1rem; padding:1rem; border-radius:10px; background:#f1f5f9; font-size:.95rem; }
-  .spiega b { display:block; margin-bottom:.25rem; }
-  .descr { margin-top:.75rem; font-size:.8rem; color:var(--muted); }
-  .avanti { margin-top:1rem; font:inherit; padding:.7rem 1.4rem; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
-  .esito h2 { margin-top:0; }
-  .nota { color:var(--muted); font-size:.85rem; margin-top:1.5rem; }
-</style>
+<link rel="stylesheet" href="../assets/stile.css">
 </head>
 <body>
 <header>
-  <a href="../index.html">← FACA · Test per la valutazione delle competenze</a>
+  <div class="briciole"><a href="../index.html">FACA</a> · <a href="../sessione/3175.html">Montatore di strutture aeronautiche</a></div>
   <h1>Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei</h1>
-  <p>Unità di competenza 3175 · EQF 3 · Montatore di strutture aeronautiche</p>
+  <p>Unità di competenza 3175 · EQF 3 · SEP 10 · ADA.10.05.07 · Verifica delle conoscenze</p>
 </header>
 <main>
-  <div class="barra"><div id="avanz"></div></div>
-  <div class="card" id="scheda"></div>
-  <p class="nota">Quiz di autovalutazione. Ogni domanda verifica una conoscenza del Repertorio regionale delle qualificazioni della Campania. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo del SIV.</p>
-</main>
+<div class="avviso"><b>Avvertenza</b>Versione di prova. Le unità di test e le prove pratiche sono in bozza: prima di qualsiasi uso a fini di validazione o certificazione devono essere riviste e validate dall&#x27;esperto del settore economico-professionale e dal TAV (Tecnico della pianificazione e realizzazione di attività valutative).</div>
+
+<div class="card" id="scheda"></div>
 <script>
 const DOMANDE = [{"codice": "FACA-3175-C01-Q01", "testo": "A che cosa serve il drill stop montato sulla punta del trapano?", "ok": "A limitare la profondità di penetrazione della punta, per non danneggiare le strutture sottostanti", "no": ["A mantenere la punta perpendicolare alla superficie", "A raccogliere i trucioli durante la foratura", "A raffreddare la punta durante il lavoro"], "spiega": "Il drill stop è un anello o un manicotto che si arresta contro la superficie e impedisce alla punta di avanzare oltre il necessario, proteggendo cavi, tubi o strutture dietro il pannello. La perpendicolarità si ottiene con basette o maschere di guida.", "descr_id": "C01", "descr": "Attrezzi ausiliari alle attività di foratura: tipologia e funzionamento (basette di allineamento, svasatori, drill stop, sbavatori, ecc.)"}, {"codice": "FACA-3175-C01-Q02", "testo": "Che cosa consente di ottenere uno svasatore con battuta micrometrica (microstop)?", "ok": "Una svasatura di profondità costante e regolabile, perché la testa del rivetto svasato risulti a filo", "no": ["Un foro di diametro maggiore senza cambiare punta", "La sbavatura del lato opposto del foro", "La misura del diametro del foro"], "spiega": "Il microstop regola con precisione la profondità della svasatura: se è troppo profonda la testa resta incassata e la lamiera si indebolisce, se è troppo poco profonda la testa sporge e altera l'aerodinamica.", "descr_id": "C01", "descr": "Attrezzi ausiliari alle attività di foratura: tipologia e funzionamento (basette di allineamento, svasatori, drill stop, sbavatori, ecc.)"}, {"codice": "FACA-3175-C02-Q01", "testo": "Quale solido geometrico descrive meglio la testa di un rivetto a testa svasata?", "ok": "Un tronco di cono", "no": ["Un cilindro", "Una semisfera", "Un prisma a base esagonale"], "spiega": "La testa svasata è conica e si alloggia nella svasatura del foro, anch'essa a tronco di cono; nei rivetti aeronautici l'angolo di svasatura tipico è 100°. La testa tonda è invece assimilabile a una calotta sferica.", "descr_id": "C02", "descr": "Elementi di geometria (figure geometriche solide e piane)"}, {"codice": "FACA-3175-C03-Q01", "testo": "Un rivetto ha diametro di 5/32 di pollice. Quanto misura, all'incirca, in millimetri?", "ok": "Circa 4 mm", "no": ["Circa 5 mm", "Circa 3,2 mm", "Circa 0,8 mm"], "spiega": "Un pollice vale 25,4 mm: 5/32 × 25,4 = 3,97 mm. Nell'aeronautica convivono misure in pollici, usate per molti elementi di collegamento, e misure metriche: la conversione deve essere sicura.", "descr_id": "C03", "descr": "Elementi di matematica (unità di misura nazionali ed internazionali)"}, {"codice": "FACA-3175-C04-Q01", "testo": "Perché si interpone il mastice tra le superfici a contatto di due elementi strutturali prima della rivettatura?", "ok": "Per sigillare il giunto e proteggerlo dalla corrosione, impedendo l'ingresso di umidità", "no": ["Per incollare le parti e poter fare a meno dei rivetti", "Per lubrificare la punta durante la foratura", "Per segnare la posizione dei fori"], "spiega": "La masticiatura delle superfici di contatto crea una barriera contro acqua ed elettroliti, causa di corrosione interstiziale e galvanica, e garantisce la tenuta. Va applicata entro il tempo di lavorabilità del prodotto e l'eccesso che fuoriesce va rimosso.", "descr_id": "C04", "descr": "Il processo di lavorazione della masticiatura: fasi, attività e strumenti"}, {"codice": "FACA-3175-C05-Q01", "testo": "Ribattendo un rivetto pieno, quali proporzioni indicative deve avere la controtesta rispetto al diametro D del gambo?", "ok": "Diametro circa 1,5 D e altezza circa 0,5 D", "no": ["Diametro circa D e altezza circa 2 D", "Diametro circa 3 D e altezza circa 0,1 D", "Le dimensioni non contano, basta che il rivetto non si muova"], "spiega": "Come regola pratica la controtesta ben formata ha diametro di circa una volta e mezza il gambo e altezza di circa metà diametro; per questo, prima della ribattitura, il gambo deve sporgere di circa 1,5 D. Fanno fede le specifiche del costruttore.", "descr_id": "C05", "descr": "Il processo di lavorazione della rivettatura: fasi, attività e strumenti"}, {"codice": "FACA-3175-C05-Q02", "testo": "Nella rivettatura con martello pneumatico, a che cosa serve il controstampo (tas) tenuto dal lato opposto?", "ok": "A fare da incudine contro il gambo del rivetto, per formare la controtesta", "no": ["A trattenere il rivetto perché non ruoti nel foro", "A misurare la lunghezza del gambo", "A proteggere la testa del rivetto dai colpi"], "spiega": "Il martello colpisce la testa del rivetto mentre il controstampo, una massa d'acciaio appoggiata all'estremità del gambo, ne provoca lo schiacciamento e forma la controtesta. Martello e controstampo devono lavorare in asse con il rivetto.", "descr_id": "C05", "descr": "Il processo di lavorazione della rivettatura: fasi, attività e strumenti"}, {"codice": "FACA-3175-C06-Q01", "testo": "Qual è la sequenza corretta per ottenere un foro di precisione per un rivetto in due lamiere sovrapposte?", "ok": "Foro pilota, allargatura al diametro finale, smontaggio e sbavatura delle lamiere, pulizia dai trucioli", "no": ["Foratura diretta al diametro finale e rivettatura immediata senza smontare", "Sbavatura, foratura e poi tracciatura del punto", "Rivettatura e successiva foratura del rivetto"], "spiega": "Il foro pilota guida la punta finale e migliora posizione e circolarità. Dopo la foratura le lamiere si separano per togliere le bave e i trucioli rimasti tra le superfici, che impedirebbero un accoppiamento corretto.", "descr_id": "C06", "descr": "Il processo di lavorazione della foratura: fasi, attività, attrezzi e strumenti"}, {"codice": "FACA-3175-C07-Q01", "testo": "Nella designazione di un rivetto MS20470AD4-5, che cosa indica il numero 4?", "ok": "Il diametro del gambo, in trentaduesimi di pollice (4/32 = 1/8 di pollice)", "no": ["La lunghezza del gambo in millimetri", "Il numero di rivetti per confezione", "La classe di resistenza della lamiera"], "spiega": "Nella designazione MS/NAS il primo numero dopo il materiale indica il diametro in 32esimi di pollice, il secondo la lunghezza in 16esimi di pollice; le lettere AD indicano la lega di alluminio 2117. Leggere bene la designazione evita di montare elementi sbagliati.", "descr_id": "C07", "descr": "Norme del disegno tecnico aeronautico (segni, simbologia, convenzioni, scale, metodi di rappresentazione)"}, {"codice": "FACA-3175-C08-Q01", "testo": "Quale strumento permette di verificare rapidamente se un foro è entro tolleranza?", "ok": "Il calibro a tampone passa/non passa", "no": ["La righetta metrica", "Il goniometro", "Il martello pneumatico"], "spiega": "Il tampone ha un'estremità «passa», che deve entrare, e una «non passa», che non deve entrare: se il foro le rispetta entrambe è entro tolleranza. La righetta serve per posizioni e passi, non per il diametro dei fori.", "descr_id": "C08", "descr": "Strumenti di misura e controllo (righetta metrica, calibrini, micrometri, comparatori, ecc..)"}, {"codice": "FACA-3175-C09-Q01", "testo": "A che cosa servono i fissaggi temporanei tipo Cleco nel montaggio di strutture aeronautiche?", "ok": "A tenere allineate e serrate le lamiere attraverso i fori già eseguiti, durante foratura e rivettatura", "no": ["A sostituire i rivetti nell'assieme finito", "A misurare il diametro dei fori", "A distribuire il mastice sulle superfici"], "spiega": "I Cleco si inseriscono nei fori con l'apposita pinza e, grazie a una molla, stringono le lamiere mantenendone la posizione. Si montano a intervalli regolari e si tolgono uno alla volta man mano che si rivetta.", "descr_id": "C09", "descr": "Tecniche di attrezzeria meccanica"}, {"codice": "FACA-3175-C10-Q01", "testo": "Tracciando la posizione dei rivetti, quale distanza minima dal bordo della lamiera si adotta di solito, in assenza di indicazioni diverse sul disegno?", "ok": "Circa 2 volte il diametro del rivetto", "no": ["Circa mezzo diametro", "Esattamente 1 mm per qualsiasi rivetto", "Circa 10 volte il diametro"], "spiega": "Una distanza dal bordo di circa 2 D evita che la lamiera si strappi sotto carico; il passo tra rivetti è in genere di 3-4 D. Le quote del disegno e le specifiche del costruttore prevalgono sempre su queste regole pratiche.", "descr_id": "C10", "descr": "Tecniche di tracciatura"}, {"codice": "FACA-3175-C11-Q01", "testo": "Quale famiglia di mastici è più usata nella sigillatura strutturale aeronautica, per esempio nei serbatoi integrali?", "ok": "I sigillanti polisolfurici bicomponenti", "no": ["Il silicone acetico da edilizia", "La colla vinilica", "Il grasso al litio"], "spiega": "I polisolfuri resistono ai carburanti e ai fluidi idraulici e si scelgono per classe: a pennello, a estrusione o con tempo di lavorabilità lungo per le superfici di contatto. Essendo bicomponenti, vanno usati entro il loro tempo di lavorabilità.", "descr_id": "C11", "descr": "Tipologie di mastice"}, {"codice": "FACA-3175-C12-Q01", "testo": "Quale lega di alluminio è tipica dei rivestimenti di fusoliera per la sua resistenza a fatica?", "ok": "La 2024 (lega alluminio-rame), spesso placcata con alluminio puro", "no": ["La 1050 (alluminio quasi puro), per la sua elevata resistenza", "L'acciaio inox austenitico", "La ghisa grigia"], "spiega": "La 2024-T3 unisce buona resistenza a fatica e lavorabilità; essendo sensibile alla corrosione si usa placcata (Alclad) o protetta con trattamenti superficiali. L'alluminio puro è troppo poco resistente per gli elementi strutturali.", "descr_id": "C12", "descr": "Nozioni di tecnologia dei materiali"}];
 function mescola(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
 const ordine = mescola(DOMANDE.map((_,i)=>i));
 let pos = 0, giuste = 0;
-const scheda = document.getElementById('scheda'), barra = document.getElementById('avanz');
+const scheda = document.getElementById('scheda');
 function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
 function mostra(){
-  barra.style.width = (pos/DOMANDE.length*100)+'%';
   if (pos >= DOMANDE.length) { return fine(); }
   const q = DOMANDE[ordine[pos]];
   const opz = mescola([{t:q.ok,v:true}, ...q.no.map(t=>({t,v:false}))]);
   scheda.innerHTML = `<div class="meta">Domanda ${pos+1} di ${DOMANDE.length} · ${esc(q.codice)}</div>
-    <p class="domanda">${esc(q.testo)}</p>` +
-    opz.map((o,i)=>`<button class="opz" data-v="${o.v}">${esc(o.t)}</button>`).join('');
+    <p style="font-size:1.08rem;font-weight:600">${esc(q.testo)}</p>` +
+    opz.map(o=>`<button class="opz" data-v="${o.v}">${esc(o.t)}</button>`).join('');
   scheda.querySelectorAll('button.opz').forEach(b=>b.onclick=()=>rispondi(b,q));
 }
 function rispondi(b,q){
@@ -65,17 +38,31 @@ function rispondi(b,q){
   scheda.querySelectorAll('button.opz').forEach(x=>{ x.disabled=true; if(x.dataset.v==='true') x.classList.add('ok'); });
   if (!giusta) b.classList.add('ko');
   scheda.insertAdjacentHTML('beforeend', `<div class="spiega"><b>${giusta?'Risposta corretta.':'Risposta non corretta.'}</b>${esc(q.spiega)}
-    <div class="descr">Conoscenza verificata (${esc(q.descr_id)}): «${esc(q.descr)}»</div></div>
+    <div class="meta" style="margin-top:.6rem">Conoscenza verificata (${esc(q.descr_id)}): «${esc(q.descr)}»</div></div>
     <button class="avanti">${pos+1<DOMANDE.length?'Domanda successiva':'Vedi il risultato'}</button>`);
   scheda.querySelector('.avanti').onclick=()=>{ pos++; mostra(); window.scrollTo(0,0); };
 }
 function fine(){
   const perc = Math.round(giuste/DOMANDE.length*100);
-  scheda.innerHTML = `<div class="esito"><h2>${giuste} risposte corrette su ${DOMANDE.length} (${perc}%)</h2>
+  scheda.innerHTML = `<h2 style="margin-top:0">${giuste} risposte corrette su ${DOMANDE.length} (${perc}%)</h2>
     <p>${perc>=80?'Buona padronanza delle conoscenze di questa unità di competenza.':perc>=60?'Conoscenze in parte presenti: rivedi le spiegazioni delle domande sbagliate.':'Le conoscenze di questa unità vanno consolidate prima di una valutazione.'}</p>
-    <button class="avanti" onclick="location.reload()">Ricomincia</button></div>`;
+    <button class="avanti" onclick="location.reload()">Ricomincia</button>
+    <p><a href="../sessione/3175.html">Torna alla sessione di verifica</a></p>`;
 }
 mostra();
 </script>
+<style>
+button.opz { display:block; width:100%; text-align:left; font:inherit; padding:.85rem 1rem; margin:.5rem 0; border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; color:var(--ink); }
+button.opz:hover:not([disabled]) { border-color:var(--accent); }
+button.opz.ok { border-color:var(--ok); background:#f0fdf4; }
+button.opz.ko { border-color:var(--ko); background:#fef2f2; }
+.spiega { margin-top:1rem; padding:1rem; border-radius:10px; background:#f1f5f9; font-size:.95rem; }
+.spiega b { display:block; margin-bottom:.25rem; }
+.avanti { margin-top:1rem; font:inherit; padding:.7rem 1.4rem; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
+</style>
+<p class="meta">Quiz di autovalutazione sulle conoscenze del Repertorio regionale. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo del SIV.</p>
+
+</main>
+<footer>FACA · Fondazione Aerospazio Campania Academy · Sistema di test per il SIV della Regione Campania</footer>
 </body>
 </html>

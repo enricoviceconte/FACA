@@ -1,0 +1,218 @@
+# Struttura delle sessioni di verifica pubblicate sul sito.
+# Una sessione per unità di competenza pilota: documenti della qualificazione, quiz sulle conoscenze,
+# prove pratiche (tradizionali o con simulatore) sulle abilità, altre competenze della qualificazione.
+# Le prove pratiche sono descritte in bozza: indicatori, livelli e soglie vanno definiti con l'esperto di settore e il TAV.
+
+sessioni:
+
+  - uc: ATL14519
+    processo: "1 · Controllo numerico"
+    qualificazione: Operatore macchine a controllo numerico
+    nota_qualificazione: "Standard costruito da FACA, in attesa di acquisizione. L'unità di competenza è ripresa dai profili regionali «Operatore di fresatura» e «Operatore alla tornitura»."
+    documenti:
+      - { titolo: "Atlante INAPP · Operatore alla tornitura (repertorio Campania)", url: "https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5232&codice_repertorio=SR" }
+      - { titolo: "Atlante INAPP · Operatore di fresatura (repertorio Campania)", url: "https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5231&codice_repertorio=SR" }
+    altre_uc:
+      - { titolo: "Approntamento delle macchine utensili", codice: ATL14550, stato: "trascritta, quiz da preparare" }
+      - { titolo: "Controllo della conformità del pezzo lavorato", codice: ATL14540, stato: "trascritta, quiz da preparare" }
+    trasversali: ["559"]
+    prove:
+      - codice: FACA-ATL14519-PR01
+        tipo: simulatore
+        titolo: Simulazione di un ciclo di lavorazione al simulatore CN
+        strumenti: Simulatore di controllo numerico del laboratorio FACA, disegno del pezzo, ciclo di lavorazione
+        descrizione: "Il candidato legge il disegno e il ciclo, imposta origini e correttori utensile, carica o completa il programma e lo esegue in simulazione, individuando e correggendo eventuali errori o collisioni."
+        abilita: [A02, A03, A05, A06]
+        tempo_min: 60
+        sicurezza: null
+      - codice: FACA-ATL14519-PR02
+        tipo: tradizionale
+        titolo: Lavorazione di un pezzo campione sulla macchina CN
+        strumenti: Tornio o centro di lavoro CN del laboratorio, utensili, attrezzature di presa pezzo, DPI
+        descrizione: "Il candidato esegue la lavorazione di un pezzo campione dal programma verificato, sorveglia il funzionamento della macchina, mantiene in ordine l'area di lavoro e compila il report di produzione."
+        abilita: [A01, A04, A06, A07, A08]
+        tempo_min: 90
+        sicurezza: "Prova in presenza con DPI, ripari chiusi e supervisione del tecnico di laboratorio."
+      - codice: FACA-ATL14519-PR03
+        tipo: tradizionale
+        titolo: Analisi del ciclo e proposta di miglioramento
+        strumenti: Ciclo di lavorazione, tempi rilevati, disegno del pezzo
+        descrizione: "Il candidato analizza un ciclo di lavorazione dato e propone, motivandole, modifiche a sequenza, utensili o parametri. È la prova che si presta anche alla descrizione tecnica."
+        abilita: [A09, A03]
+        tempo_min: 30
+        sicurezza: null
+
+  - uc: "581"
+    processo: "2 · Elettronica"
+    qualificazione: Operatore dei processi di saldatura di componenti elettronici (PTH-SMD)
+    documenti:
+      - { titolo: "CAPIRE · Standard formativo SF 480 (PDF)", url: "https://capire.regione.campania.it/rrtq/public/stampa/sf/480" }
+      - { titolo: "Atlante INAPP · scheda della qualificazione", url: "https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5201&codice_repertorio=SR" }
+    altre_uc: []
+    trasversali: []
+    prove:
+      - codice: FACA-581-PR01
+        tipo: tradizionale
+        titolo: Saldatura di componenti PTH su scheda di prova
+        strumenti: Stazione saldante a temperatura controllata, lega, flussante, scheda di prova, tronchesino, lente, postazione ESD
+        descrizione: "Il candidato prepara il saldatore, inserisce e piega i reofori, esegue i giunti e taglia i reofori alla lunghezza prescritta. I giunti vengono poi ispezionati a vista con lente."
+        abilita: [A02, A03, A04, A05, A06, A07]
+        tempo_min: 45
+        sicurezza: "Postazione ESD, aspirazione fumi, occhiali di protezione."
+      - codice: FACA-581-PR02
+        tipo: tradizionale
+        titolo: Saldatura manuale di componenti SMD
+        strumenti: Stazione saldante con punte fini, pinzette, flussante, scheda di prova SMD, microscopio o lente
+        descrizione: "Il candidato salda resistori, condensatori e un circuito integrato SMD, scegliendo la punta adeguata e controllando allineamento e bagnatura dei giunti."
+        abilita: [A02, A05, A07]
+        tempo_min: 45
+        sicurezza: "Postazione ESD, aspirazione fumi."
+      - codice: FACA-581-PR03
+        tipo: tradizionale
+        titolo: Manutenzione della punta del saldatore
+        strumenti: Saldatore, spugna, lana di ottone, ravvivante, punte di ricambio
+        descrizione: "Il candidato pulisce e prestagna la punta, ne valuta lo stato e, se danneggiata, la sostituisce motivando la scelta."
+        abilita: [A03, A08, A09]
+        tempo_min: 15
+        sicurezza: null
+
+  - uc: "3736"
+    processo: "2 · Elettronica"
+    qualificazione: Tecnico di collaudo radar
+    documenti:
+      - { titolo: "CAPIRE · Standard professionale SP 137 (PDF)", url: "https://capire.regione.campania.it/rrtq/public/stampa/sp/137" }
+      - { titolo: "Atlante INAPP · scheda della qualificazione", url: "https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5190&codice_repertorio=SR" }
+    altre_uc: []
+    trasversali: []
+    prove:
+      - codice: FACA-3736-PR01
+        tipo: tradizionale
+        titolo: Misure di potenza e di spettro su un'unità RF
+        strumenti: Banco di collaudo RF, generatore di segnale, misuratore di potenza con attenuatori, analizzatore di spettro, carico fittizio, procedura e TDR
+        descrizione: "Seguendo la procedura di collaudo, il candidato predispone gli stimoli, esegue le misure richieste, confronta i valori con i requisiti e registra gli esiti nel test data record."
+        abilita: [A02, A04, A05, A07, A08]
+        tempo_min: 90
+        sicurezza: "Uscita RF chiusa su carico, terre verificate, procedura di safety dell'area di collaudo."
+      - codice: FACA-3736-PR02
+        tipo: tradizionale
+        titolo: Verifica delle masse e dell'isolamento delle parti meccaniche
+        strumenti: Multimetro, misuratore di isolamento, unità o sottoassieme di prova
+        descrizione: "Il candidato verifica la continuità dei collegamenti di massa e l'isolamento elettrico delle parti meccaniche, registrando i valori."
+        abilita: [A03, A09, A04]
+        tempo_min: 30
+        sicurezza: "Apparato disalimentato durante le misure di continuità; procedure per le prove di isolamento."
+      - codice: FACA-3736-PR03
+        tipo: tradizionale
+        titolo: Caricamento firmware e setting-up digitale
+        strumenti: Postazione Linux, interfaccia di programmazione, unità con dispositivi programmabili
+        descrizione: "Il candidato carica firmware e software sui dispositivi interni, ne verifica la versione e applica la policy aziendale di collaudo. Da verificare con la dotazione disponibile a FACA."
+        abilita: [A01, A06]
+        tempo_min: 30
+        sicurezza: null
+
+  - uc: ATL30777
+    processo: "3 · Saldatura"
+    qualificazione: Operatore di saldatura
+    documenti:
+      - { titolo: "Atlante INAPP · scheda della qualificazione", url: "https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5227&codice_repertorio=SR" }
+    altre_uc: []
+    trasversali: ["559"]
+    prove:
+      - codice: FACA-ATL30777-PR01
+        tipo: simulatore
+        titolo: Cordoni MMA, MIG/MAG e TIG al simulatore Weld-VR
+        strumenti: Simulatore di saldatura Immensive Weld-VR, esercizi di giunto in piano e in posizione
+        descrizione: "Il candidato sceglie processo, filo o elettrodo e gas, imposta i parametri ed esegue i cordoni richiesti. Il simulatore registra angoli, distanza, velocità e regolarità: gli indicatori della prova si appoggiano a queste metriche."
+        abilita: [A02, A03, A06, A08]
+        tempo_min: 45
+        sicurezza: null
+      - codice: FACA-ATL30777-PR02
+        tipo: tradizionale
+        titolo: Saldatura reale di un giunto di prova secondo WPS
+        strumenti: Saldatrice del laboratorio, lamiere di prova, WPS, attrezzature di posizionamento, DPI
+        descrizione: "Il candidato prepara i lembi, posiziona e blocca i pezzi, esegue il giunto rispettando la WPS, rimuove la scoria e recupera eventuali difetti di esecuzione."
+        abilita: [A01, A03, A04, A05, A08, A09, A10]
+        tempo_min: 90
+        sicurezza: "Prova in presenza con DPI completi, schermature, aspirazione fumi, supervisione."
+      - codice: FACA-ATL30777-PR03
+        tipo: tradizionale
+        titolo: Controllo del cordone e proposta di miglioramento
+        strumenti: Calibro per saldature, lente, campioni di giunto
+        descrizione: "Il candidato esamina cordoni campione, riconosce i difetti, ne indica le cause e propone interventi correttivi."
+        abilita: [A01, A07]
+        tempo_min: 30
+        sicurezza: null
+
+  - uc: "3175"
+    processo: "4 · Assemblaggi aeronautici"
+    qualificazione: Montatore di strutture aeronautiche
+    documenti:
+      - { titolo: "CAPIRE · Standard formativo SF 175 (PDF)", url: "https://capire.regione.campania.it/rrtq/public/stampa/sf/175" }
+      - { titolo: "Copia locale · Standard formativo SF 175 (PDF)", url: "../documenti/CAPIRE_SF_175_Montatore_strutture_aeronautiche.pdf" }
+    altre_uc:
+      - { titolo: "Predisposizione strumenti/macchinari/attrezzature per il montaggio/assemblaggio delle componenti strutturali e meccaniche dei veicoli aerei", codice: "495", stato: "da sviluppare" }
+      - { titolo: "Controllo delle lavorazioni di montaggio/assemblaggio delle componenti strutturali e meccaniche dei veicoli aerei", codice: "3176", stato: "da sviluppare" }
+    trasversali: ["559"]
+    prove:
+      - codice: FACA-3175-PR01
+        tipo: simulatore
+        titolo: Foratura e rivettatura al simulatore Kineton
+        strumenti: Sistema di simulazione Kineton per foratura e rivettatura
+        descrizione: "Il candidato esegue gli esercizi di foratura e rivettatura proposti dal simulatore, scegliendo l'utensile adatto. Le metriche registrate dal sistema (perpendicolarità, profondità, forza, sequenza) alimentano gli indicatori della prova."
+        abilita: [A04, A08]
+        tempo_min: 45
+        sicurezza: null
+      - codice: FACA-3175-PR02
+        tipo: tradizionale
+        titolo: Tracciatura, foratura e rivettatura di un pannello campione
+        strumenti: Pannello e correnti di prova, righetta, trapano pneumatico, Cleco, svasatore con microstop, martello e controstampo, rivetti, calibri a tampone
+        descrizione: "Dal disegno, il candidato traccia la posizione dei fori, fora e sbava, monta con Cleco e rivetta il pannello, controllando controteste e svasature."
+        abilita: [A01, A02, A03, A04, A05, A07, A08]
+        tempo_min: 120
+        sicurezza: "DPI, protezione dell'udito, gestione dei trucioli e prevenzione FOD."
+      - codice: FACA-3175-PR03
+        tipo: tradizionale
+        titolo: Masticiatura delle superfici di contatto
+        strumenti: Sigillante bicomponente, spatole, pistola, solventi di pulizia, DPI
+        descrizione: "Il candidato prepara e applica il mastice sulle superfici di contatto prima del montaggio, rispettando il tempo di lavorabilità e rimuovendo l'eccesso."
+        abilita: [A06, A09]
+        tempo_min: 30
+        sicurezza: "Guanti, ventilazione, schede di sicurezza del prodotto."
+
+  - uc: "559"
+    processo: "Trasversale · Metrologia"
+    qualificazione: Tecnico di collaudo meccanico (settore aeronautico)
+    documenti:
+      - { titolo: "CAPIRE · Standard formativo SF 520 (PDF)", url: "https://capire.regione.campania.it/rrtq/public/stampa/sf/520" }
+      - { titolo: "Copia locale · Standard formativo SF 520 (PDF)", url: "../documenti/CAPIRE_SF_520_Tecnico_collaudo_meccanico_aeronautico.pdf" }
+    altre_uc:
+      - { titolo: "Supporto all'analisi e all'ottimizzazione dei processi produttivi meccanici nel settore aeronautico", codice: "465", stato: "da sviluppare" }
+      - { titolo: "Supporto alla definizione dei processi di lavoro per le lavorazioni meccaniche nel settore aeronautico", codice: "470", stato: "da sviluppare" }
+      - { titolo: "Allestimento di spazi di lavoro e strumenti per il collaudo meccanico aeronautico", codice: "566", stato: "da sviluppare" }
+      - { titolo: "Ispezione visiva e meccanica su superfici e materiali sottoposti a trattamenti speciali", codice: "578", stato: "da sviluppare" }
+    trasversali: []
+    prove:
+      - codice: FACA-559-PR01
+        tipo: tradizionale
+        titolo: Rilievo delle quote con calibro, micrometro e comparatore
+        strumenti: Pezzo lavorato, disegno, calibro a corsoio, micrometri, comparatore su supporto, blocchetti pianparalleli, calibri a tampone
+        descrizione: "Il candidato sceglie gli strumenti in base alle tolleranze, li verifica, rileva le quote del pezzo e ne dichiara la conformità. È la prova che corrisponde alla performance dello standard: rilevazione quote dei pezzi lavorati sulla macchina utensile."
+        abilita: [A01, A02, A05]
+        tempo_min: 45
+        sicurezza: null
+      - codice: FACA-559-PR02
+        tipo: tradizionale
+        titolo: Misura di un particolare alla macchina di misura a coordinate
+        strumenti: CMM, sfera di riferimento, programma di misura, particolare aeronautico
+        descrizione: "Il candidato qualifica il tastatore, allinea il pezzo, esegue il programma di misura e interpreta il rapporto rispetto alle tolleranze del disegno. Da verificare con la dotazione disponibile a FACA."
+        abilita: [A01, A02]
+        tempo_min: 60
+        sicurezza: null
+      - codice: FACA-559-PR03
+        tipo: tradizionale
+        titolo: Compilazione del TDR e ritorno dei dati all'operatore
+        strumenti: Misure rilevate, modello di TDR, carta di controllo
+        descrizione: "Il candidato compila il test data record, individua l'eventuale deriva delle quote nel lotto e indica all'operatore della macchina le correzioni per ricentrare la produzione."
+        abilita: [A03, A04]
+        tempo_min: 30
+        sicurezza: null

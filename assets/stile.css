@@ -1,0 +1,31 @@
+:root { --ink:#14213d; --muted:#5c677d; --line:#d9dee7; --accent:#1d4ed8; --bg:#f7f8fb; --ok:#15803d; --ko:#b91c1c; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+a { color:var(--accent); }
+header { background:var(--ink); color:#fff; padding:1.5rem 1.25rem; }
+header .briciole a { color:#cbd5e1; font-size:.85rem; text-decoration:none; }
+header h1 { margin:.35rem 0 .25rem; font-size:1.4rem; }
+header p { margin:0; color:#cbd5e1; max-width:48rem; font-size:.95rem; }
+main { max-width:56rem; margin:0 auto; padding:1.25rem 1.25rem 3rem; }
+.avviso { background:#fff7ed; border:1px solid #fdba74; color:#7c2d12; border-radius:10px; padding:.8rem 1rem; font-size:.9rem; margin:0 0 1.25rem; }
+.avviso b { display:block; margin-bottom:.15rem; }
+h2 { font-size:1.12rem; margin:2rem 0 .6rem; }
+h2 .n { display:inline-block; width:1.7rem; height:1.7rem; line-height:1.7rem; text-align:center; border-radius:50%; background:var(--ink); color:#fff; font-size:.85rem; margin-right:.5rem; }
+h3 { font-size:1rem; margin:1.25rem 0 .5rem; }
+.grid { display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(16rem,1fr)); }
+.card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:1rem 1.1rem; }
+.card h3 { margin:0 0 .35rem; }
+.card p { margin:.2rem 0; color:var(--muted); font-size:.92rem; }
+a.card { display:block; text-decoration:none; color:inherit; }
+a.card:hover { border-color:var(--accent); }
+.tag { display:inline-block; font-size:.72rem; padding:.1rem .55rem; border-radius:999px; background:#e2e8f0; color:#334155; margin-right:.3rem; }
+.tag.sim { background:#ede9fe; color:#5b21b6; }
+.tag.trad { background:#dcfce7; color:#166534; }
+.tag.bozza { background:#dbeafe; color:#1e40af; }
+.tag.dasv { background:#fef3c7; color:#92400e; }
+ul.lista { padding-left:1.1rem; } ul.lista li { margin:.3rem 0; }
+.meta { color:var(--muted); font-size:.85rem; }
+table { width:100%; border-collapse:collapse; background:#fff; font-size:.9rem; }
+th, td { text-align:left; padding:.55rem .6rem; border-bottom:1px solid var(--line); vertical-align:top; }
+th { background:#f1f5f9; }
+footer { color:var(--muted); font-size:.8rem; text-align:center; padding:1.5rem; }
