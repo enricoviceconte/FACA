@@ -1,0 +1,41 @@
+# Unità di competenza pilota del processo P2 (elettronica per la difesa).
+# Trascrizione letterale dall'Atlante INAPP, repertorio Campania, qualificazione "Tecnico di collaudo radar"
+# (id_profilo=5190), competenza #cp48197, verificata in Chrome il 16/12/2026.
+# Codice regionale 3736 dalla scheda CAPIRE SP 137.
+
+codice: "3736"
+codice_regionale: "3736"
+titolo: Collaudo delle unità a radiofrequenza di un sistema radar
+eqf: 4
+sep: "10"
+ada: [ADA.10.05.11]
+qualificazioni: [Tecnico di collaudo radar]
+fonte:
+  - https://capire.regione.campania.it/rrtq/public/stampa/sp/137
+  - https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5190&codice_repertorio=SR
+
+conoscenze:
+  - { id: C01, testo: "Tipologie e caratteristiche dei principali componenti di un sistema radar (assiemi/unità a radiofrequenza, trasmettitore, ricevitore, ecc..)", completo: true }
+  - { id: C02, testo: "Tipologie di documentazione tecnica di collaudo (es. ISD: Item Setting Documents, TDR: Test Data Record, ecc..) e procedure di redazione", completo: true }
+  - { id: C03, testo: "Principi di funzionamento di un radar", completo: true }
+  - { id: C04, testo: "Fondamenti di elettrotecnica ed elettronica analogica e digitale e principali standard di riferimento", completo: true }
+  - { id: C05, testo: "Tipologie di rischi ESD (rischi delle scariche elettrostatiche) e FOD (danno provocato da un oggetto estraneo)", completo: true }
+  - { id: C06, testo: "Nozioni di disegno tecnico elettrico/elettronico (schemi elettrici, disegni di assiemi, schede di configurazione del prodotto, liste parti, ecc..)", completo: true }
+  - { id: C07, testo: "Norme e procedure aziendali di collaudo di unità radar", completo: true }
+  - { id: C08, testo: "Tecniche di misurazione di potenza e radiofrequenza, e strumentazione di supporto (oscilloscopi, multimetri, analizzatori di spettro, ecc.)", completo: true }
+  - { id: C09, testo: "Protocolli di rete e Sistemi operativi Linux-based", completo: true }
+  - { id: C10, testo: "Procedure aziendali di Test di Safety", completo: true }
+  - { id: C11, testo: "Tipologie e caratteristiche di componenti elettronici a radiofrequenza (divisori, combinatori di potenza, accoppiatori direzionali, generatori di segnale, ecc..)", completo: true }
+
+abilita:
+  - { id: A01, testo: "Caricare i firmware ed i software sui dispositivi programmabili interni (setting-up digitale)", completo: true }
+  - { id: A02, testo: "Verificare la conformità dei requisiti delle unità a radiofrequenza con la documentazione tecnica di prodotto", completo: true }
+  - { id: A03, testo: "Misurare la funzionalità dei collegamenti di massa", completo: true }
+  - { id: A04, testo: "Registrare gli esiti su documentazione aziendale (test data record)", completo: true }
+  - { id: A05, testo: "Eseguire le misure richieste dalle procedure e confrontare i valori ottenuti con i parametri e requisiti di progetto", completo: true }
+  - { id: A06, testo: "Attuare la policy aziendale sulle procedure dei test di collaudo", completo: true }
+  - { id: A07, testo: "Utilizzare gli strumenti di rilevazione delle misure elettroniche, a radiofrequenze e digitali", completo: true }
+  - { id: A08, testo: "Riprodurre segnali di stimolo idonei alle verifiche funzionali richieste", completo: true }
+  - { id: A09, testo: "Verificare che le parti meccaniche delle singole unità siano isolate elettricamente", completo: true }
+
+performance_da_osservare: null   # da acquisire dalla scheda CAPIRE SP 137

@@ -1,17 +1,17 @@
-codice: FACA-3736-C04-Q01
+codice: FACA-3736-C08-Q01
 versione: "0.1"
 stato: bozza
 autore: E. Viceconte
-data: 2026-12-12
+data: 2026-12-16
 ancoraggio:
-  qualificazioni: [Tecnico di collaudo radar, Tecnico di collaudo elettrico (settore aeronautico)]
+  qualificazioni: [Tecnico di collaudo radar]
   sep: "10"
   ada: ADA.10.05.11
   uc_codice: "3736"
   uc_titolo: Collaudo delle unità a radiofrequenza di un sistema radar
   eqf: 4
   descrittore_tipo: conoscenza
-  descrittore_testo: Tecniche di misura di potenza e radiofrequenza e strumentazione di supporto  # DA VERIFICARE alla lettera su SP 137 (WP1)
+  descrittore_testo: "Tecniche di misurazione di potenza e radiofrequenza, e strumentazione di supporto (oscilloscopi, multimetri, analizzatori di spettro, ecc.)"
   risultato_atteso_atlante: null
 uso_siv:
   fase: 2
