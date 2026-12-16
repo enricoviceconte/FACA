@@ -1,0 +1,47 @@
+codice: FACA-ATL30777-C01-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di saldatura
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: ATL30777
+  uc_titolo: Esecuzione delle operazioni di saldatura con attrezzature tradizionali
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: 'Modulistica in ambito meccanico: schede istruzioni, programmi di produzione, schede controllo qualità,
+    ecc.'
+  risultato_atteso_atlante: Pezzo lavorato secondo le specifiche progettuali
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale documento indica al saldatore processo, materiale d'apporto, gas e parametri da usare per un determinato
+    giunto?
+  contesto: saldatura dei metalli con attrezzature tradizionali
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: La specifica di procedura di saldatura (WPS)
+  distrattori:
+  - Il certificato di qualificazione del saldatore
+  - La bolla di consegna del materiale
+  - Il programma di manutenzione della saldatrice
+  spiegazione: 'La WPS (Welding Procedure Specification) è la scheda istruzioni del saldatore: riporta processo, posizione,
+    preparazione dei lembi, materiale d''apporto, gas, parametri elettrici ed eventuale preriscaldo. Il certificato attesta
+    invece l''abilitazione della persona.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

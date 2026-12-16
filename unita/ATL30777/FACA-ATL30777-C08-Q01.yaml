@@ -1,0 +1,45 @@
+codice: FACA-ATL30777-C08-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di saldatura
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: ATL30777
+  uc_titolo: Esecuzione delle operazioni di saldatura con attrezzature tradizionali
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Principali processi di lavorazione meccanica
+  risultato_atteso_atlante: Pezzo lavorato secondo le specifiche progettuali
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale di queste lavorazioni avviene per asportazione di truciolo?
+  contesto: saldatura dei metalli con attrezzature tradizionali
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: La fresatura
+  distrattori:
+  - La piegatura
+  - Lo stampaggio
+  - La fusione in sabbia
+  spiegazione: Fresatura, tornitura, foratura e rettifica asportano materiale sotto forma di truciolo. Piegatura e stampaggio
+    deformano plasticamente il materiale, la fusione lo forma allo stato liquido. La fresatura si usa anche per preparare
+    i cianfrini.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

@@ -1,0 +1,44 @@
+codice: FACA-ATL30777-C06-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di saldatura
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: ATL30777
+  uc_titolo: Esecuzione delle operazioni di saldatura con attrezzature tradizionali
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Principali strumenti di misura (calibri, micrometri, comparatori, ecc.) e relativi campi di applicazione
+  risultato_atteso_atlante: Pezzo lavorato secondo le specifiche progettuali
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Devi misurare lo spessore di una lamiera con risoluzione di un centesimo di millimetro. Quale strumento usi?
+  contesto: saldatura dei metalli con attrezzature tradizionali
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Il micrometro centesimale
+  distrattori:
+  - Il metro a nastro
+  - Il calibro a corsoio ventesimale
+  - La riga graduata
+  spiegazione: Il micrometro ha risoluzione di 0,01 mm; il calibro ventesimale arriva a 0,05 mm, metro e riga al millimetro.
+    Per i cordoni si usano anche i calibri per saldature, che misurano gola, lato e sovrametallo.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

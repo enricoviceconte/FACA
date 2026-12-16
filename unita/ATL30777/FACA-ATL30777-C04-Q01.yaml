@@ -1,0 +1,46 @@
+codice: FACA-ATL30777-C04-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di saldatura
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: ATL30777
+  uc_titolo: Esecuzione delle operazioni di saldatura con attrezzature tradizionali
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Tecniche esecutive della saldatura mma, tig, mig/mag in funzione dei materiali, della disposizione e
+    degli spessori dei lembi da unire
+  risultato_atteso_atlante: Pezzo lavorato secondo le specifiche progettuali
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Devi saldare di testa due lamiere d'acciaio spesse 15 mm con piena penetrazione. Come prepari il giunto?
+  contesto: saldatura dei metalli con attrezzature tradizionali
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Cianfrinando i lembi, per esempio a V, ed eseguendo il giunto in più passate
+  distrattori:
+  - Accostando i lembi dritti ed eseguendo una sola passata ad alta corrente
+  - Sovrapponendo le lamiere e saldando solo i bordi esterni
+  - Distanziando i lembi di 15 mm e riempiendo con il filo
+  spiegazione: 'Oltre pochi millimetri di spessore i lembi dritti non consentono la penetrazione completa: si esegue una cianfrinatura
+    (a V, X o U) che dà accesso alla radice e poi si riempie con più passate, rispettando la luce e lo spallamento previsti
+    dalla WPS.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

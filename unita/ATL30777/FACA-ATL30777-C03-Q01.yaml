@@ -1,0 +1,44 @@
+codice: FACA-ATL30777-C03-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di saldatura
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: ATL30777
+  uc_titolo: Esecuzione delle operazioni di saldatura con attrezzature tradizionali
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Tecnologia meccanica dei materiali saldabili
+  risultato_atteso_atlante: Pezzo lavorato secondo le specifiche progettuali
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Da quale fattore dipende soprattutto la saldabilità di un acciaio al carbonio?
+  contesto: saldatura dei metalli con attrezzature tradizionali
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: 'Dal tenore di carbonio, o dal carbonio equivalente: più è alto, maggiore è il rischio di cricche'
+  distrattori:
+  - Dal colore della superficie della lamiera
+  - Dal peso del pezzo da saldare
+  - Dalla lunghezza del cordone da eseguire
+  spiegazione: Il carbonio e gli altri elementi di lega, riassunti nel carbonio equivalente, aumentano la tempra nella zona
+    termicamente alterata e quindi il rischio di cricche a freddo. Gli acciai a basso carbonio sono i più facilmente saldabili.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

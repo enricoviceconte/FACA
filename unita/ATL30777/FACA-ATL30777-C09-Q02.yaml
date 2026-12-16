@@ -1,0 +1,45 @@
+codice: FACA-ATL30777-C09-Q02
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di saldatura
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: ATL30777
+  uc_titolo: Esecuzione delle operazioni di saldatura con attrezzature tradizionali
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Elementi di metallurgia applicata alla saldatura
+  risultato_atteso_atlante: Pezzo lavorato secondo le specifiche progettuali
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Perché si preriscaldano alcuni acciai prima della saldatura?
+  contesto: saldatura dei metalli con attrezzature tradizionali
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Per rallentare il raffreddamento e ridurre il rischio di cricche a freddo
+  distrattori:
+  - Per eliminare la necessità del gas di protezione
+  - Per aumentare la velocità di avanzamento
+  - Per rendere visibile il cordone
+  spiegazione: 'Il preriscaldo, previsto dalla WPS in base a carbonio equivalente, spessore e idrogeno, riduce la velocità
+    di raffreddamento, quindi le strutture dure in ZTA, e favorisce l''uscita dell''idrogeno: insieme, questi effetti prevengono
+    le cricche a freddo.'
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

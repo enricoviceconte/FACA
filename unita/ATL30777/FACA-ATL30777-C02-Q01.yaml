@@ -1,0 +1,45 @@
+codice: FACA-ATL30777-C02-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di saldatura
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: ATL30777
+  uc_titolo: Esecuzione delle operazioni di saldatura con attrezzature tradizionali
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: Normativa uni, en, iso relativa al sistema qualità e alla certificazione dei saldatori
+  risultato_atteso_atlante: Pezzo lavorato secondo le specifiche progettuali
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Quale norma regola la qualificazione dei saldatori per la saldatura per fusione degli acciai?
+  contesto: saldatura dei metalli con attrezzature tradizionali
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: UNI EN ISO 9606-1
+  distrattori:
+  - UNI EN ISO 9001
+  - UNI EN ISO 14001
+  - UNI EN ISO 45001
+  spiegazione: La UNI EN ISO 9606-1 stabilisce le prove per qualificare i saldatori di acciai. La ISO 9001 riguarda il sistema
+    di gestione della qualità, la 14001 l'ambiente, la 45001 la salute e sicurezza; i requisiti di qualità specifici della
+    saldatura sono nella serie UNI EN ISO 3834.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null

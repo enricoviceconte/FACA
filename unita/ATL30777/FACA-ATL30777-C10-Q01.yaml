@@ -1,0 +1,44 @@
+codice: FACA-ATL30777-C10-Q01
+versione: '0.1'
+stato: bozza
+autore: E. Viceconte
+data: '2026-12-16'
+ancoraggio:
+  qualificazioni:
+  - Operatore di saldatura
+  sep: '10'
+  ada: ADA.10.02.06
+  uc_codice: ATL30777
+  uc_titolo: Esecuzione delle operazioni di saldatura con attrezzature tradizionali
+  eqf: 3
+  descrittore_tipo: conoscenza
+  descrittore_testo: 'Basi del disegno tecnico: segni e simboli, convenzioni, scale e metodi di rappresentazione'
+  risultato_atteso_atlante: Pezzo lavorato secondo le specifiche progettuali
+uso_siv:
+  fase: 2
+  tipologia: Q
+  modalita: distanza
+stimolo:
+  consegna: Nella simbologia di saldatura sui disegni (ISO 2553), che cosa indica un triangolo sulla linea di riferimento?
+  contesto: saldatura dei metalli con attrezzature tradizionali
+  risorse: null
+  setting: null
+  tempo_min: 1
+  variante_descrizione_tecnica: null
+esito:
+  risposta_corretta: Una saldatura d'angolo
+  distrattori:
+  - Una saldatura di testa a V
+  - Una saldatura a punti
+  - Una saldatura da eseguire in cantiere
+  spiegazione: Il triangolo rappresenta il cordone d'angolo; la V indica la saldatura di testa con cianfrino a V, il cerchio
+    la saldatura a punti. La saldatura in cantiere si segnala con una bandierina.
+  indicatori: null
+  livelli: null
+  soglia: null
+evidenza:
+  prodotta: esito registrato dalla piattaforma
+  sicurezza: null
+  validazione_esperto: null
+  validazione_tav: null
+  esito_pilota: null
