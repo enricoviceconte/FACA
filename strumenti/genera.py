@@ -71,6 +71,13 @@ def pagina(titolo, briciole, h1, sottotitolo, corpo, prefisso=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(titolo)} · FACA</title>
 <link rel="stylesheet" href="{prefisso}assets/stile.css">
+<link rel="manifest" href="{prefisso}manifest.webmanifest">
+<meta name="theme-color" content="#14213d">
+<link rel="icon" type="image/png" href="{prefisso}assets/icone/favicon-32.png">
+<link rel="apple-touch-icon" href="{prefisso}assets/icone/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FACA">
+<script>if("serviceWorker" in navigator){{navigator.serviceWorker.register("{prefisso}sw.js").catch(function(){{}});}}</script>
 </head>
 <body>
 <header>
