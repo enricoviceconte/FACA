@@ -1,0 +1,38 @@
+# Unità di competenza pilota del processo P4 (assemblaggi aeronautici).
+# Trascrizione letterale dallo Standard formativo CAPIRE SF 175 "Montatore di strutture aeronautiche"
+# (doc_id SF_175_202211281715), Unità formativa n.2, letta il 16/12/2026. Refusi della fonte conservati.
+
+codice: "3175"
+codice_regionale: "3175"
+titolo: Cura delle lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei
+eqf: 3
+sep: "10"
+ada: [ADA.10.05.07]
+qualificazioni: [Montatore di strutture aeronautiche]
+fonte: https://capire.regione.campania.it/rrtq/public/stampa/sf/175
+performance_da_osservare: "Lavorazioni di assemblaggio e montaggio delle componenti strutturali e meccaniche di veicoli aerei correttamente eseguite."
+
+conoscenze:
+  - { id: C01, testo: "Attrezzi ausiliari alle attività di foratura: tipologia e funzionamento (basette di allineamento, svasatori, drill stop, sbavatori, ecc.)", completo: true }
+  - { id: C02, testo: "Elementi di geometria (figure geometriche solide e piane)", completo: true }
+  - { id: C03, testo: "Elementi di matematica (unità di misura nazionali ed internazionali)", completo: true }
+  - { id: C04, testo: "Il processo di lavorazione della masticiatura: fasi, attività e strumenti", completo: true }
+  - { id: C05, testo: "Il processo di lavorazione della rivettatura: fasi, attività e strumenti", completo: true }
+  - { id: C06, testo: "Il processo di lavorazione della foratura: fasi, attività, attrezzi e strumenti", completo: true }
+  - { id: C07, testo: "Norme del disegno tecnico aeronautico (segni, simbologia, convenzioni, scale, metodi di rappresentazione)", completo: true }
+  - { id: C08, testo: "Strumenti di misura e controllo (righetta metrica, calibrini, micrometri, comparatori, ecc..)", completo: true }
+  - { id: C09, testo: "Tecniche di attrezzeria meccanica", completo: true }
+  - { id: C10, testo: "Tecniche di tracciatura", completo: true }
+  - { id: C11, testo: "Tipologie di mastice", completo: true }
+  - { id: C12, testo: "Nozioni di tecnologia dei materiali", completo: true }
+
+abilita:
+  - { id: A01, testo: "Leggere ed interpretare il disegno tecnico meccanico", completo: true }
+  - { id: A02, testo: "Applicare le tecniche di tracciatura mediante riproduzione sulla parte del requisito previsto dal disegno.", completo: true }
+  - { id: A03, testo: "Applicare le tecniche di utilizzo e posizionamento della maschere per il montaggio di apparati elettrici, idraulici, cavi comandi di volo, ecc..", completo: true }
+  - { id: A04, testo: "Applicare procedure e tecniche di lavorazione di rivettatura (con foratura, con giunzione, senza foratura, con ultrasuoni, ecc.)", completo: true }
+  - { id: A05, testo: "Misurare, tramite righetta metrica, i punti sulla parte di struttura (frame, pannello ecc) su cui effettuare i fori", completo: true }
+  - { id: A06, testo: "Prevedere il comportamento dei materiali durante i processi lavorativi", completo: true }
+  - { id: A07, testo: "Rifinire superficialmente i bordi, eliminando eventuali sbavature e/o trucioli di metallo", completo: true }
+  - { id: A08, testo: "Utilizzare gli strumenti più idonei alla specifica lavorazione (trapani, rivettatrici manuali, avvitatori, strumenti di misura e controllo, ecc.)", completo: true }
+  - { id: A09, testo: "Applicare le tecniche di masticiatura per proteggere le parti da assemblare", completo: true }

@@ -1,0 +1,34 @@
+# Unità di competenza pilota del processo trasversale T1 (metrologia e collaudo).
+# Trascrizione letterale dallo Standard formativo CAPIRE SF 520 "Tecnico di collaudo meccanico (settore aeronautico)"
+# (doc_id SF_520_202211281715), Unità formativa n.3, letta il 16/12/2026.
+
+codice: "559"
+codice_regionale: "559"
+titolo: Collaudo di pezzi e particolari meccanici aeronautici
+eqf: 4
+sep: "10"
+ada: [ADA.10.05.10]
+qualificazioni: [Tecnico di collaudo meccanico (settore aeronautico)]
+fonte: https://capire.regione.campania.it/rrtq/public/stampa/sf/520
+performance_da_osservare: "Rilevazione quote dei pezzi lavorati sulla macchina utensile"
+
+conoscenze:
+  - { id: C01, testo: "Norme uni, en, iso inerenti il settore meccanico", completo: true }
+  - { id: C02, testo: "Principali strumenti di misura e relativi campi di applicazione", completo: true }
+  - { id: C03, testo: "Principi di metrologia nel controllo progressivo e nel collaudo finale", completo: true }
+  - { id: C04, testo: "Codice etico aziendale", completo: true }
+  - { id: C05, testo: "Elementi di matematica e geometria", completo: true }
+  - { id: C06, testo: "Linguaggi di programmazione collaudo meccanico", completo: true }
+  - { id: C07, testo: "Macchine di controllo cmm (macchine di misura a coordinate cartesiane)", completo: true }
+  - { id: C08, testo: "Nozione di tecnologia meccanica e dei materiali", completo: true }
+  - { id: C09, testo: "Quote e tolleranze", completo: true }
+  - { id: C10, testo: "Standard di qualità aziendale", completo: true }
+  - { id: C11, testo: "Tipologia di documentazione tecnica (tdr, ccc, ecc..)", completo: true }
+  - { id: C12, testo: "Metodologie e tecniche di collaudo di pezzi e particolari meccanici aeronautici", completo: true }
+
+abilita:
+  - { id: A01, testo: "Applicare procedure e tecniche di collaudo ex ante, in itinere e nella fase finale di lavorazione sulle macchine utensili", completo: true }
+  - { id: A02, testo: "Applicare procedure operative di misura e controllo per verificare la conformità dei pezzi lavorati", completo: true }
+  - { id: A03, testo: "Emettere il tdr (test data record) necessario per l'analisi di conformità dei pezzi, per l'archiviazione dei dossier di produzione e per eventuale studio, a fini statistici, del trend della qualità", completo: true }
+  - { id: A04, testo: "Riportare i dati all'operatore della macchina utensile per eseguire, sulla base dei risultati di misurazione, eventuali settaggi per il centramento delle quote al fine di consentire alla macchina di lavorare in lotto ed evitare problemi di deriva", completo: true }
+  - { id: A05, testo: "Utilizzare strumenti di officina (mazza, cacciavite, chiave inglese)", completo: true }

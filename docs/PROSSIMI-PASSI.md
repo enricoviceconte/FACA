@@ -19,8 +19,8 @@ GitHub Pages è attivo: https://enricoviceconte.github.io/FACA/ (il nome del rep
 | 3736 Collaudo delle unità a radiofrequenza di un sistema radar | P2 | Trascritta alla lettera (Atlante) |
 | 581 Saldatura manuale PTH-SMD di componenti elettrici | P2 | Trascritta alla lettera (Atlante) |
 | ATL30777 Esecuzione delle operazioni di saldatura con attrezzature tradizionali | P3 | Trascritta alla lettera (Atlante) |
-| 3175 Cura delle lavorazioni di assemblaggio e montaggio | P4 | Da trascrivere: solo PDF CAPIRE SF 175 |
-| 559 Collaudo di pezzi e particolari meccanici aeronautici | T1 | Da trascrivere: solo PDF CAPIRE SF 520 |
+| 3175 Cura delle lavorazioni di assemblaggio e montaggio | P4 | Trascritta alla lettera (PDF CAPIRE SF 175), con performance da osservare |
+| 559 Collaudo di pezzi e particolari meccanici aeronautici | T1 | Trascritta alla lettera (PDF CAPIRE SF 520), con performance da osservare |
 
 Restano da acquisire i codici regionali delle UC ATL* e la «performance da osservare» di ogni UC (presente solo nei PDF CAPIRE).
 
