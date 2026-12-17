@@ -430,7 +430,7 @@ def genera_indice(sess, uc, quiz):
 <p>Ogni unità di test verifica una sola abilità o conoscenza di una sola unità di competenza del Repertorio regionale, citandone il testo letterale.
 I quiz servono all'autovalutazione e alla preparazione (fase di identificazione); le prove pratiche si svolgono in presenza davanti all'Organismo valutativo (fase di valutazione).
 L'attestazione spetta alla Regione Campania secondo la procedura del Servizio di Individuazione e Validazione delle competenze.</p>
-<p><a href="documenti.html">Schede regionali delle qualificazioni</a></p>
+<p><a href="documenti.html">Schede regionali delle qualificazioni</a> · <a href="assistente/">REDATTORE-SIV, l’agente di scaffolding</a></p>
 """
     return pagina("Sessioni di verifica delle competenze", [("FACA", "index.html")],
                   "FACA · Verifica delle competenze",
@@ -454,6 +454,40 @@ I file in copia locale sono quelli usati per la trascrizione letterale dei descr
                   "Schede CAPIRE e Atlante INAPP delle qualificazioni oggetto di verifica.", corpo)
 
 
+
+def genera_assistente():
+    dna = open(os.path.join(RADICE, "assistente", "REDATTORE-SIV.md"), encoding="utf-8").read()
+    corpo = f"""
+<p>REDATTORE-SIV è l’agente di scaffolding che guida esperti, docenti e progettisti nella scrittura delle unità di test secondo lo standard FACA e la procedura SIV. Funziona con il modello di intelligenza artificiale che preferisci: Claude, ChatGPT, Gemini o altri.</p>
+<h2><span class="n">1</span>Copia il DNA</h2>
+<p>Il DNA è l’insieme delle istruzioni che definiscono il comportamento dell’agente.</p>
+<p><button id="copia" class="btn">Copia il DNA</button> <span id="esito" class="meta"></span></p>
+<h2><span class="n">2</span>Incollalo nel modello che preferisci</h2>
+<ul class="lista">
+<li><b>Claude</b>: crea un progetto e incolla il DNA nelle istruzioni del progetto, oppure incollalo come primo messaggio di una nuova chat.</li>
+<li><b>ChatGPT</b>: crea un GPT o un progetto e incolla il DNA nelle istruzioni, oppure come primo messaggio.</li>
+<li><b>Gemini</b>: crea un Gem e incolla il DNA nelle istruzioni, oppure come primo messaggio.</li>
+</ul>
+<h2><span class="n">3</span>Allega le fonti</h2>
+<p>L’agente lavora solo sulle fonti ufficiali. Scarica il pacchetto e caricane i file nel progetto o nella chat: unità di competenza pilota, schema con esempi e catalogo prove, procedura SIV, standard regionali.</p>
+<p><a class="btn" href="fonti/REDATTORE-SIV_fonti.zip" download>Scarica le fonti (zip)</a></p>
+<h2><span class="n">4</span>Chiedi la prima unità</h2>
+<p>Per esempio: <i>«Voglio un’unità di test per la UC 3175 sull’abilità A05, la misura con la righetta.»</i> L’agente ti mostrerà il descrittore, proporrà la tipologia, ti farà al massimo due domande alla volta e consegnerà la scheda completa, in stato di bozza, da far validare all’esperto di settore e al TAV.</p>
+<h3>Il DNA</h3>
+<pre id="dna" style="white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:1rem;font-size:.85rem;max-height:28rem;overflow:auto">{E(dna)}</pre>
+<script>
+document.getElementById('copia').onclick = async () => {{
+  const t = document.getElementById('dna').innerText;
+  try {{ await navigator.clipboard.writeText(t); document.getElementById('esito').textContent = 'DNA copiato.'; }}
+  catch (e) {{ const r = document.createRange(); r.selectNodeContents(document.getElementById('dna')); const s = window.getSelection(); s.removeAllRanges(); s.addRange(r); document.getElementById('esito').textContent = 'Testo selezionato: copialo con Ctrl+C o tieni premuto sul telefono.'; }}
+}};
+</script>
+<style>.btn {{ display:inline-block; font:inherit; padding:.7rem 1.2rem; border-radius:10px; border:0; background:var(--accent); color:#fff; cursor:pointer; text-decoration:none; }}</style>
+"""
+    return pagina("REDATTORE-SIV", [("FACA", "index.html")], "REDATTORE-SIV · agente di scaffolding",
+                  "Il DNA da incollare nel tuo modello di intelligenza artificiale, con le istruzioni e le fonti.", corpo, "../")
+
+
 def scrivi(rel, testo):
     p = os.path.join(RADICE, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -466,6 +500,7 @@ def main():
     scrivi("assets/stile.css", CSS.strip() + "\n")
     scrivi("index.html", genera_indice(sess, uc, quiz))
     scrivi("documenti.html", genera_documenti(sess, uc))
+    scrivi("assistente/index.html", genera_assistente())
     n_prove = 0
     for s in sess:
         c = s["uc"]
