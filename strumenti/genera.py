@@ -227,7 +227,7 @@ ESITO_SCRIPT = """
 
 <div class="card">
 <h3>Esito dell'unità di competenza</h3>
-<label>Esito<select id="esito_uc"><option value="">— da esprimere a verifica completa —</option><option>idonea</option><option>parzialmente idonea</option><option>non idonea</option></select></label>
+<label>Esito<select id="esito_uc"><option value="">— da esprimere a verifica completa —</option><option>idonea</option><option>non idonea</option></select></label>
 <label style="display:block;margin-top:.6rem">Osservazioni<textarea id="osservazioni" rows="3"></textarea></label>
 </div>
 
@@ -398,7 +398,7 @@ def genera_sessione(s, d, domande, uc_tutte, sess_per_uc):
 {nota_cop}
 
 <h2><span class="n">4</span>Esito della verifica</h2>
-<p>Secondo la procedura SIV, l'Organismo valutativo esprime per ciascuna abilità e conoscenza un giudizio di copertura (minimo, medio, massimo) e per l'unità di competenza un esito di idoneità (idonea, parzialmente idonea, non idonea). </p>
+<p>Secondo la procedura SIV, l'Organismo valutativo esprime per ciascuna abilità e conoscenza un giudizio di presidio (minimo, medio, massimo) nell'esame tecnico delle evidenze; la valutazione diretta in laboratorio riguarda le abilità e conoscenze presidiate a livello minimo o medio. La valutazione finale dell'unità di competenza è idonea o non idonea ed è riportata dal TAV nell'Allegato 5 (Procedura SIV, par. 3.3.1.3). </p>
 <p><a class="card" href="../esito/{E(c)}.html" style="border-color:var(--accent)"><b>Registra l'esito della verifica</b><br><span class='meta'>Il verificatore segna quiz e prove pratiche svolte e pubblica la scheda intermedia, con le prove ancora da svolgere, oppure chiude la scheda completa per la validazione finale. Segnaposto in prototipo.</span></a></p>
 
 <h2><span class="n">5</span>Altre competenze da verificare</h2>
