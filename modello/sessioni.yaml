@@ -1,7 +1,7 @@
 # Struttura delle sessioni di verifica pubblicate sul sito.
-# Una sessione per unità di competenza pilota: documenti della qualificazione, quiz sulle conoscenze,
+# Una sessione per unità di competenza pilota: documenti della qualificazione, test scritto sulle conoscenze,
 # prove pratiche (tradizionali o con simulatore) sulle abilità, altre competenze della qualificazione.
-# Le prove pratiche sono descritte in bozza: indicatori, livelli e soglie vanno definiti con l'esperto di settore e il TAV.
+# Le prove pratiche sono descritte in bozza: indicatori, livelli e soglie vanno definiti con l'Esperto SEP e il TAV.
 
 sessioni:
 
@@ -13,8 +13,8 @@ sessioni:
       - { titolo: "Atlante INAPP · Operatore alla tornitura (repertorio Campania)", url: "https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5232&codice_repertorio=SR" }
       - { titolo: "Atlante INAPP · Operatore di fresatura (repertorio Campania)", url: "https://atlantelavoro.inapp.org/dettaglio_profilo.php?id_profilo=5231&codice_repertorio=SR" }
     altre_uc:
-      - { titolo: "Approntamento delle macchine utensili", codice: ATL14550, stato: "trascritta, quiz da preparare" }
-      - { titolo: "Controllo della conformità del pezzo lavorato", codice: ATL14540, stato: "trascritta, quiz da preparare" }
+      - { titolo: "Approntamento delle macchine utensili", codice: ATL14550, stato: "trascritta, test scritto da preparare" }
+      - { titolo: "Controllo della conformità del pezzo lavorato", codice: ATL14540, stato: "trascritta, test scritto da preparare" }
     trasversali: ["559"]
     prove:
       - codice: FACA-ATL14519-PR01

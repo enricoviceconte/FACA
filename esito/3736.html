@@ -20,7 +20,7 @@
   <p>Unità di competenza 3736 · EQF 4 · SEP 10 · ADA.10.05.11 · Registrazione dell'esito</p>
 </header>
 <main>
-<div class="avviso"><b>Avvertenza</b>Versione di prova. Le unità di test e le prove pratiche sono in bozza: prima di qualsiasi uso a fini di validazione o certificazione devono essere riviste e validate dall&#x27;esperto del settore economico-professionale e dal TAV (Tecnico della pianificazione e realizzazione di attività valutative).</div>
+<div class="avviso"><b>Avvertenza</b>Versione di prova. Le unità di test e le prove pratiche sono in bozza: prima di qualsiasi uso a fini di validazione o certificazione devono essere riviste e validate dall&#x27;Esperto SEP economico-professionale e dal TAV (Tecnico della pianificazione e realizzazione di attività valutative).</div>
 
 <div class="avviso" style="background:#eef2ff;border-color:#a5b4fc;color:#1e1b4b"><b>Segnaposto</b>Questa scheda è un prototipo di registrazione dell'esito. I dati restano solo su questo dispositivo e nel file che si scarica: non vengono inviati alla Regione né archiviati da FACA. La registrazione ufficiale sarà integrata dopo la validazione della procedura.</div>
 <div class="card">
@@ -28,14 +28,14 @@
 <div class="campi">
 <label>Candidato (nome o codice)<input id="candidato"></label>
 <label>Data della verifica<input id="data" type="date"></label>
-<label>Esperto di settore<input id="esperto"></label>
+<label>Esperto SEP<input id="esperto"></label>
 <label>TAV<input id="tav"></label>
 </div>
 </div>
 
 <div class="card">
 <h3>Verifica delle conoscenze</h3>
-<label class="riga"><input type="checkbox" id="quiz_svolto"> Quiz svolto</label>
+<label class="riga"><input type="checkbox" id="quiz_svolto"> Test scritto svolto</label>
 <div class="campi">
 <label>Risposte corrette<input id="quiz_ok" type="number" min="0" max="14"> <span class="meta">su 14</span></label>
 <label>Giudizio di copertura<select id="quiz_giudizio"><option value="">—</option><option>minimo</option><option>medio</option><option>massimo</option></select></label>
@@ -84,7 +84,7 @@ function esc(s){ const x=document.createElement('div'); x.textContent=s==null?''
 function problemi(d){
   const p = [];
   if (!d.candidato) p.push('manca il candidato');
-  if (!d.esperto || !d.tav) p.push("mancano l'esperto o il TAV");
+  if (!d.esperto || !d.tav) p.push("mancano l'Esperto SEP o il TAV");
   if (!d.quiz_svolto || !d.quiz_giudizio) p.push('verifica delle conoscenze non registrata');
   d.prove.forEach(x => { if (x.stato === 'svolta' && !x.esito) p.push('esito mancante per ' + x.codice); });
   return p;
@@ -101,8 +101,8 @@ function riepilogo(d, finale){
   <table>
    <tr><th>Candidato</th><td>${esc(d.candidato)}</td></tr>
    <tr><th>Data</th><td>${esc(d.data)}</td></tr>
-   <tr><th>Organismo valutativo</th><td>Esperto: ${esc(d.esperto)} · TAV: ${esc(d.tav)}</td></tr>
-   <tr><th>Conoscenze</th><td>${d.quiz_svolto?'Quiz svolto: '+esc(d.quiz_ok)+' risposte corrette su '+UC.nq+' · copertura '+esc(d.quiz_giudizio||'—'):'Quiz non ancora svolto'}</td></tr>
+   <tr><th>Organismo valutativo</th><td>Esperto SEP: ${esc(d.esperto)} · TAV: ${esc(d.tav)}</td></tr>
+   <tr><th>Conoscenze</th><td>${d.quiz_svolto?'Test scritto svolto: '+esc(d.quiz_ok)+' risposte corrette su '+UC.nq+' · copertura '+esc(d.quiz_giudizio||'—'):'Test scritto non ancora svolto'}</td></tr>
    <tr><th>Esito dell'unità</th><td>${finale?esc(d.esito_uc):'da esprimere a verifica completa'}</td></tr>
   </table>
   <h3>Prove pratiche svolte</h3>${lista(svolte)}
@@ -149,6 +149,6 @@ label.riga input { width:auto; margin:0; }
 </style>
 
 </main>
-<footer>FACA · Fondazione Aerospazio Campania Academy · Sistema di test per il SIV della Regione Campania</footer>
+<footer>FACA · Fondazione Aerospazio Campania Academy · Sistema di test per la sperimentazione della procedura SIV della Regione Campania</footer>
 </body>
 </html>

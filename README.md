@@ -41,6 +41,6 @@ Esempio: `FACA-3736-C04-Q01`.
 
 ## Fonti
 
-- Procedura operativa SIV, Allegato A, 3 novembre 2025 (Regione Campania)
+- Procedura operativa sperimentale SIV, Allegato A (Regione Campania; decreto di approvazione in preparazione)
 - Repertorio dei titoli e delle qualificazioni della Regione Campania: https://capire.regione.campania.it/rrtq/
 - Atlante del lavoro e delle qualificazioni, INAPP: https://atlantelavoro.inapp.org/

@@ -1,7 +1,7 @@
 {
   "name": "FACA · Verifica delle competenze",
   "short_name": "FACA",
-  "description": "Sessioni di verifica delle competenze, quiz e prove pratiche ancorati al Repertorio regionale della Campania.",
+  "description": "Sessioni di verifica delle competenze, test scritti e prove pratiche ancorati al Repertorio regionale della Campania.",
   "lang": "it",
   "start_url": "/FACA/",
   "scope": "/FACA/",

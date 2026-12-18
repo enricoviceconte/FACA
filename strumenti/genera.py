@@ -6,7 +6,7 @@ documenti, prove pratiche) e unita/<UC>/*.yaml (unità di test) e produce:
 
   index.html               pagina di ingresso: scelta della sessione di verifica
   sessione/<UC>.html       sessione di verifica di un'unità di competenza
-  quiz/<UC>.html           quiz sulle conoscenze
+  quiz/<UC>.html           test scritti sulle conoscenze
   prove/<codice>.html      scheda descrittiva di ogni prova pratica
   esito/<UC>.html          scheda di registrazione dell'esito (segnaposto)
   documenti.html           schede regionali delle qualificazioni da consultare e scaricare
@@ -24,7 +24,7 @@ RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
 
 AVVERTENZA = ("Versione di prova. Le unità di test e le prove pratiche sono in bozza: prima di qualsiasi uso "
-              "a fini di validazione o certificazione devono essere riviste e validate dall'esperto del settore "
+              "a fini di validazione o certificazione devono essere riviste e validate dall'Esperto SEP "
               "economico-professionale e dal TAV (Tecnico della pianificazione e realizzazione di attività valutative).")
 
 CSS = """
@@ -89,7 +89,7 @@ def pagina(titolo, briciole, h1, sottotitolo, corpo, prefisso=""):
 <div class="avviso"><b>Avvertenza</b>{E(AVVERTENZA)}</div>
 {corpo}
 </main>
-<footer>FACA · Fondazione Aerospazio Campania Academy · Sistema di test per il SIV della Regione Campania</footer>
+<footer>FACA · Fondazione Aerospazio Campania Academy · Sistema di test per la sperimentazione della procedura SIV della Regione Campania</footer>
 </body>
 </html>
 """
@@ -168,13 +168,13 @@ button.opz.ko { border-color:var(--ko); background:#fef2f2; }
 .spiega b { display:block; margin-bottom:.25rem; }
 .avanti { margin-top:1rem; font:inherit; padding:.7rem 1.4rem; border:0; border-radius:10px; background:var(--accent); color:#fff; cursor:pointer; }
 </style>
-<p class="meta">Quiz di autovalutazione sulle conoscenze del Repertorio regionale. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo del SIV.</p>
+<p class="meta">Test scritto di autovalutazione sulle conoscenze del Repertorio regionale. L'esito non costituisce validazione delle competenze, che spetta all'Organismo valutativo nella procedura sperimentale SIV.</p>
 """
 
 
 def genera_quiz(c, d, domande, s):
     corpo = QUIZ_SCRIPT.replace("__DATI__", json.dumps(domande, ensure_ascii=False)).replace("__UC__", c)
-    return pagina(f"Quiz · {d['titolo']}",
+    return pagina(f"Test scritto · {d['titolo']}",
                   [("FACA", "index.html"), (s["qualificazione"], f"sessione/{c}.html")],
                   d["titolo"], intestazione_uc(d) + " · Verifica delle conoscenze", corpo, "../")
 
@@ -191,8 +191,8 @@ def genera_prova(p, d, s):
 <h3>Abilità del Repertorio verificate</h3><ul class="lista">{righe}</ul>
 {sic}
 <h3>Valutazione</h3>
-<p>Indicatori osservabili, livelli (minimo, medio, massimo) e soglia di superamento sono da definire con l'esperto di settore e il TAV,
-nel rispetto della procedura SIV: prova in presenza, in un contesto assimilabile a quello reale, con descrizione tecnica come alternativa quando la prova non è praticabile.</p>
+<p>Indicatori osservabili, livelli (minimo, medio, massimo) e soglia di superamento sono da definire con l'Esperto SEP e il TAV,
+nel rispetto della procedura sperimentale SIV: prova in presenza, in un contesto assimilabile a quello reale, con descrizione tecnica come alternativa quando la prova non è praticabile.</p>
 <p><a href="../sessione/{E(s['uc'])}.html">Torna alla sessione di verifica</a></p>
 """
     return pagina(p["titolo"], [("FACA", "index.html"), (s["qualificazione"], f"sessione/{s['uc']}.html")],
@@ -206,14 +206,14 @@ ESITO_SCRIPT = """
 <div class="campi">
 <label>Candidato (nome o codice)<input id="candidato"></label>
 <label>Data della verifica<input id="data" type="date"></label>
-<label>Esperto di settore<input id="esperto"></label>
+<label>Esperto SEP<input id="esperto"></label>
 <label>TAV<input id="tav"></label>
 </div>
 </div>
 
 <div class="card">
 <h3>Verifica delle conoscenze</h3>
-<label class="riga"><input type="checkbox" id="quiz_svolto"> Quiz svolto</label>
+<label class="riga"><input type="checkbox" id="quiz_svolto"> Test scritto svolto</label>
 <div class="campi">
 <label>Risposte corrette<input id="quiz_ok" type="number" min="0" max="__NQ__"> <span class="meta">su __NQ__</span></label>
 <label>Giudizio di copertura<select id="quiz_giudizio"><option value="">—</option><option>minimo</option><option>medio</option><option>massimo</option></select></label>
@@ -262,7 +262,7 @@ function esc(s){ const x=document.createElement('div'); x.textContent=s==null?''
 function problemi(d){
   const p = [];
   if (!d.candidato) p.push('manca il candidato');
-  if (!d.esperto || !d.tav) p.push("mancano l'esperto o il TAV");
+  if (!d.esperto || !d.tav) p.push("mancano l'Esperto SEP o il TAV");
   if (!d.quiz_svolto || !d.quiz_giudizio) p.push('verifica delle conoscenze non registrata');
   d.prove.forEach(x => { if (x.stato === 'svolta' && !x.esito) p.push('esito mancante per ' + x.codice); });
   return p;
@@ -279,8 +279,8 @@ function riepilogo(d, finale){
   <table>
    <tr><th>Candidato</th><td>${esc(d.candidato)}</td></tr>
    <tr><th>Data</th><td>${esc(d.data)}</td></tr>
-   <tr><th>Organismo valutativo</th><td>Esperto: ${esc(d.esperto)} · TAV: ${esc(d.tav)}</td></tr>
-   <tr><th>Conoscenze</th><td>${d.quiz_svolto?'Quiz svolto: '+esc(d.quiz_ok)+' risposte corrette su '+UC.nq+' · copertura '+esc(d.quiz_giudizio||'—'):'Quiz non ancora svolto'}</td></tr>
+   <tr><th>Organismo valutativo</th><td>Esperto SEP: ${esc(d.esperto)} · TAV: ${esc(d.tav)}</td></tr>
+   <tr><th>Conoscenze</th><td>${d.quiz_svolto?'Test scritto svolto: '+esc(d.quiz_ok)+' risposte corrette su '+UC.nq+' · copertura '+esc(d.quiz_giudizio||'—'):'Test scritto non ancora svolto'}</td></tr>
    <tr><th>Esito dell'unità</th><td>${finale?esc(d.esito_uc):'da esprimere a verifica completa'}</td></tr>
   </table>
   <h3>Prove pratiche svolte</h3>${lista(svolte)}
@@ -352,9 +352,9 @@ def genera_sessione(s, d, domande, uc_tutte, sess_per_uc):
     c = s["uc"]
     nota = f'<p class="meta">{E(s["nota_qualificazione"])}</p>' if s.get("nota_qualificazione") else ""
     docs = "".join(f'<li><a href="{E(x["url"])}" target="_blank" rel="noopener">{E(x["titolo"])}</a></li>' for x in s["documenti"])
-    quiz = (f'<a class="card" href="../quiz/{E(c)}.html"><h3>Quiz sulle conoscenze</h3>'
+    quiz = (f'<a class="card" href="../quiz/{E(c)}.html"><h3>Test scritto sulle conoscenze</h3>'
             f'<p>{len(domande)} domande, una o più per ciascuna conoscenza dell\'unità · in bozza</p></a>'
-            if domande else '<p class="meta">Quiz in preparazione.</p>')
+            if domande else '<p class="meta">Test scritto in preparazione.</p>')
 
     def gruppo(tipo, etichetta):
         pr = [p for p in s["prove"] if p["tipo"] == tipo]
@@ -377,7 +377,7 @@ def genera_sessione(s, d, domande, uc_tutte, sess_per_uc):
             altre += f'<li>{E(a["titolo"])} ({E(a["codice"])}) <span class="tag dasv">{E(a["stato"])}</span></li>'
     if not altre:
         altre = "<li class='meta'>Elenco da acquisire dalla scheda regionale della qualificazione.</li>"
-    trasv = "".join(f'<li><a href="{E(t)}.html">{E(uc_tutte[t]["titolo"])}</a> <span class="tag bozza">quiz in bozza</span></li>'
+    trasv = "".join(f'<li><a href="{E(t)}.html">{E(uc_tutte[t]["titolo"])}</a> <span class="tag bozza">test scritto in bozza</span></li>'
                     for t in s.get("trasversali", []))
     trasv = f"<h3>Competenze trasversali</h3><ul class='lista'>{trasv}</ul>" if trasv else ""
 
@@ -398,8 +398,8 @@ def genera_sessione(s, d, domande, uc_tutte, sess_per_uc):
 {nota_cop}
 
 <h2><span class="n">4</span>Esito della verifica</h2>
-<p>Secondo la procedura SIV, l'Organismo valutativo esprime per ciascuna abilità e conoscenza un giudizio di presidio (minimo, medio, massimo) nell'esame tecnico delle evidenze; la valutazione diretta in laboratorio riguarda le abilità e conoscenze presidiate a livello minimo o medio. La valutazione finale dell'unità di competenza è idonea o non idonea ed è riportata dal TAV nell'Allegato 5 (Procedura SIV, par. 3.3.1.3). </p>
-<p><a class="card" href="../esito/{E(c)}.html" style="border-color:var(--accent)"><b>Registra l'esito della verifica</b><br><span class='meta'>Il verificatore segna quiz e prove pratiche svolte e pubblica la scheda intermedia, con le prove ancora da svolgere, oppure chiude la scheda completa per la validazione finale. Segnaposto in prototipo.</span></a></p>
+<p>Secondo la procedura sperimentale SIV, l'Organismo valutativo esprime per ciascuna abilità e conoscenza un giudizio di presidio (minimo, medio, massimo) nell'esame tecnico delle evidenze; la valutazione diretta in laboratorio riguarda le abilità e conoscenze presidiate a livello minimo o medio. La valutazione finale dell'unità di competenza è idonea o non idonea ed è riportata dal TAV nell'Allegato 5 (Procedura SIV, par. 3.3.1.3). </p>
+<p><a class="card" href="../esito/{E(c)}.html" style="border-color:var(--accent)"><b>Registra l'esito della verifica</b><br><span class='meta'>Il verificatore segna test scritti e prove pratiche svolte e pubblica la scheda intermedia, con le prove ancora da svolgere, oppure chiude la scheda completa per la validazione finale. Segnaposto in prototipo.</span></a></p>
 
 <h2><span class="n">5</span>Altre competenze da verificare</h2>
 <h3>Altre unità di competenza della qualificazione</h3>
@@ -423,18 +423,18 @@ def genera_indice(sess, uc, quiz):
         carte += f'<div class="card"><h3>{E(proc)}</h3>{voci}</div>'
     corpo = f"""
 <h2><span class="n">▶</span>Avvia una sessione di verifica</h2>
-<p>Scegli l'unità di competenza da verificare. Ogni sessione raccoglie, nell'ordine, i documenti della qualificazione, il quiz sulle conoscenze, le prove pratiche (con strumenti tradizionali o con simulatore) e il collegamento alle altre competenze da verificare.</p>
+<p>Scegli l'unità di competenza da verificare. Ogni sessione raccoglie, nell'ordine, i documenti della qualificazione, il test scritto sulle conoscenze, le prove pratiche (con strumenti tradizionali o con simulatore) e il collegamento alle altre competenze da verificare.</p>
 <div class="grid">{carte}</div>
 
 <h2>Come funziona</h2>
 <p>Ogni unità di test verifica una sola abilità o conoscenza di una sola unità di competenza del Repertorio regionale, citandone il testo letterale.
-I quiz servono all'autovalutazione e alla preparazione (fase di identificazione); le prove pratiche si svolgono in presenza davanti all'Organismo valutativo (fase di valutazione).
-L'attestazione spetta alla Regione Campania secondo la procedura del Servizio di Individuazione e Validazione delle competenze.</p>
+I test scritti servono all'autovalutazione e alla preparazione (fase di identificazione); le prove pratiche si svolgono in presenza davanti all'Organismo valutativo (fase di valutazione).
+L'attestazione spetta alla Regione Campania secondo la procedura sperimentale del Servizio di Individuazione e Validazione delle competenze.</p>
 <p><a href="documenti.html">Schede regionali delle qualificazioni</a> · <a href="assistente/">REDATTORE-SIV, l’agente di scaffolding</a></p>
 """
     return pagina("Sessioni di verifica delle competenze", [("FACA", "index.html")],
                   "FACA · Verifica delle competenze",
-                  "Fondazione Aerospazio Campania Academy. Batterie di test e prove pratiche ancorate al Repertorio regionale delle qualificazioni, per il SIV della Regione Campania.",
+                  "Fondazione Aerospazio Campania Academy. Batterie di test e prove pratiche ancorate al Repertorio regionale delle qualificazioni, per la sperimentazione della procedura SIV della Regione Campania.",
                   corpo)
 
 
@@ -458,7 +458,7 @@ I file in copia locale sono quelli usati per la trascrizione letterale dei descr
 def genera_assistente():
     dna = open(os.path.join(RADICE, "assistente", "REDATTORE-SIV.md"), encoding="utf-8").read()
     corpo = f"""
-<p>REDATTORE-SIV è l’agente di scaffolding che guida esperti, docenti e progettisti nella scrittura delle unità di test secondo lo standard FACA e la procedura SIV. Funziona con il modello di intelligenza artificiale che preferisci: Claude, ChatGPT, Gemini o altri.</p>
+<p>REDATTORE-SIV è l’agente di scaffolding che guida Esperti SEP, docenti e progettisti nella scrittura delle unità di test secondo lo standard FACA e la procedura sperimentale SIV. Funziona con il modello di intelligenza artificiale che preferisci: Claude, ChatGPT, Gemini o altri.</p>
 <h2><span class="n">1</span>Copia il DNA</h2>
 <p>Il DNA è l’insieme delle istruzioni che definiscono il comportamento dell’agente.</p>
 <p><button id="copia" class="btn">Copia il DNA</button> <span id="esito" class="meta"></span></p>
@@ -469,7 +469,7 @@ def genera_assistente():
 <li><b>Gemini</b>: crea un Gem e incolla il DNA nelle istruzioni, oppure come primo messaggio.</li>
 </ul>
 <h2><span class="n">3</span>Allega le fonti</h2>
-<p>L’agente lavora solo sulle fonti ufficiali. Scarica il pacchetto e caricane i file nel progetto o nella chat: unità di competenza pilota, schema con esempi e catalogo prove, procedura SIV, standard regionali.</p>
+<p>L’agente lavora solo sulle fonti ufficiali. Scarica il pacchetto e caricane i file nel progetto o nella chat: unità di competenza pilota, schema con esempi e catalogo prove, procedura sperimentale SIV, standard regionali e relazione sull’incubatore laboratoriale.</p>
 <p><a class="btn" href="fonti/REDATTORE-SIV_fonti.zip" download>Scarica le fonti (zip)</a></p>
 <h2><span class="n">4</span>Chiedi la prima unità</h2>
 <p>Per esempio: <i>«Voglio un’unità di test per la UC 3175 sull’abilità A05, la misura con la righetta.»</i> L’agente ti mostrerà il descrittore, proporrà la tipologia, ti farà al massimo due domande alla volta e consegnerà la scheda completa, in stato di bozza, da far validare all’esperto di settore e al TAV.</p>
