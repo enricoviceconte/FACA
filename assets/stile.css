@@ -29,3 +29,9 @@ table { width:100%; border-collapse:collapse; background:#fff; font-size:.9rem; 
 th, td { text-align:left; padding:.55rem .6rem; border-bottom:1px solid var(--line); vertical-align:top; }
 th { background:#f1f5f9; }
 footer { color:var(--muted); font-size:.8rem; text-align:center; padding:1.5rem; }
+
+a.card.attiva { background:var(--accent); border-color:var(--accent); color:#fff; box-shadow:0 3px 10px rgba(29,78,216,.25); }
+a.card.attiva h3 { color:#fff; }
+a.card.attiva p { color:#dbe6ff; }
+a.card.attiva:hover, a.card.attiva:active { background:#1e40af; }
+.badge-attiva { display:inline-block; background:#fff; color:var(--accent); font-size:.72rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase; border-radius:999px; padding:.15rem .6rem; margin-bottom:.45rem; }

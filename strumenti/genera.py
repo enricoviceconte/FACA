@@ -352,7 +352,7 @@ def genera_sessione(s, d, domande, uc_tutte, sess_per_uc):
     c = s["uc"]
     nota = f'<p class="meta">{E(s["nota_qualificazione"])}</p>' if s.get("nota_qualificazione") else ""
     docs = "".join(f'<li><a href="{E(x["url"])}" target="_blank" rel="noopener">{E(x["titolo"])}</a></li>' for x in s["documenti"])
-    quiz = (f'<a class="card" href="../quiz/{E(c)}.html"><h3>Test scritto sulle conoscenze</h3>'
+    quiz = (f'<a class="card attiva" href="../quiz/{E(c)}.html"><span class="badge-attiva">Funzione attiva</span><h3>Test scritto sulle conoscenze ›</h3>'
             f'<p>{len(domande)} domande, una o più per ciascuna conoscenza dell\'unità · in bozza</p></a>'
             if domande else '<p class="meta">Test scritto in preparazione.</p>')
 
